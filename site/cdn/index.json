@@ -1,0 +1,13 @@
+{
+  "domain": "https://assets.ionity.co.za",
+  "name": "Ionity Global Asset CDN",
+  "products": {
+    "taxpilot": {
+      "maskable": "/taxpilot/taxpilot-maskable.svg",
+      "logo": "/taxpilot/taxpilot-logo.svg",
+      "name": "TaxPilot with AEDi",
+      "png512": "/taxpilot/taxpilot-logo-512.png",
+      "icon": "/taxpilot/taxpilot-badge.svg"
+    }
+  }
+}

@@ -6,7 +6,7 @@ Declarative management of the **ionity.co.za** Cloudflare zone:
 |---|---|
 | `versions.tf` | Terraform + cloudflare provider (`~> 5.0`) |
 | `variables.tf` | `cloudflare_api_token`, `cloudflare_zone_id` |
-| `dns.tf` | **79 DNS records** across **48 names** — root, `www`, `ai`, `format`, `frontier`, `iam`, `index`, `key-scan`, `key-view`, `mcp`, `nft`, `notify`, `office`, `pdf`, `prep`, `sally`, `sally-app`, `scope`, `scraper`, `seo`, `sky`, `sso`, `survey`, `text`, `vm-za.sally` + mail/MX/SRV/TXT |
+| `dns.tf` | **82 DNS records** across **51 names** — root, `www`, `ai`, `assets`, `format`, `frontier`, `iam`, `index`, `key-scan`, `key-view`, `mcp`, `nft`, `notify`, `office`, `pdf`, `prep`, `sally`, `sally-app`, `scope`, `scraper`, `seo`, `sky`, `sso`, `survey`, `text`, `vm-za.sally` + mail/MX/SRV/TXT |
 | `workers.tf` | Workers routes (`keyview-edge`, `sky-mcp`, `ionity-nft`, `sally-admin-portal`) |
 | `settings.tf` | Zone settings baseline (HTTPS-only, HTTP/3, 0-RTT, Brotli, TLS 1.3, Full SSL, aggressive cache) |
 | `outputs.tf` | `zone_id`, `zone_name` |
@@ -32,6 +32,19 @@ terraform apply -var="cloudflare_zone_id=d1c9e85783d714e3e3d5ebac4a558042"
 > first apply needs `terraform import` (or `import {}` blocks) for each
 > `cloudflare_dns_record.rec_NNN` / `cloudflare_workers_route.route[...]`.
 > Import IDs: DNS record = `zone_id/record_id`; workers route = `zone_id/route_id`.
+
+## `assets.ionity.co.za`
+
+| Item | Value |
+|---|---|
+| Cloudflare Pages project | `ionity-assets` (direct upload, no Git provider) |
+| Custom domain | `assets.ionity.co.za` (proxied CNAME → `ionity-assets.pages.dev`, in `dns.tf`) |
+| Site source | [`site/`](../site/) — uniform asset library (mobile-first, 3D tilt, search) |
+| Deploy | `cd site && node scripts/../build-site-public.mjs && wrangler pages deploy public --project-name=ionity-assets --branch=main` (from repo root: build step `node scripts/build-site-public.mjs`) |
+| Existing CDN files kept | `/index.json`, `/taxpilot/*` |
+| Worker alternative | `site/wrangler.toml` + `site/worker.js` (static assets + `/api/search`) |
+
+DNS: the Pages custom-domain CNAME is represented in `dns.tf` as `assets.ionity.co.za` → `ionity-assets.pages.dev` (proxied).
 
 ## Regenerating `dns.tf`
 

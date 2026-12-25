@@ -92,6 +92,23 @@
     "comment_modified_on": "2026-12-23T12:47:52.446785Z"
   },
   {
+    "id": "4b38e50ce1bd7c292bc02ebff2388da0",
+    "name": "assets.ionity.co.za",
+    "type": "CNAME",
+    "content": "ionity-assets.pages.dev",
+    "proxiable": true,
+    "proxied": true,
+    "ttl": 1,
+    "settings": {
+      "flatten_cname": false
+    },
+    "meta": {},
+    "comment": null,
+    "tags": [],
+    "created_on": "2026-12-25T20:13:29.84451Z",
+    "modified_on": "2026-12-25T20:13:29.84451Z"
+  },
+  {
     "id": "3e111806ab065bb10fca4edf295970ef",
     "name": "autodiscover.ionity.co.za",
     "type": "CNAME",
@@ -281,6 +298,23 @@
     "tags": [],
     "created_on": "2026-12-06T12:49:49.521556Z",
     "modified_on": "2026-12-06T12:53:05.618668Z"
+  },
+  {
+    "id": "a6b693d77e781be7ed24a594baccac3c",
+    "name": "taxpilot-ml.ionity.co.za",
+    "type": "CNAME",
+    "content": "5c7cce49-e3dd-4316-95f2-2bfd42e37666.cfargotunnel.com",
+    "proxiable": true,
+    "proxied": true,
+    "ttl": 1,
+    "settings": {
+      "flatten_cname": false
+    },
+    "meta": {},
+    "comment": null,
+    "tags": [],
+    "created_on": "2026-12-25T18:16:52.714711Z",
+    "modified_on": "2026-12-25T18:16:52.714711Z"
   },
   {
     "id": "1f6f1f39e2ac6b99e6126d14983dad61",
@@ -1331,5 +1365,23 @@
     "tags": [],
     "created_on": "2026-12-20T20:26:38.001631Z",
     "modified_on": "2026-12-20T20:26:38.001631Z"
+  },
+  {
+    "id": "20b5ce93439391b7b5d6d293310e8c5c",
+    "name": "taxpilot.ionity.co.za",
+    "type": "AAAA",
+    "content": "100::",
+    "proxiable": true,
+    "proxied": true,
+    "ttl": 1,
+    "settings": {},
+    "meta": {
+      "origin_worker_id": "5fa368762f9dc52d0859c3cd4c82d2f55f5a286e",
+      "read_only": true
+    },
+    "comment": null,
+    "tags": [],
+    "created_on": "2026-12-25T18:11:45.254446Z",
+    "modified_on": "2026-12-25T18:11:45.254446Z"
   }
 ]

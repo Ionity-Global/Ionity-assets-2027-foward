@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="tp-ring" x1="56" y1="40" x2="456" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B5BF0"/>
+      <stop offset="50%" stop-color="#00B8E6"/>
+      <stop offset="100%" stop-color="#00D4B8"/>
+    </linearGradient>
+    <linearGradient id="tp-t" x1="126" y1="158" x2="300" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F72F5"/>
+      <stop offset="52%" stop-color="#00C4F0"/>
+      <stop offset="100%" stop-color="#00D4B8"/>
+    </linearGradient>
+    <linearGradient id="tp-p" x1="270" y1="170" x2="418" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C8F4"/>
+      <stop offset="100%" stop-color="#2FD3BC"/>
+    </linearGradient>
+    <linearGradient id="tp-depth" x1="256" y1="30" x2="256" y2="486" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2B5C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00D4B8" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Precision Shield -->
+  <path d="M256 34 L436 112 C451 119 460 133 460 149 V270 C460 370 376 446 256 484 C136 446 52 370 52 270 V149 C52 133 61 119 76 112 Z"
+        fill="url(#tp-depth)" stroke="url(#tp-ring)" stroke-width="22" stroke-linejoin="round"/>
+  <!-- Inner Rim -->
+  <path d="M256 72 L402 135 C412 140 418 149 418 160 V267 C418 342 352 404 256 436 C160 404 94 342 94 267 V160 C94 149 100 140 110 135 Z"
+        stroke="url(#tp-ring)" stroke-opacity="0.26" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Apex AEDi Node -->
+  <circle cx="256" cy="108" r="13" fill="#00D2FF"/>
+
+  <!-- Bold Geometric "T" -->
+  <path d="M116 156 H258 V402 L202 426 V214 H150 Z" fill="url(#tp-t)"/>
+
+  <!-- Bolder Sleek "P" Loop (balanced bookkeeping/ledger feel, overlaps slightly with T stem) -->
+  <path d="M264 166 H346 C394 166 424 196 424 238 C424 280 394 310 346 310 H264 V256 H338 C356 256 368 248 368 238 C368 228 356 220 338 220 H264 Z"
+        fill="url(#tp-p)"/>
+  <!-- Flight/Checkmark Tail under P -->
+  <path d="M276 326 H364 L326 366 H276 Z" fill="url(#tp-p)" fill-opacity="0.92"/>
+</svg>

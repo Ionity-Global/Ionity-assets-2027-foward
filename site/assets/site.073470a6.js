@@ -4,7 +4,9 @@
 
   const $ = (s, r = document) => r.querySelector(s)
   const $$ = (s, r = document) => [...r.querySelectorAll(s)]
-  const ORIGIN = 'https://assets.ionity.co.za/'
+  // Asset files are served from the canonical asset store (GitHub Pages);
+  // this site (assets.ionity.co.za) is the uniform front-end + search.
+  const ORIGIN = 'https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/'
   const enc = (p) => p.split('/').map(encodeURIComponent).join('/')
   const assetUrl = (p) => ORIGIN + enc(p)
   const fmtBytes = (b) => {

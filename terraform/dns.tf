@@ -136,8 +136,18 @@ resource "cloudflare_dns_record" "rec_012" {
   proxied = true
 }
 
-# ── autodiscover.ionity.co.za ─────────────────────────────────────────────────────────
+# ── assets.ionity.co.za ─────────────────────────────────────────────────────────
 resource "cloudflare_dns_record" "rec_013" {
+  zone_id = var.cloudflare_zone_id
+  name    = "assets.ionity.co.za"
+  type    = "CNAME"
+  content = "ionity-assets.pages.dev"
+  ttl     = 1
+  proxied = true
+}
+
+# ── autodiscover.ionity.co.za ─────────────────────────────────────────────────────────
+resource "cloudflare_dns_record" "rec_014" {
   zone_id = var.cloudflare_zone_id
   name    = "autodiscover.ionity.co.za"
   type    = "CNAME"
@@ -147,7 +157,7 @@ resource "cloudflare_dns_record" "rec_013" {
 }
 
 # ── cf-bounce._domainkey.office.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_014" {
+resource "cloudflare_dns_record" "rec_015" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce._domainkey.office.ionity.co.za"
   type    = "TXT"
@@ -157,7 +167,7 @@ resource "cloudflare_dns_record" "rec_014" {
 }
 
 # ── cf-bounce._domainkey.sally.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_015" {
+resource "cloudflare_dns_record" "rec_016" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce._domainkey.sally.ionity.co.za"
   type    = "TXT"
@@ -167,7 +177,7 @@ resource "cloudflare_dns_record" "rec_015" {
 }
 
 # ── cf-bounce.office.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_016" {
+resource "cloudflare_dns_record" "rec_017" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.office.ionity.co.za"
   type    = "MX"
@@ -176,7 +186,7 @@ resource "cloudflare_dns_record" "rec_016" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_017" {
+resource "cloudflare_dns_record" "rec_018" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.office.ionity.co.za"
   type    = "MX"
@@ -185,7 +195,7 @@ resource "cloudflare_dns_record" "rec_017" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_018" {
+resource "cloudflare_dns_record" "rec_019" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.office.ionity.co.za"
   type    = "MX"
@@ -194,7 +204,7 @@ resource "cloudflare_dns_record" "rec_018" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_019" {
+resource "cloudflare_dns_record" "rec_020" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.office.ionity.co.za"
   type    = "TXT"
@@ -204,7 +214,7 @@ resource "cloudflare_dns_record" "rec_019" {
 }
 
 # ── cf-bounce.sally.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_020" {
+resource "cloudflare_dns_record" "rec_021" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.sally.ionity.co.za"
   type    = "MX"
@@ -213,7 +223,7 @@ resource "cloudflare_dns_record" "rec_020" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_021" {
+resource "cloudflare_dns_record" "rec_022" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.sally.ionity.co.za"
   type    = "MX"
@@ -222,7 +232,7 @@ resource "cloudflare_dns_record" "rec_021" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_022" {
+resource "cloudflare_dns_record" "rec_023" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.sally.ionity.co.za"
   type    = "MX"
@@ -231,7 +241,7 @@ resource "cloudflare_dns_record" "rec_022" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_023" {
+resource "cloudflare_dns_record" "rec_024" {
   zone_id = var.cloudflare_zone_id
   name    = "cf-bounce.sally.ionity.co.za"
   type    = "TXT"
@@ -241,7 +251,7 @@ resource "cloudflare_dns_record" "rec_023" {
 }
 
 # ── cf2024-1._domainkey.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_024" {
+resource "cloudflare_dns_record" "rec_025" {
   zone_id = var.cloudflare_zone_id
   name    = "cf2024-1._domainkey.ionity.co.za"
   type    = "TXT"
@@ -251,7 +261,7 @@ resource "cloudflare_dns_record" "rec_024" {
 }
 
 # ── email.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_025" {
+resource "cloudflare_dns_record" "rec_026" {
   zone_id = var.cloudflare_zone_id
   name    = "email.ionity.co.za"
   type    = "CNAME"
@@ -261,7 +271,7 @@ resource "cloudflare_dns_record" "rec_025" {
 }
 
 # ── format.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_026" {
+resource "cloudflare_dns_record" "rec_027" {
   zone_id = var.cloudflare_zone_id
   name    = "format.ionity.co.za"
   type    = "CNAME"
@@ -271,7 +281,7 @@ resource "cloudflare_dns_record" "rec_026" {
 }
 
 # ── frontier.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_027" {
+resource "cloudflare_dns_record" "rec_028" {
   zone_id = var.cloudflare_zone_id
   name    = "frontier.ionity.co.za"
   type    = "AAAA"
@@ -281,7 +291,7 @@ resource "cloudflare_dns_record" "rec_027" {
 }
 
 # ── google._domainkey.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_028" {
+resource "cloudflare_dns_record" "rec_029" {
   zone_id = var.cloudflare_zone_id
   name    = "google._domainkey.ionity.co.za"
   type    = "TXT"
@@ -291,7 +301,7 @@ resource "cloudflare_dns_record" "rec_028" {
 }
 
 # ── iam.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_029" {
+resource "cloudflare_dns_record" "rec_030" {
   zone_id = var.cloudflare_zone_id
   name    = "iam.ionity.co.za"
   type    = "CNAME"
@@ -300,7 +310,7 @@ resource "cloudflare_dns_record" "rec_029" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_030" {
+resource "cloudflare_dns_record" "rec_031" {
   zone_id = var.cloudflare_zone_id
   name    = "iam.ionity.co.za"
   type    = "TXT"
@@ -310,7 +320,7 @@ resource "cloudflare_dns_record" "rec_030" {
 }
 
 # ── index.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_031" {
+resource "cloudflare_dns_record" "rec_032" {
   zone_id = var.cloudflare_zone_id
   name    = "index.ionity.co.za"
   type    = "AAAA"
@@ -320,7 +330,7 @@ resource "cloudflare_dns_record" "rec_031" {
 }
 
 # ── ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_032" {
+resource "cloudflare_dns_record" "rec_033" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "A"
@@ -329,7 +339,7 @@ resource "cloudflare_dns_record" "rec_032" {
   proxied = true
 }
 
-resource "cloudflare_dns_record" "rec_033" {
+resource "cloudflare_dns_record" "rec_034" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "A"
@@ -338,7 +348,7 @@ resource "cloudflare_dns_record" "rec_033" {
   proxied = true
 }
 
-resource "cloudflare_dns_record" "rec_034" {
+resource "cloudflare_dns_record" "rec_035" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "A"
@@ -347,7 +357,7 @@ resource "cloudflare_dns_record" "rec_034" {
   proxied = true
 }
 
-resource "cloudflare_dns_record" "rec_035" {
+resource "cloudflare_dns_record" "rec_036" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "A"
@@ -356,7 +366,7 @@ resource "cloudflare_dns_record" "rec_035" {
   proxied = true
 }
 
-resource "cloudflare_dns_record" "rec_036" {
+resource "cloudflare_dns_record" "rec_037" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "MX"
@@ -365,7 +375,7 @@ resource "cloudflare_dns_record" "rec_036" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_037" {
+resource "cloudflare_dns_record" "rec_038" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "MX"
@@ -374,7 +384,7 @@ resource "cloudflare_dns_record" "rec_037" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_038" {
+resource "cloudflare_dns_record" "rec_039" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -383,7 +393,7 @@ resource "cloudflare_dns_record" "rec_038" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_039" {
+resource "cloudflare_dns_record" "rec_040" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -392,7 +402,7 @@ resource "cloudflare_dns_record" "rec_039" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_040" {
+resource "cloudflare_dns_record" "rec_041" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -401,7 +411,7 @@ resource "cloudflare_dns_record" "rec_040" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_041" {
+resource "cloudflare_dns_record" "rec_042" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -410,7 +420,7 @@ resource "cloudflare_dns_record" "rec_041" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_042" {
+resource "cloudflare_dns_record" "rec_043" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -419,7 +429,7 @@ resource "cloudflare_dns_record" "rec_042" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_043" {
+resource "cloudflare_dns_record" "rec_044" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -428,7 +438,7 @@ resource "cloudflare_dns_record" "rec_043" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_044" {
+resource "cloudflare_dns_record" "rec_045" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -437,7 +447,7 @@ resource "cloudflare_dns_record" "rec_044" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_045" {
+resource "cloudflare_dns_record" "rec_046" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -446,7 +456,7 @@ resource "cloudflare_dns_record" "rec_045" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_046" {
+resource "cloudflare_dns_record" "rec_047" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -455,7 +465,7 @@ resource "cloudflare_dns_record" "rec_046" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_047" {
+resource "cloudflare_dns_record" "rec_048" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -464,7 +474,7 @@ resource "cloudflare_dns_record" "rec_047" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_048" {
+resource "cloudflare_dns_record" "rec_049" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -473,7 +483,7 @@ resource "cloudflare_dns_record" "rec_048" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_049" {
+resource "cloudflare_dns_record" "rec_050" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -482,7 +492,7 @@ resource "cloudflare_dns_record" "rec_049" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_050" {
+resource "cloudflare_dns_record" "rec_051" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -491,7 +501,7 @@ resource "cloudflare_dns_record" "rec_050" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_051" {
+resource "cloudflare_dns_record" "rec_052" {
   zone_id = var.cloudflare_zone_id
   name    = "ionity.co.za"
   type    = "TXT"
@@ -501,7 +511,7 @@ resource "cloudflare_dns_record" "rec_051" {
 }
 
 # ── key-scan.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_052" {
+resource "cloudflare_dns_record" "rec_053" {
   zone_id = var.cloudflare_zone_id
   name    = "key-scan.ionity.co.za"
   type    = "CNAME"
@@ -511,7 +521,7 @@ resource "cloudflare_dns_record" "rec_052" {
 }
 
 # ── key-view.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_053" {
+resource "cloudflare_dns_record" "rec_054" {
   zone_id = var.cloudflare_zone_id
   name    = "key-view.ionity.co.za"
   type    = "AAAA"
@@ -521,7 +531,7 @@ resource "cloudflare_dns_record" "rec_053" {
 }
 
 # ── lyncdiscover.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_054" {
+resource "cloudflare_dns_record" "rec_055" {
   zone_id = var.cloudflare_zone_id
   name    = "lyncdiscover.ionity.co.za"
   type    = "CNAME"
@@ -531,7 +541,7 @@ resource "cloudflare_dns_record" "rec_054" {
 }
 
 # ── mcp.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_055" {
+resource "cloudflare_dns_record" "rec_056" {
   zone_id = var.cloudflare_zone_id
   name    = "mcp.ionity.co.za"
   type    = "AAAA"
@@ -541,7 +551,7 @@ resource "cloudflare_dns_record" "rec_055" {
 }
 
 # ── msoid.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_056" {
+resource "cloudflare_dns_record" "rec_057" {
   zone_id = var.cloudflare_zone_id
   name    = "msoid.ionity.co.za"
   type    = "CNAME"
@@ -551,7 +561,7 @@ resource "cloudflare_dns_record" "rec_056" {
 }
 
 # ── neon-domain-verification=ikqbj_n_z810oolustzk7k99xsyyfhmf.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_057" {
+resource "cloudflare_dns_record" "rec_058" {
   zone_id = var.cloudflare_zone_id
   name    = "neon-domain-verification=ikqbj_n_z810oolustzk7k99xsyyfhmf.ionity.co.za"
   type    = "TXT"
@@ -561,7 +571,7 @@ resource "cloudflare_dns_record" "rec_057" {
 }
 
 # ── nft.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_058" {
+resource "cloudflare_dns_record" "rec_059" {
   zone_id = var.cloudflare_zone_id
   name    = "nft.ionity.co.za"
   type    = "AAAA"
@@ -571,7 +581,7 @@ resource "cloudflare_dns_record" "rec_058" {
 }
 
 # ── notify.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_059" {
+resource "cloudflare_dns_record" "rec_060" {
   zone_id = var.cloudflare_zone_id
   name    = "notify.ionity.co.za"
   type    = "AAAA"
@@ -581,7 +591,7 @@ resource "cloudflare_dns_record" "rec_059" {
 }
 
 # ── office.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_060" {
+resource "cloudflare_dns_record" "rec_061" {
   zone_id = var.cloudflare_zone_id
   name    = "office.ionity.co.za"
   type    = "AAAA"
@@ -590,7 +600,7 @@ resource "cloudflare_dns_record" "rec_060" {
   proxied = true
 }
 
-resource "cloudflare_dns_record" "rec_061" {
+resource "cloudflare_dns_record" "rec_062" {
   zone_id = var.cloudflare_zone_id
   name    = "office.ionity.co.za"
   type    = "MX"
@@ -599,7 +609,7 @@ resource "cloudflare_dns_record" "rec_061" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_062" {
+resource "cloudflare_dns_record" "rec_063" {
   zone_id = var.cloudflare_zone_id
   name    = "office.ionity.co.za"
   type    = "MX"
@@ -608,7 +618,7 @@ resource "cloudflare_dns_record" "rec_062" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_063" {
+resource "cloudflare_dns_record" "rec_064" {
   zone_id = var.cloudflare_zone_id
   name    = "office.ionity.co.za"
   type    = "MX"
@@ -617,7 +627,7 @@ resource "cloudflare_dns_record" "rec_063" {
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "rec_064" {
+resource "cloudflare_dns_record" "rec_065" {
   zone_id = var.cloudflare_zone_id
   name    = "office.ionity.co.za"
   type    = "TXT"
@@ -627,7 +637,7 @@ resource "cloudflare_dns_record" "rec_064" {
 }
 
 # ── pdf.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_065" {
+resource "cloudflare_dns_record" "rec_066" {
   zone_id = var.cloudflare_zone_id
   name    = "pdf.ionity.co.za"
   type    = "CNAME"
@@ -636,7 +646,7 @@ resource "cloudflare_dns_record" "rec_065" {
   proxied = false
 }
 
-resource "cloudflare_dns_record" "rec_066" {
+resource "cloudflare_dns_record" "rec_067" {
   zone_id = var.cloudflare_zone_id
   name    = "pdf.ionity.co.za"
   type    = "TXT"
@@ -646,7 +656,7 @@ resource "cloudflare_dns_record" "rec_066" {
 }
 
 # ── prep.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_067" {
+resource "cloudflare_dns_record" "rec_068" {
   zone_id = var.cloudflare_zone_id
   name    = "prep.ionity.co.za"
   type    = "CNAME"
@@ -656,7 +666,7 @@ resource "cloudflare_dns_record" "rec_067" {
 }
 
 # ── sally-app.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_068" {
+resource "cloudflare_dns_record" "rec_069" {
   zone_id = var.cloudflare_zone_id
   name    = "sally-app.ionity.co.za"
   type    = "AAAA"
@@ -666,7 +676,7 @@ resource "cloudflare_dns_record" "rec_068" {
 }
 
 # ── sally.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_069" {
+resource "cloudflare_dns_record" "rec_070" {
   zone_id = var.cloudflare_zone_id
   name    = "sally.ionity.co.za"
   type    = "AAAA"
@@ -676,7 +686,7 @@ resource "cloudflare_dns_record" "rec_069" {
 }
 
 # ── scope.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_070" {
+resource "cloudflare_dns_record" "rec_071" {
   zone_id = var.cloudflare_zone_id
   name    = "scope.ionity.co.za"
   type    = "AAAA"
@@ -686,7 +696,7 @@ resource "cloudflare_dns_record" "rec_070" {
 }
 
 # ── scraper.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_071" {
+resource "cloudflare_dns_record" "rec_072" {
   zone_id = var.cloudflare_zone_id
   name    = "scraper.ionity.co.za"
   type    = "AAAA"
@@ -696,7 +706,7 @@ resource "cloudflare_dns_record" "rec_071" {
 }
 
 # ── seo.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_072" {
+resource "cloudflare_dns_record" "rec_073" {
   zone_id = var.cloudflare_zone_id
   name    = "seo.ionity.co.za"
   type    = "AAAA"
@@ -706,7 +716,7 @@ resource "cloudflare_dns_record" "rec_072" {
 }
 
 # ── sip.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_073" {
+resource "cloudflare_dns_record" "rec_074" {
   zone_id = var.cloudflare_zone_id
   name    = "sip.ionity.co.za"
   type    = "CNAME"
@@ -716,7 +726,7 @@ resource "cloudflare_dns_record" "rec_073" {
 }
 
 # ── sky.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_074" {
+resource "cloudflare_dns_record" "rec_075" {
   zone_id = var.cloudflare_zone_id
   name    = "sky.ionity.co.za"
   type    = "AAAA"
@@ -726,7 +736,7 @@ resource "cloudflare_dns_record" "rec_074" {
 }
 
 # ── sso.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_075" {
+resource "cloudflare_dns_record" "rec_076" {
   zone_id = var.cloudflare_zone_id
   name    = "sso.ionity.co.za"
   type    = "AAAA"
@@ -736,7 +746,7 @@ resource "cloudflare_dns_record" "rec_075" {
 }
 
 # ── survey.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_076" {
+resource "cloudflare_dns_record" "rec_077" {
   zone_id = var.cloudflare_zone_id
   name    = "survey.ionity.co.za"
   type    = "AAAA"
@@ -745,8 +755,28 @@ resource "cloudflare_dns_record" "rec_076" {
   proxied = true
 }
 
+# ── taxpilot-ml.ionity.co.za ─────────────────────────────────────────────────────────
+resource "cloudflare_dns_record" "rec_078" {
+  zone_id = var.cloudflare_zone_id
+  name    = "taxpilot-ml.ionity.co.za"
+  type    = "CNAME"
+  content = "5c7cce49-e3dd-4316-95f2-2bfd42e37666.cfargotunnel.com"
+  ttl     = 1
+  proxied = true
+}
+
+# ── taxpilot.ionity.co.za ─────────────────────────────────────────────────────────
+resource "cloudflare_dns_record" "rec_079" {
+  zone_id = var.cloudflare_zone_id
+  name    = "taxpilot.ionity.co.za"
+  type    = "AAAA"
+  content = "100::"
+  ttl     = 1
+  proxied = true
+}
+
 # ── text.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_077" {
+resource "cloudflare_dns_record" "rec_080" {
   zone_id = var.cloudflare_zone_id
   name    = "text.ionity.co.za"
   type    = "CNAME"
@@ -756,7 +786,7 @@ resource "cloudflare_dns_record" "rec_077" {
 }
 
 # ── vm-za.sally.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_078" {
+resource "cloudflare_dns_record" "rec_081" {
   zone_id = var.cloudflare_zone_id
   name    = "vm-za.sally.ionity.co.za"
   type    = "CNAME"
@@ -766,7 +796,7 @@ resource "cloudflare_dns_record" "rec_078" {
 }
 
 # ── www.ionity.co.za ─────────────────────────────────────────────────────────
-resource "cloudflare_dns_record" "rec_079" {
+resource "cloudflare_dns_record" "rec_082" {
   zone_id = var.cloudflare_zone_id
   name    = "www.ionity.co.za"
   type    = "CNAME"

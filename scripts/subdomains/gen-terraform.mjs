@@ -1,10 +1,10 @@
-// Generate terraform/dns.tf from the exported Cloudflare DNS records (_work/dns-export.json)
-// Run: node _work/gen-terraform.mjs
+// Generate terraform/dns.tf from the exported Cloudflare DNS records (terraform/dns-export.json)
+// Run: node scripts/subdomains/gen-terraform.mjs
 import fs from 'node:fs'
 import path from 'node:path'
 
 const ROOT = process.cwd()
-const records = JSON.parse(fs.readFileSync(path.join(ROOT, '_work', 'dns-export.json'), 'utf8'))
+const records = JSON.parse(fs.readFileSync(path.join(ROOT, 'terraform', 'dns-export.json'), 'utf8'))
 const zone = 'ionity.co.za'
 const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\r?\n/g, '\\n')
 
