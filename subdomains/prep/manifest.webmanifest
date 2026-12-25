@@ -1,7 +1,7 @@
 {
-  "name": "Prep — Citation-verified legal AI by Ionity",
+  "name": "Prep — Legal help, guided by AI | IONITY Global",
   "short_name": "Prep",
-  "description": "Citation-locked South African legal research, prepared matter briefs, an encrypted Vault, drafting studio, filing guide and Self-Help document packs.",
+  "description": "Tell Prep what happened. Get the right South African legal path, verified legislation, guided Self-Help packs and an encrypted Vault. An IONITY Global product.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

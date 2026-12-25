@@ -1,0 +1,26 @@
+{
+  "name": "IONITY NFT — Ionity Global (Pty) Ltd",
+  "short_name": "IONITY NFT",
+  "description": "Mint official Ionity Global brand assets as ERC-721 tokens on Ethereum Mainnet. Building Tomorrow, Today. Proudly South African.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07080d",
+  "theme_color": "#07080d",
+  "lang": "en-ZA",
+  "categories": ["finance", "business", "design"],
+  "icons": [
+    { "src": "/assets/ionity/ionity-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/ionity/ionity-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/ionity/ionity-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/ionity/ionity-favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Mint Studio", "url": "/#home" },
+    { "name": "Collection", "url": "/#collect" },
+    { "name": "Brand Kit", "url": "/#brand" },
+    { "name": "Explorer", "url": "/#tracker" }
+  ]
+}

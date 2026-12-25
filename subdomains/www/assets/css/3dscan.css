@@ -1,0 +1,525 @@
+/* ============================================================================
+   IONITY GLOBAL · 3dscan.css
+   Bespoke visual styling for www.ionity.co.za/3dscan
+   Extends assets/css/ionity.css?v=204 cleanly without overriding global pages.
+   ========================================================================== */
+
+body.page-3dscan {
+  background: #05070d;
+}
+body.page-3dscan .bg-field {
+  opacity: .32;
+}
+
+/* Cursor-reactive architectural LiDAR dot-spotlight overlay */
+.scan-spotlight {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(0, 210, 255, 0.34) 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(300px circle at var(--scan-mx, 50%) var(--scan-my, 42%), #000 0%, transparent 74%);
+          mask-image: radial-gradient(300px circle at var(--scan-mx, 50%) var(--scan-my, 42%), #000 0%, transparent 74%);
+}
+
+/* Subtle horizontal sweeping scanline across viewport */
+@media (prefers-reduced-motion: no-preference) {
+  .scan-sweep-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 2px;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent 5%, rgba(0, 210, 255, 0.55) 35%, rgba(255, 149, 0, 0.45) 50%, rgba(0, 210, 255, 0.55) 65%, transparent 95%);
+    box-shadow: 0 0 22px rgba(0, 210, 255, 0.45);
+    opacity: 0.42;
+    animation: scanSweepY 9s linear infinite;
+  }
+  @keyframes scanSweepY {
+    0%   { top: -4px; opacity: 0; }
+    8%   { opacity: 0.45; }
+    92%  { opacity: 0.45; }
+    100% { top: 100vh; opacity: 0; }
+  }
+}
+
+/* Hero composition */
+.scan-hero {
+  min-height: 94svh;
+  padding-block: calc(var(--nav-h) + 2.4rem) 4.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+.scan-hero .inner {
+  max-width: 78ch;
+  z-index: 3;
+  padding-inline: var(--gutter);
+}
+.scan-hero h1 {
+  font-size: clamp(2.15rem, 1.35rem + 3.6vw, 4.55rem);
+  line-height: 1.07;
+  margin: .95rem auto 1.1rem;
+  max-width: 19ch;
+}
+.scan-hero .lead {
+  max-width: 60ch;
+  margin-inline: auto;
+  font-size: clamp(.98rem, .92rem + .35vw, 1.18rem);
+}
+
+/* Live 3D Backdrop Mode Switcher + Telemetry HUD */
+.scan-hud-bar {
+  margin: 2rem auto 0;
+  max-width: 820px;
+  padding: .85rem 1.1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 210, 255, .28);
+  background: rgba(8, 12, 22, .68);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+          backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .52), inset 0 1px 0 rgba(255, 255, 255, .08);
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+}
+.scan-modes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .55rem;
+}
+.scan-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .48rem .95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .03);
+  color: var(--ice);
+  font-family: var(--f-mono);
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  transition: .25s var(--ease);
+}
+.scan-mode-btn svg { width: 14px; height: 14px; flex: none; }
+.scan-mode-btn:hover {
+  border-color: var(--cyan);
+  color: #fff;
+  background: rgba(0, 210, 255, .12);
+}
+.scan-mode-btn.active {
+  border-color: var(--cyan);
+  background: linear-gradient(120deg, rgba(0, 121, 227, .35), rgba(0, 210, 255, .22));
+  color: #fff;
+  box-shadow: 0 0 20px rgba(0, 210, 255, .32);
+}
+.scan-mode-btn[data-scan-mode="housing"].active {
+  border-color: var(--orange);
+  background: linear-gradient(120deg, rgba(255, 149, 0, .28), rgba(0, 210, 255, .16));
+  box-shadow: 0 0 20px rgba(255, 149, 0, .3);
+}
+
+.scan-telem {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem 1.4rem;
+  padding-top: .65rem;
+  border-top: 1px dashed rgba(255, 255, 255, .1);
+  font-family: var(--f-mono);
+  font-size: .64rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: rgba(220, 238, 255, .82);
+}
+.scan-telem span b {
+  color: var(--cyan);
+  font-weight: 600;
+}
+.scan-telem span.warm b {
+  color: var(--orange);
+}
+
+/* Calibration Corner Reticles on Premium 3D Scan Cards */
+.scan-card {
+  position: relative;
+  padding: 1.85rem;
+  border-radius: var(--radius);
+  background: linear-gradient(165deg, rgba(14, 18, 30, .86), rgba(7, 9, 16, .92));
+  border: 1px solid rgba(0, 210, 255, .18);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .38s var(--ease), border-color .35s, box-shadow .38s;
+  box-shadow: 0 18px 46px -26px rgba(0, 0, 0, .8);
+}
+.scan-card::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  pointer-events: none;
+  border-radius: 10px;
+  background:
+    linear-gradient(var(--cyan), var(--cyan)) top left / 14px 1.5px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) top left / 1.5px 14px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) top right / 14px 1.5px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) top right / 1.5px 14px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) bottom left / 14px 1.5px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) bottom left / 1.5px 14px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) bottom right / 14px 1.5px no-repeat,
+    linear-gradient(var(--cyan), var(--cyan)) bottom right / 1.5px 14px no-repeat;
+  opacity: .22;
+  transition: opacity .35s;
+}
+.scan-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 210, 255, .52);
+  box-shadow: 0 24px 60px -24px rgba(0, 210, 255, .32);
+}
+.scan-card:hover::after { opacity: .82; }
+.scan-card.accent-warm { border-color: rgba(255, 149, 0, .24); }
+.scan-card.accent-warm::after {
+  background:
+    linear-gradient(var(--orange), var(--orange)) top left / 14px 1.5px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) top left / 1.5px 14px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) top right / 14px 1.5px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) top right / 1.5px 14px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) bottom left / 14px 1.5px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) bottom left / 1.5px 14px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) bottom right / 14px 1.5px no-repeat,
+    linear-gradient(var(--orange), var(--orange)) bottom right / 1.5px 14px no-repeat;
+}
+.scan-card.accent-warm:hover {
+  border-color: rgba(255, 149, 0, .62);
+  box-shadow: 0 24px 60px -24px rgba(255, 149, 0, .28);
+}
+
+/* Bespoke Unique 3D Scan Icon Badge */
+.scan-ico {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.2rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, rgba(0, 210, 255, .20), rgba(0, 121, 227, .08));
+  border: 1px solid rgba(0, 210, 255, .36);
+  color: var(--cyan);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 10px 24px rgba(0, 121, 227, .3);
+  transition: transform .45s var(--ease-out), box-shadow .35s;
+}
+.scan-ico svg {
+  width: 34px;
+  height: 34px;
+  filter: drop-shadow(0 0 8px rgba(0, 210, 255, .5));
+  transition: transform .45s var(--ease-out);
+}
+.scan-ico::before {
+  content: "";
+  position: absolute;
+  inset: -40% -20%;
+  background: linear-gradient(180deg, transparent 42%, rgba(0, 232, 255, .5) 50%, transparent 58%);
+  transform: translateY(-100%);
+  transition: transform .7s var(--ease);
+}
+.scan-card:hover .scan-ico {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 16px 34px rgba(0, 210, 255, .38);
+}
+.scan-card:hover .scan-ico::before {
+  transform: translateY(100%);
+}
+.scan-card:hover .scan-ico svg { transform: scale(1.08); }
+
+.scan-card.accent-warm .scan-ico {
+  background: linear-gradient(145deg, rgba(255, 149, 0, .24), rgba(255, 178, 62, .06));
+  border-color: rgba(255, 149, 0, .44);
+  color: var(--orange);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 10px 24px rgba(255, 149, 0, .24);
+}
+.scan-card.accent-warm .scan-ico svg {
+  filter: drop-shadow(0 0 8px rgba(255, 149, 0, .55));
+}
+.scan-card.accent-violet .scan-ico {
+  background: linear-gradient(145deg, rgba(122, 92, 255, .24), rgba(0, 210, 255, .08));
+  border-color: rgba(145, 118, 255, .44);
+  color: #b79eff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 10px 24px rgba(122, 92, 255, .28);
+}
+.scan-card.accent-good .scan-ico {
+  background: linear-gradient(145deg, rgba(43, 229, 160, .22), rgba(0, 210, 255, .08));
+  border-color: rgba(43, 229, 160, .42);
+  color: var(--good);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 10px 24px rgba(43, 229, 160, .22);
+}
+
+.scan-card h3 {
+  font-size: clamp(1.12rem, 1rem + .45vw, 1.35rem);
+  margin-bottom: .55rem;
+  color: #fff;
+}
+.scan-card p {
+  font-size: .92rem;
+  line-height: 1.62;
+  opacity: .9;
+}
+.scan-spec-line {
+  font-family: var(--f-mono);
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: .45rem;
+}
+.scan-card.accent-warm .scan-spec-line { color: var(--orange); }
+.scan-card.accent-violet .scan-spec-line { color: #b79eff; }
+.scan-card.accent-good .scan-spec-line { color: var(--good); }
+
+.scan-bullets {
+  margin: .95rem 0 0;
+  display: grid;
+  gap: .42rem;
+  font-size: .86rem;
+}
+.scan-bullets li {
+  position: relative;
+  padding-left: 1.15rem;
+  color: rgba(238, 244, 255, .92);
+}
+.scan-bullets li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--cyan);
+}
+.scan-card.accent-warm .scan-bullets li::before { color: var(--orange); }
+
+.scan-card-foot {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  border-top: 1px dashed rgba(255, 255, 255, .09);
+}
+.scan-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-family: var(--f-mono);
+  font-size: .7rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  transition: color .2s, transform .25s;
+}
+.scan-link svg { width: 15px; height: 15px; transition: transform .25s; }
+.scan-link:hover { color: #fff; }
+.scan-link:hover svg { transform: translateX(4px); }
+.scan-card.accent-warm .scan-link { color: var(--orange); }
+
+/* Precision Scale Spectrum */
+.scale-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  position: relative;
+}
+@media (max-width: 960px) { .scale-track { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 580px) { .scale-track { grid-template-columns: 1fr; } }
+
+.scale-node {
+  padding: 1.45rem;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 210, 255, .22);
+  background: linear-gradient(180deg, rgba(13, 18, 32, .85), rgba(7, 9, 15, .92));
+  position: relative;
+}
+.scale-node .tol {
+  font-family: var(--f-stencil);
+  font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+  font-weight: 700;
+  color: var(--cyan);
+  line-height: 1.1;
+}
+.scale-node.warm .tol { color: var(--orange); }
+.scale-node .range {
+  font-family: var(--f-mono);
+  font-size: .66rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ice);
+  margin: .35rem 0 .65rem;
+}
+.scale-node h4 {
+  font-size: 1rem;
+  margin-bottom: .35rem;
+}
+.scale-node p {
+  font-size: .84rem;
+  opacity: .88;
+}
+.scale-meter {
+  margin-top: .9rem;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .08);
+  overflow: hidden;
+}
+.scale-meter i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--grad);
+}
+.scale-node.warm .scale-meter i { background: var(--grad-warm); }
+
+/* Deliverables Specification Table */
+.scan-tbl-wrap {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 210, 255, .24);
+  background: rgba(9, 12, 22, .84);
+}
+.scan-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+  min-width: 640px;
+}
+.scan-tbl th, .scan-tbl td {
+  padding: .95rem 1.1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  text-align: left;
+  vertical-align: top;
+}
+.scan-tbl th {
+  background: rgba(0, 210, 255, .11);
+  color: var(--cyan);
+  font-family: var(--f-mono);
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.scan-tbl tr:last-child td { border-bottom: 0; }
+.scan-tbl code {
+  font-family: var(--f-mono);
+  font-size: .76rem;
+  padding: .18rem .46rem;
+  border-radius: 6px;
+  background: rgba(0, 210, 255, .1);
+  border: 1px solid rgba(0, 210, 255, .24);
+  color: var(--ice);
+  white-space: nowrap;
+  display: inline-block;
+  margin: .12rem .2rem .12rem 0;
+}
+
+/* Booking 4-step workflow */
+.book-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem;
+}
+@media (max-width: 960px) { .book-steps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 580px) { .book-steps { grid-template-columns: 1fr; } }
+.book-step {
+  padding: 1.45rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  background: linear-gradient(170deg, rgba(14, 18, 30, .86), rgba(7, 9, 16, .92));
+  position: relative;
+}
+.book-step .num {
+  font-family: var(--f-stencil);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--cyan);
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .5rem;
+}
+.book-step.highlight {
+  border-color: rgba(255, 149, 0, .42);
+  box-shadow: 0 0 32px rgba(255, 149, 0, .12);
+}
+.book-step.highlight .num { color: var(--orange); }
+.book-step h4 { font-size: 1.02rem; margin-bottom: .4rem; }
+.book-step p { font-size: .86rem; opacity: .88; }
+
+/* Industries pills wall */
+.sector-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: .85rem;
+}
+@media (max-width: 1020px) { .sector-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .sector-grid { grid-template-columns: repeat(2, 1fr); } }
+.sector-chip {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  padding: .9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  background: rgba(12, 16, 28, .75);
+  font-family: var(--f-mono);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--text);
+  transition: border-color .25s, transform .25s, background .25s;
+}
+.sector-chip svg {
+  width: 20px;
+  height: 20px;
+  color: var(--cyan);
+  flex: none;
+}
+.sector-chip:hover {
+  border-color: var(--cyan);
+  background: rgba(0, 210, 255, .1);
+  transform: translateY(-3px);
+}
+
+/* Booking CTA Showcase Box */
+.scan-cta-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: clamp(2rem, 5vw, 3.6rem);
+  border: 1px solid rgba(0, 210, 255, .38);
+  background:
+    radial-gradient(90% 110% at 10% 0%, rgba(0, 210, 255, .16), transparent 55%),
+    radial-gradient(80% 100% at 95% 100%, rgba(255, 149, 0, .14), transparent 55%),
+    rgba(10, 14, 24, .92);
+  box-shadow: 0 30px 70px -24px rgba(0, 0, 0, .85), 0 0 42px rgba(0, 210, 255, .14);
+  text-align: center;
+}
+.scan-cta-box .btn-enquire {
+  padding: .98rem 2rem;
+  font-size: .78rem;
+  letter-spacing: .14em;
+}
+.aeo-answer {
+  border-left: 3px solid var(--cyan);
+  padding: 1rem 1.25rem;
+  background: rgba(0, 210, 255, .07);
+  border-radius: 0 14px 14px 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0 auto 2rem;
+  max-width: 82ch;
+}

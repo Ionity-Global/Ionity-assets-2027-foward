@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iam — The Bible, offline. With Scribe.</title>
+<meta name="description" content="Iam: 56 offline Bible translations with Scribe, an AI that runs on your phone. Reading plans, search by feeling, notes. By Ionity Global (Pty) Ltd, Centurion, South Africa.">
+<meta name="author" content="Johan Wilhelm van Antwerp · Ionity Global (Pty) Ltd">
+<meta name="theme-color" content="#0d1b2a">
+<!-- Link previews (WhatsApp, Facebook, X, LinkedIn, Telegram) -->
+<meta property="og:site_name" content="Iam">
+<meta property="og:title" content="Iam — The Bible, offline. With Scribe.">
+<meta property="og:description" content="56 translations · AI companion on your phone · reading plans · search by feeling · share links that open the verse.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ionity.today/iam/">
+<meta property="og:image" content="https://iam-ionity.web.app/social-card.png">
+<meta property="og:image:secure_url" content="https://iam-ionity.web.app/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Iam — the offline Bible with Scribe, by Ionity Global">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Iam — The Bible, offline. With Scribe.">
+<meta name="twitter:description" content="56 translations · AI companion on your phone · reading plans · search by feeling.">
+<meta name="twitter:image" content="https://iam-ionity.web.app/social-card.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="canonical" href="https://www.ionity.today/iam/">
+<style>
+  :root{--navy:#0d1b2a;--gold:#e8b964;--cream:#f6f1e7;--spark:#00c6ff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,"Iowan Old Style",serif;background:radial-gradient(circle at 50% 20%,#15304a 0%,var(--navy) 55%,#070d15 100%);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .card{max-width:520px;width:100%;text-align:center}
+  img.mark{width:140px;height:140px;border-radius:32px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  h1{font-size:56px;letter-spacing:6px;margin:18px 0 4px}
+  .sub{color:var(--gold);font-size:22px;margin:0 0 18px}
+  p{color:rgba(255,255,255,.75);line-height:1.6;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px}
+  .verse{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px;margin:18px 0;text-align:left;display:none}
+  .verse b{color:var(--gold);font-family:system-ui,sans-serif;letter-spacing:1px;font-size:13px}
+  .btn{display:inline-block;background:var(--gold);color:var(--navy);font-family:system-ui,sans-serif;font-weight:800;padding:14px 32px;border-radius:999px;text-decoration:none;margin:6px}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);font-weight:600}
+  .feat{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px}
+  .feat span{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.5px;border:1px solid rgba(232,185,100,.45);border-radius:999px;padding:6px 12px;color:var(--gold)}
+  footer{margin-top:28px;font-family:system-ui,sans-serif;font-size:12px;color:rgba(255,255,255,.4);letter-spacing:.5px}
+  footer a{color:inherit}
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="mark" src="icon-512.png" alt="Iam mark — a pillar of light rising from an open book">
+  <h1>Iam</h1>
+  <p class="sub">The Bible, offline. With Scribe.</p>
+  <div class="verse" id="verse"><b id="vref"></b><p id="vtext" style="margin:6px 0 0;color:#fff"></p></div>
+  <p>56 translations in 36 languages · an AI companion that runs on your phone · reading plans with Old ↔ New Testament links · search by feeling · notes on every verse · share links that open straight back into Iam.</p>
+  <div class="feat"><span>Offline</span><span>Private</span><span>English · Afrikaans (soon) · Setswana · isiZulu (soon) · Shona · Swahili · +30</span></div>
+  <a class="btn" id="open" href="#">Open in Iam</a>
+  <a class="btn ghost" href="https://play.google.com/store/apps/details?id=io.ionity.iam">Get it on Google Play</a>
+  <footer>Ionity Global (Pty) Ltd · Centurion, South Africa · Johan Wilhelm van Antwerp · Policy 986 AED<br>© 2018–2026 Antwerp Designs | Ionity (Pty) Ltd · <a href="privacy.html">Privacy</a> · <a href="https://www.ionity.co.za">ionity.co.za</a><br>Building Tomorrow, Today.</footer>
+</main>
+<script>
+  // Deep link hand-off: ?ref=JHN.3.16&t=eng-web → iam://read?ref=…&t=…
+  const q = new URLSearchParams(location.search);
+  const ref = q.get('ref'); const t = q.get('t');
+  const app = 'iam://read' + (ref ? '?ref=' + encodeURIComponent(ref) + (t ? '&t=' + encodeURIComponent(t) : '') : '');
+  const btn = document.getElementById('open'); btn.href = app;
+  const BOOKS = {GEN:'Genesis',EXO:'Exodus',LEV:'Leviticus',NUM:'Numbers',DEU:'Deuteronomy',JOS:'Joshua',JDG:'Judges',RUT:'Ruth','1SA':'1 Samuel','2SA':'2 Samuel','1KI':'1 Kings','2KI':'2 Kings','1CH':'1 Chronicles','2CH':'2 Chronicles',EZR:'Ezra',NEH:'Nehemiah',EST:'Esther',JOB:'Job',PSA:'Psalm',PRO:'Proverbs',ECC:'Ecclesiastes',SNG:'Song of Songs',ISA:'Isaiah',JER:'Jeremiah',LAM:'Lamentations',EZK:'Ezekiel',DAN:'Daniel',HOS:'Hosea',JOL:'Joel',AMO:'Amos',OBA:'Obadiah',JON:'Jonah',MIC:'Micah',NAM:'Nahum',HAB:'Habakkuk',ZEP:'Zephaniah',HAG:'Haggai',ZEC:'Zechariah',MAL:'Malachi',MAT:'Matthew',MRK:'Mark',LUK:'Luke',JHN:'John',ACT:'Acts',ROM:'Romans','1CO':'1 Corinthians','2CO':'2 Corinthians',GAL:'Galatians',EPH:'Ephesians',PHP:'Philippians',COL:'Colossians','1TH':'1 Thessalonians','2TH':'2 Thessalonians','1TI':'1 Timothy','2TI':'2 Timothy',TIT:'Titus',PHM:'Philemon',HEB:'Hebrews',JAS:'James','1PE':'1 Peter','2PE':'2 Peter','1JN':'1 John','2JN':'2 John','3JN':'3 John',JUD:'Jude',REV:'Revelation'};
+  if (ref) {
+    const [b, c, v] = ref.split('.');
+    const label = (BOOKS[b] || b) + ' ' + c + (v ? ':' + v : '');
+    document.title = label + ' — Iam';
+    document.getElementById('vref').textContent = label.toUpperCase();
+    document.getElementById('vtext').textContent = 'Open this passage in Iam to read it in your translation.';
+    document.getElementById('verse').style.display = 'block';
+    if (/Android/i.test(navigator.userAgent)) setTimeout(() => { location.href = app; }, 350);
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ionity Assets — Official Asset Library | Ionity Global</title>
+<meta name="description" content="Ionity Global's official digital asset library — brand logos, icons, templates, media and design tokens for product design, software development and cloud infrastructure teams. Search, preview and download every asset.">
+<meta name="keywords" content="Ionity Global assets, Ionity brand kit, brand logos, icons, design tokens, cloud infrastructure, product design, RAG, MCP, software development, engineers, South Africa, Gauteng, Centurion">
+<meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+<meta name="theme-color" content="#07080D">
+<link rel="canonical" href="https://assets.ionity.co.za/">
+<link rel="icon" href="assets/ionity-favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ionity Global">
+<meta property="og:title" content="Ionity Assets — Official Asset Library">
+<meta property="og:description" content="Every Ionity Global brand asset in one place — logos, icons, templates, media and tokens. Built for product teams and engineers.">
+<meta property="og:url" content="https://assets.ionity.co.za/">
+<meta property="og:image" content="https://assets.ionity.co.za/assets/social/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ionity Assets — Official Asset Library">
+<meta name="twitter:description" content="Every Ionity Global brand asset in one place — logos, icons, templates, media and tokens.">
+<meta name="twitter:image" content="https://assets.ionity.co.za/assets/social/og-cover.png">
+<link rel="preload" href="catalog.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://www.ionity.co.za/#org","name":"Ionity Global (Pty) Ltd","url":"https://www.ionity.co.za/","logo":"https://assets.ionity.co.za/assets/wordmark.png","email":"ai@ionity.today","telephone":"+27 646 999 877","address":{"@type":"PostalAddress","addressLocality":"Centurion","addressRegion":"Gauteng","addressCountry":"ZA"},"sameAs":["https://www.ionity.co.za/","https://index.ionity.co.za/"]},
+ {"@type":"WebSite","@id":"https://assets.ionity.co.za/#site","name":"Ionity Assets","url":"https://assets.ionity.co.za/","publisher":{"@id":"https://www.ionity.co.za/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://assets.ionity.co.za/?q={search_term_string}"},"query-input":"required name=search_term_string"}},
+ {"@type":"WebPage","@id":"https://assets.ionity.co.za/#webpage","url":"https://assets.ionity.co.za/","name":"Ionity Assets — Official Asset Library","isPartOf":{"@id":"https://assets.ionity.co.za/#site"},"about":{"@type":"Thing","name":"Ionity Global brand assets"}}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead" data-tilt>
+  <div class="masthead-inner">
+    <a class="brand" href="/" aria-label="Ionity Assets home">
+      <img src="assets/ai-mark-white.png" alt="" width="28" height="28" class="brand-mark">
+      <span class="brand-word">IONITY <em>ASSETS</em></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#collections">Collections</a>
+      <a href="#library">Library</a>
+      <a href="https://www.ionity.co.za/" target="_blank" rel="noopener">ionity.co.za</a>
+    </nav>
+    <button class="auth-btn" id="auth-btn" type="button" aria-haspopup="dialog">Sign in</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-copy" data-tilt>
+      <p class="kicker"><span class="dot" aria-hidden="true"></span> Ionity Global · Policy 986 AED</p>
+      <h1 class="headline" data-text="Ionity Assets">Ionity <span class="outline">Assets</span></h1>
+      <p class="lede">Every brand asset — logos, icons, templates, media and tokens — in one place. Built for product teams and engineers.</p>
+    </div>
+    <dl class="stats" aria-label="Library statistics">
+      <div class="stat"><dt id="stat-assets">—</dt><dd>Assets</dd></div>
+      <div class="stat"><dt id="stat-collections">—</dt><dd>Collections</dd></div>
+      <div class="stat"><dt id="stat-formats">—</dt><dd>Formats</dd></div>
+      <div class="stat"><dt id="stat-size">—</dt><dd>Total</dd></div>
+    </dl>
+  </section>
+
+  <section class="collections" id="collections" aria-labelledby="collections-title">
+    <div class="section-head">
+      <h2 id="collections-title">Collections</h2>
+      <p class="section-sub">Jump to a range</p>
+    </div>
+    <div class="chips" id="collection-chips" role="tablist" aria-label="Collections"></div>
+  </section>
+
+  <section class="library" id="library" aria-labelledby="library-title">
+    <div class="section-head">
+      <h2 id="library-title">Library</h2>
+      <p class="section-sub" id="result-count" aria-live="polite"></p>
+    </div>
+    <div class="controls">
+      <label class="search" for="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="search" type="search" placeholder="Search assets by name, type or collection…" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="select" for="format">
+        <span class="sr">Format</span>
+        <select id="format" aria-label="Filter by format"></select>
+      </label>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="empty" id="empty" hidden>
+      <p>No assets match that search.</p>
+      <button type="button" class="ghost" id="clear-filters">Clear filters</button>
+    </div>
+    <div class="more-wrap"><button type="button" class="ghost" id="load-more" hidden>Load more</button></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p class="foot-brand">IONITY GLOBAL (PTY) LTD · Policy 986 AED · All Rights Reserved</p>
+    <p class="foot-links">
+      <a href="https://www.ionity.co.za/" target="_blank" rel="noopener">ionity.co.za</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://index.ionity.co.za/" target="_blank" rel="noopener">index.ionity.co.za</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:ai@ionity.today">ai@ionity.today</a>
+      <span aria-hidden="true">·</span>
+      <a href="tel:+27646999877">+27 646 999 877</a>
+    </p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="auth-dialog" id="auth-dialog">
+  <form method="dialog" class="auth-card">
+    <button class="close" value="close" aria-label="Close">×</button>
+    <h2>Sign in</h2>
+    <p class="auth-sub">Access is restricted to authorised Ionity accounts.</p>
+    <label class="field" for="auth-email">
+      <span>Work email</span>
+      <input id="auth-email" type="email" name="email" autocomplete="email" placeholder="name@company.com" required>
+    </label>
+    <label class="field" for="auth-pass">
+      <span>Password</span>
+      <input id="auth-pass" type="password" name="password" autocomplete="current-password" required>
+    </label>
+    <button type="button" class="primary" id="auth-go">Continue</button>
+    <p class="auth-msg" id="auth-msg" role="status"></p>
+  </form>
+</dialog>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

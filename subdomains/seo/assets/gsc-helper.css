@@ -1,0 +1,42 @@
+/* Google Search Console Setup Assistant — shared report styles (used by /tools/search-console-helper/ and /presence/) */
+.gsc-summary{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}
+.gsc-chip{font:500 11.5px/1.4 var(--mono,monospace);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg-soft,#f5f6fb);color:var(--ink-soft,#454b5c)}
+.gsc-chip-ok{color:#0a8f6e;border-color:rgba(10,143,110,.35);background:rgba(10,143,110,.08)}
+.gsc-chip-warn{color:#9a6200;border-color:rgba(184,134,11,.4);background:rgba(184,134,11,.10)}
+.gsc-chip-cf{color:#b45309;border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.12)}
+.gsc-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.gsc-bar .tool-msg{min-height:0;margin:0}
+.gsc-btn,.gsc-act{font:600 12.5px/1 'Roboto',system-ui,sans-serif;border-radius:999px;padding:8px 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.gsc-btn{padding:9px 14px;font-size:13px}
+.gsc-act{border:1px solid var(--line);background:var(--card,#fff);color:var(--purple,#5746e3)}
+.gsc-act:hover{border-color:var(--purple,#5746e3);background:rgba(87,70,227,.06)}
+.gsc-act-primary{border-color:transparent;background:var(--grad,linear-gradient(100deg,#5746e3,#00a9d4));color:#fff}
+.gsc-act-primary:hover{background:var(--grad,linear-gradient(100deg,#5746e3,#00a9d4));filter:brightness(1.05)}
+.gsc-mini{font:500 11px/1.3 var(--mono,monospace);border:1px solid var(--line);background:var(--bg-soft,#f5f6fb);color:var(--ink-soft,#454b5c);border-radius:7px;padding:5px 7px;cursor:pointer;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gsc-mini:hover{border-color:var(--purple,#5746e3);color:var(--purple,#5746e3)}
+.gsc-copied{color:#0a8f6e!important;border-color:rgba(10,143,110,.4)!important}
+.gsc-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:gscstep}
+.gsc-step{counter-increment:gscstep;position:relative;border:1px solid var(--line);border-radius:12px;background:var(--card,#fff);padding:10px 12px 10px 44px}
+.gsc-step::before{content:counter(gscstep);position:absolute;left:11px;top:11px;width:23px;height:23px;border-radius:8px;background:var(--bg-soft,#eef0f8);color:var(--muted,#6b7280);display:grid;place-items:center;font:700 11px/1 var(--mono,monospace)}
+.gsc-step.gsc-ok::before{background:rgba(10,143,110,.12);color:#0a8f6e}
+.gsc-step.gsc-warn::before{background:rgba(184,134,11,.15);color:#9a6200}
+.gsc-step.gsc-todo::before{background:var(--grad,linear-gradient(100deg,#5746e3,#00a9d4));color:#fff}
+.gsc-step-head{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:3px}
+.gsc-step-head strong{font-size:13.5px;color:var(--ink,#141824)}
+.gsc-badge{font:700 9.5px/1 var(--mono,monospace);letter-spacing:.05em;padding:4px 6px;border-radius:5px;white-space:nowrap}
+.gsc-badge-ok{background:rgba(10,143,110,.12);color:#0a8f6e}
+.gsc-badge-warn{background:rgba(184,134,11,.15);color:#9a6200}
+.gsc-badge-todo{background:rgba(87,70,227,.12);color:#5746e3}
+.gsc-badge-info{background:rgba(110,120,140,.12);color:var(--muted,#6b7280)}
+.gsc-step-detail{margin:0;font-size:12.8px;line-height:1.55;color:var(--ink-soft,#454b5c);overflow-wrap:anywhere}
+.gsc-step-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.gsc-step-actions .gsc-act,.gsc-step-actions .gsc-mini{font-size:11.5px;padding:6px 9px}
+.gsc-notes{margin-top:12px;border:1px solid rgba(87,70,227,.25);background:linear-gradient(135deg,rgba(87,70,227,.05),rgba(0,179,156,.05));border-radius:12px;padding:11px 13px}
+.gsc-notes-title{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--ink,#141824)}
+.gsc-notes p{margin:0 0 5px;font-size:12.5px;line-height:1.55;color:var(--ink-soft,#454b5c)}
+.gsc-notes p:last-child{margin-bottom:0}
+.gsc-notes a{color:var(--purple,#5746e3);font-weight:600}
+.gsc-tool-form{display:grid;gap:10px}
+.gsc-tool-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:var(--ink,#141824)}
+.gsc-tool-form label small{font-weight:400;color:var(--muted,#6b7280);font-size:12px}
+@media (max-width:640px){.gsc-step{padding:9px 10px 9px 40px}.gsc-step::before{left:9px;top:10px}}

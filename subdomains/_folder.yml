@@ -10,13 +10,13 @@ rights: (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Res
 web: https://www.ionity.co.za
 reference: https://www.ionity.co.za
 updated: 2026-12-25
-version: 1.0.0
+version: 1.1.0
 purpose: >-
   All public assets fetched from every ionity.co.za subdomain on the Cloudflare
   zone (DNS inventory: 79 records / 48 names) — per-subdomain HTML pages, scripts,
   styles, images, icons, fonts, downloads and manifests, deduplicated by content
   hash and grouped by subdomain.
-asset_count: 160
+asset_count: 256
 total_bytes: 111300000
 subdomains_audited:
   - www
@@ -44,9 +44,9 @@ subdomains_audited:
   - text
   - vm-za.sally
 source: https://<subdomain>.ionity.co.za
-dns_inventory: _work/dns-export.json
+dns_inventory: terraform/dns-export.json
 terraform: terraform/
 notes:
   - iam.ionity.co.za, office.ionity.co.za and vm-za.sally.ionity.co.za did not respond over HTTPS at crawl time (SSL / no public response).
-  - 141 duplicate files across subdomains were skipped by content hash (see subdomains/_dupes.json).
+  - 435 duplicate files across subdomains were skipped by content hash (see subdomains/_dupes.json).
   - Full per-file provenance in subdomains/_manifest.json (path, bytes, sha256 per subdomain).

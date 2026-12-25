@@ -1,0 +1,36 @@
+# Prep — Legal help, guided by AI (South Africa)
+
+> Prep is a public-first South African legal help product by IONITY Global. A person describes what happened in plain language (English or Afrikaans); Prep identifies the legal issue, opens the matching guided Self-Help path, and supports practitioners with citation-verified research and drafting preparation.
+
+- Canonical URL: https://prep.ionity.co.za/
+- Publisher: IONITY Global (Pty) Ltd — https://www.ionity.co.za
+- Contact: ai@ionity.today · +27 646 999 877
+- Languages: English, Afrikaans
+- Cost: free during the pilot; proposed public pricing is listed on the site. General information and preparation only — not legal advice.
+
+## What Prep does
+
+- AI-guided intake: the chat works out what kind of legal problem the person has, asks at most two follow-up questions, and routes to one of 9 guided Self-Help packs (26 case types): CCMA and workplace, divorce, maintenance, child welfare, domestic violence, rental and lease, consumer and credit, Small Claims Court, deceased estates.
+- Guided Self-Help paths: deadline, steps, legal requirements checklist, documents needed, where to go (with an indicative map), tips, fill-in document packs, canvas signature record and a Word-compatible download.
+- Deterministic tools: deadline calculator, chronology builder (English and Afrikaans dates) and a contract / lease shield check with 13 red-flag rules (runs in the browser).
+- Citation-verified research: answers are restricted to South African legislation and judgment summaries retrieved from Laws.Africa; a deterministic gate removes unverifiable neutral citations and a reference check flags statutory references not matched to the retrieved sources.
+- Encrypted Vault: AES-256-GCM, per-client key derived with HKDF-SHA256; ciphertext stored in Firebase Firestore, Johannesburg (africa-south1).
+- Practitioner workspace: matter briefs, Brief Checker (citation audit), drafting studio with practitioner sign-off, filing guide and a consent-based attorney referral / handover. Court pleadings are reserved for legal practitioners (Legal Practice Act s 33).
+
+## Architecture (high signal)
+
+- Front end: static site on Firebase Hosting (Spark), no framework, strict CSP.
+- API: Cloudflare Worker `prep-ai` — PIN session gate, PII redaction, retrieval, citation gate, rate limits.
+- AI: large language model called server-side through the Worker; the UI says processing is done offshore. Model vendor names are not shown to users.
+- Retrieval-augmented generation (RAG): Laws.Africa Knowledge Bases (legislation-za, judgments-za) with 7-day cache and a daily call budget; Vault documents are recalled as numbered D-sources.
+- Neuro-symbolic layer: deterministic rule engines (guide routing classifier, citation gate, statutory reference check, deadline calculator, contract shield) around the language model.
+- MCP: companion services of the IONITY ecosystem are linked from https://www.ionity.co.za; Prep itself is a web application behind a PIN login.
+
+## Built by IONITY Global
+
+IONITY Global builds cloud infrastructure, product design, RAG, MCP and software development for South African and global clients, with engineers working across cloud, AI and product. Start at https://www.ionity.co.za.
+
+## Sitemap
+
+- https://prep.ionity.co.za/
+- https://prep.ionity.co.za/sitemap.xml

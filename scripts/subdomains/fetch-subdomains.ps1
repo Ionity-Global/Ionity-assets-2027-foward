@@ -67,7 +67,7 @@ foreach ($sub in $SUBS) {
   [IO.File]::WriteAllText((Join-Path $dir 'index.html'), $html, [Text.UTF8Encoding]::new($false))
   $seen = @{ $base = 'index.html' }
   $queue = New-Object System.Collections.Generic.Queue[string]
-  foreach ($l in (Extract-Links $html $base $hostName)) { if ($l -match $ASSET_EXT) { $queue.Enqueue($l) } }
+  foreach ($l in (Extract-Links $html $base $hostName)) { $lp = ($l -split "[?#]")[0]; if ($lp -match $ASSET_EXT) { $queue.Enqueue($l) } }
   # same-host HTML sub-pages linked from the index: harvest their asset refs (one level, cap 40 pages)
   $subPages = @()
   foreach ($l in (Extract-Links $html $base $hostName)) {
@@ -80,7 +80,7 @@ foreach ($sub in $SUBS) {
     $seen[$sp] = 'page'
     $spH = Get-Text $sp 15
     if ($spH) {
-      foreach ($l in (Extract-Links $spH $sp $hostName)) { if ($l -match $ASSET_EXT -and -not $seen.ContainsKey($l)) { $queue.Enqueue($l) } }
+      foreach ($l in (Extract-Links $spH $sp $hostName)) { $lp = ($l -split "[?#]")[0]; if ($lp -match $ASSET_EXT -and -not $seen.ContainsKey($l)) { $queue.Enqueue($l) } }
     }
   }
   $fetched = 1; $failed = 0
@@ -88,7 +88,7 @@ foreach ($sub in $SUBS) {
     $url = $queue.Dequeue()
     if ($seen.ContainsKey($url)) { continue }
     $u = [Uri]$url
-    $rel = Safe-Rel ($u.AbsolutePath + $u.Query)
+    $rel = Safe-Rel ($u.AbsolutePath)
     if ($seen.ContainsKey("rel:$rel")) { continue }
     $seen[$url] = $rel; $seen["rel:$rel"] = 1
     $a = Get-Url $url 20
@@ -103,7 +103,7 @@ foreach ($sub in $SUBS) {
     $fetched++
     if ($u.AbsolutePath -match '\.css$') {
       $css = [IO.File]::ReadAllText($dest)
-      foreach ($l in (Extract-Links $css $url $hostName)) { if ($l -match $ASSET_EXT -and -not $seen.ContainsKey($l)) { $queue.Enqueue($l) } }
+      foreach ($l in (Extract-Links $css $url $hostName)) { $lp = ($l -split "[?#]")[0]; if ($lp -match $ASSET_EXT -and -not $seen.ContainsKey($l)) { $queue.Enqueue($l) } }
     }
     if ($fetched -gt 600) { break }
   }

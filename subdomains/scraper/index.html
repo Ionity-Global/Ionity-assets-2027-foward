@@ -1,31 +1,115 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="color-scheme" content="light dark" /><title>IONITY Scraper with AEDi — Web Assets, Categorized Offline</title><meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://scraper.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="icon" type="image/svg+xml" href="/assets/scraper-hook-ring.svg" /><script>(function(){try{var t=localStorage.getItem("ionity-scraper-site-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);document.querySelector('meta[name="color-scheme"]').content=t;}}catch(e){}})();</script><style>
-:root{color-scheme:light dark;--ionity-purple:#5746e3;--ionity-teal:#00b39c;--ionity-teal-dark:#008f7d;--ionity-cyan:#00a9d4;--ionity-bg:#ffffff;--ionity-surface-1:#ffffff;--ionity-surface-2:#f3f4f8;--ionity-border:#e4e7ee;--ionity-border-light:#d6dae4;--ionity-text:#141824;--ionity-text-muted:#596175;--ionity-text-dim:#8b93a4;--ok:#17845a;--ok-bg:#e5f6ee;--grad:linear-gradient(135deg,var(--ionity-purple),var(--ionity-teal));--topbar-bg:rgba(255,255,255,0.88);--shadow-sm:0 2px 8px rgba(20,24,36,0.05);--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"Cascadia Code",Consolas,monospace;}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ionity-teal:#00d4b8;--ionity-cyan:#00d2ff;--ionity-bg:#0b0d12;--ionity-surface-1:#151922;--ionity-surface-2:#1a2030;--ionity-border:#232936;--ionity-border-light:#2e3848;--ionity-text:#e7ebf2;--ionity-text-muted:#98a2b3;--ionity-text-dim:#667085;--ok:#3fbf7f;--ok-bg:rgba(31,111,74,0.24);--topbar-bg:rgba(15,19,28,0.88);--shadow-sm:none;}}
-[data-theme="dark"]{--ionity-teal:#00d4b8;--ionity-cyan:#00d2ff;--ionity-bg:#0b0d12;--ionity-surface-1:#151922;--ionity-surface-2:#1a2030;--ionity-border:#232936;--ionity-border-light:#2e3848;--ionity-text:#e7ebf2;--ionity-text-muted:#98a2b3;--ionity-text-dim:#667085;--ok:#3fbf7f;--ok-bg:rgba(31,111,74,0.24);--topbar-bg:rgba(15,19,28,0.88);--shadow-sm:none;}
-*{box-sizing:border-box;}html,body{margin:0;padding:0;background:var(--ionity-bg);color:var(--ionity-text);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased;}a{color:var(--ionity-purple);text-decoration:none;}a:hover{text-decoration:underline;}[data-theme="dark"] a{color:var(--ionity-cyan);}
-.wm-dark{display:none;}.wm-light{display:block;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wm-dark{display:block;}:root:not([data-theme="light"]) .wm-light{display:none;}}[data-theme="dark"] .wm-dark{display:block;}[data-theme="dark"] .wm-light{display:none;}
-.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:16px;padding:12px 24px;background:var(--topbar-bg);backdrop-filter:blur(14px);border-bottom:1px solid var(--ionity-border);}
-.lockup{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-decoration:none;line-height:1;}.lockup img{height:22px;width:auto;}.lockup span{font-size:9.5px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--ionity-text-muted);}.lockup b{color:var(--ionity-purple);}.lockup i{font-style:normal;font-weight:700;background:linear-gradient(90deg,var(--ionity-cyan),var(--ionity-teal));-webkit-background-clip:text;background-clip:text;color:transparent;}
-.spacer{flex:1;}.nav-links{display:flex;align-items:center;gap:18px;font-size:13.5px;font-weight:500;}.nav-links a{color:var(--ionity-text-muted);}
-.theme-btn{width:36px;height:36px;border-radius:9px;cursor:pointer;border:1px solid var(--ionity-border);background:var(--ionity-surface-1);color:var(--ionity-text);font-size:16px;display:inline-grid;place-items:center;}
-.hero{position:relative;overflow:hidden;padding:72px 24px 64px;text-align:center;display:flex;flex-direction:column;align-items:center;}
-.hero-glow{position:absolute;top:48px;left:50%;transform:translateX(-50%);width:min(680px,92vw);height:260px;border-radius:50%;z-index:0;background:radial-gradient(closest-side,rgba(87,70,227,0.20),rgba(0,179,156,0.14) 55%,transparent);filter:blur(36px);pointer-events:none;}
-.hero-inner{position:relative;z-index:1;max-width:780px;display:flex;flex-direction:column;align-items:center;gap:18px;}.node-mark{width:84px;height:84px;filter:drop-shadow(0 8px 22px rgba(0,169,212,0.32));}
-.status-chip{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;padding:5px 14px;border-radius:999px;background:var(--ok-bg);color:var(--ok);border:1px solid rgba(0,179,156,0.30);}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--ok);}
-h1{margin:0;font-size:clamp(36px,6vw,60px);line-height:1.05;font-weight:300;letter-spacing:-1.4px;}h1 .dots i{font-style:normal;font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.lead{margin:0;font-size:18px;color:var(--ionity-text-muted);max-width:640px;}.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;}.pills span{font-size:12.5px;font-weight:500;padding:6px 13px;border-radius:999px;background:var(--ionity-surface-2);border:1px solid var(--ionity-border);}
-.cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px;}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid transparent;cursor:pointer;}.btn-primary{background:var(--grad);color:#fff !important;}.btn-ghost{background:var(--ionity-surface-1);border-color:var(--ionity-border-light);color:var(--ionity-text) !important;box-shadow:var(--shadow-sm);}
-.sec{max-width:1080px;margin:0 auto;padding:42px 24px;}.sec h2{margin:0 0 8px;font-size:28px;font-weight:600;text-align:center;}.sec-sub{margin:0 auto 26px;max-width:620px;text-align:center;color:var(--ionity-text-muted);}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;}.card{background:var(--ionity-surface-1);border:1px solid var(--ionity-border);border-radius:16px;padding:22px;box-shadow:var(--shadow-sm);}.card h3{margin:0 0 6px;font-size:16.5px;}.card p{margin:0;font-size:14px;color:var(--ionity-text-muted);}
-.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--ionity-text-muted);}
-.ep-list{display:flex;flex-direction:column;gap:10px;}.ep{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:10px;background:var(--ionity-surface-2);border:1px solid var(--ionity-border);font:13px/1.3 var(--mono);}.ep-method{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--ionity-purple);color:#fff;}.ep-method.post{background:var(--ionity-teal-dark);}
-footer{border-top:1px solid var(--ionity-border);margin-top:36px;padding:28px 24px;text-align:center;font-size:12.5px;color:var(--ionity-text-dim);}@media (max-width:640px){.nav-links{display:none;}}
-</style></head><body>
-<header class="topbar"><a class="lockup" href="/"><img class="wm-light" src="https://index.ionity.co.za/assets/official/ionity-wordmark-transparent-light.svg" alt="IONITY" /><img class="wm-dark" src="https://index.ionity.co.za/assets/official/ionity-wordmark-transparent-dark.svg" alt="IONITY" /><span>Scraper <b>with</b> <i>AEDi</i></span></a><div class="spacer"></div><nav class="nav-links"><a href="#features">Features</a><a href="#datasets">Datasets</a><a href="#install">Install</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a></nav><button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle theme">◐</button></header>
-<main><section class="hero"><div class="hero-glow"></div><div class="hero-inner"><img class="node-mark" src="/assets/scraper-hook-ring.svg" alt="Scraper Hook Ring Emblem" /><div class="status-chip"><span class="status-dot"></span>Live on Cloudflare Edge · KV Connected</div><h1>Web Assets, Categorized<span class="dots"><i>.</i><i>.</i><i>.</i></span></h1><p class="lead">Capture every image and stripped-down page backdrop. Auto-categorize offline with 17 MB AI + OCR, write top-folder tensor logs, and optionally share stripped ML datasets or trigger scheduled webhooks.</p><div class="pills"><span>All Images &amp; SVGs</span><span>Stripped Backdrop</span><span>17 MB Offline AI + OCR</span><span>Top-Folder Tensor Logs</span><span>Webhooks &amp; Scheduler</span></div><div class="cta-row"><a class="btn btn-primary" href="#datasets">Explore ML Datasets</a><a class="btn btn-ghost" href="/terms">Terms &amp; ML Consent</a><a class="btn btn-ghost" href="/privacy">Privacy Policy</a></div></div></section>
-<section id="datasets" class="sec"><h2>Stripped ML Tensor Datasets &amp; Consent</h2><p class="sec-sub">Scraped images never touch Firebase or Cloudflare. Only consented, PII-stripped tensor vectors and data-type schemas appear here.</p><div class="card"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;"><strong style="font-size:15px;">Live Opt-In Tensor Feed</strong><div style="display:flex;gap:8px;flex-wrap:wrap;"><button id="btn-refresh-ds" class="btn btn-ghost" style="padding:7px 14px;font-size:12.5px;" type="button">Refresh</button><a class="btn btn-primary" style="padding:7px 14px;font-size:12.5px;" href="/api/ml/datasets?format=ndjson" download="ionity-scraper-tensors.ndjson">Export NDJSON</a><a class="btn btn-ghost" style="padding:7px 14px;font-size:12.5px;" href="/terms">Terms &amp; ML Consent</a></div></div><pre id="ds-preview" style="margin:0;padding:12px;border-radius:10px;background:var(--ionity-surface-2);border:1px solid var(--ionity-border);font:12px/1.45 var(--mono);max-height:240px;overflow:auto;">Loading tensor dataset index…</pre></div></section>
-<section id="features" class="sec"><h2>Engineered for precision asset archiving</h2><p class="sec-sub">Manifest V3 Chrome Extension styled with Ionity Global &amp; TaxPilot design tokens (ionity-scraper-prod · ai@ionity.today).</p><div class="grid"><article class="card"><h3>Full-Page Image Scraper</h3><p>Extracts &lt;img&gt;, srcset, lazy-loaded media, &lt;picture&gt;, CSS background-image, inline SVGs, video posters, canvases &amp; favicons.</p></article><article class="card"><h3>Stripped-Down Backdrop Capture</h3><p>Preserves pure computed background colors, gradients &amp; ambient layers inside standalone backdrop.html + backdrop.css + PNG.</p></article><article class="card"><h3>17 MB Static AI + OCR + Tensor Logs</h3><p>Offline Tesseract LSTM + visual feature encoder writes scraper-tensor-log.json and scraper-report.md in the top folder.</p></article><article class="card"><h3>Opt-In ML Consent &amp; Webhooks</h3><p>Explicit T&amp;Cs consent for stripped ML tensor sharing, plus per-account HMAC webhooks and scheduled change-detection re-scrapes.</p></article></div></section>
-<section id="install" class="sec"><div class="split"><div class="card"><h3 style="font-size:20px;margin-bottom:12px;">Quick Start</h3><ol class="steps"><li>Open <code>chrome://extensions</code> and load <code>extension/</code> unpacked.</li><li>Click <strong>Scraper</strong>, accept Terms, and pick <strong>Local</strong> or <strong>Google Drive</strong>.</li><li>Optionally enable ML stripped-tensor sharing or scheduled webhooks in Settings.</li></ol></div><div class="card"><h3 style="font-size:20px;margin-bottom:12px;">Live Edge Endpoints</h3><div class="ep-list"><a class="ep" href="/health"><span><span class="ep-method">GET</span> &nbsp;/health</span><span>Service &amp; KV status</span></a><a class="ep" href="/api/ml/datasets"><span><span class="ep-method">GET</span> &nbsp;/api/ml/datasets</span><span>Stripped ML tensors</span></a><a class="ep" href="/terms"><span><span class="ep-method">GET</span> &nbsp;/terms</span><span>T&amp;Cs &amp; ML Consent</span></a><a class="ep" href="/privacy"><span><span class="ep-method">GET</span> &nbsp;/privacy</span><span>CWS Privacy Policy</span></a><div class="ep"><span><span class="ep-method post">POST</span> /api/ml/tensor</span><span>Opt-in tensor ingest</span></div><div class="ep"><span><span class="ep-method post">POST</span> /api/webhook/test</span><span>Webhook tester</span></div></div></div></div></section></main>
-<footer>© 2026 Ionity Global (Pty) Ltd · Hosted on Cloudflare Workers at <strong>scraper.ionity.co.za</strong> · Contact: <a href="mailto:ai@ionity.today">ai@ionity.today</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy Policy</a></footer>
-<script>(function(){var btn=document.getElementById("theme-toggle");if(btn){btn.addEventListener("click",function(){var cur=document.documentElement.getAttribute("data-theme")||(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");var next=cur==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",next);document.querySelector('meta[name="color-scheme"]').content=next;try{localStorage.setItem("ionity-scraper-site-theme",next);}catch(e){}});}function loadDatasets(){var pre=document.getElementById("ds-preview");if(!pre)return;fetch("/api/ml/datasets").then(function(r){return r.json();}).then(function(d){pre.textContent=JSON.stringify(d,null,2);}).catch(function(e){pre.textContent="Dataset fetch error: "+e;});}var ref=document.getElementById("btn-refresh-ds");if(ref)ref.addEventListener("click",loadDatasets);loadDatasets();})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f9ceaf6c931841',t:'MTc5ODIyMjI3Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f9ceaf6c931841',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0b0d12" />
+  <title>IONITY Scraper with AEDi — Web Assets, Categorised Offline</title>
+  <meta name="description" content="Capture every image and stripped-down page backdrop in one click. Categorise offline with the built-in 17 MB AI + OCR engine and save to Local Downloads or your own Google Drive." />
+  <meta name="robots" content="index,follow" />
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://scraper.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://scraper.ionity.co.za/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/scraper-hook-ring.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="IONITY Scraper" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IONITY Global" />
+  <meta property="og:title" content="IONITY Scraper with AEDi — Web Assets, Categorised Offline" />
+  <meta property="og:description" content="Capture every image and stripped-down page backdrop, categorised offline with a 17 MB AI + OCR engine. No data is kept." />
+  <meta property="og:url" content="https://scraper.ionity.co.za/" />
+  <meta property="og:image" content="https://scraper.ionity.co.za/assets/icons/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"IONITY Scraper with AEDi","alternateName":"IONITY Scraper","softwareVersion":"2.0.0","applicationCategory":"BrowserApplication","operatingSystem":"Chrome (Manifest V3)","url":"https://scraper.ionity.co.za/","description":"Chrome extension that captures every image, SVG and CSS background on a page, builds a stripped-down backdrop, and auto-categorises assets offline into 9 AEDi categories with a built-in 17 MB AI + OCR engine. Saves to Local Downloads or your own Google Drive. No data is kept.","publisher":{"@id":"https://www.ionity.co.za/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"ZAR"},"isAccessibleForFree":true,"featureList":["Full-page image capture","Stripped-down backdrop","17 MB offline AI + OCR","9 AEDi categories","Local or Google Drive vault","No data kept"]}</script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="lockup" href="/">
+      <img src="/assets/ionity-wordmark-light.svg" alt="IONITY" class="wm-light" />
+      <img src="/assets/ionity-wordmark-dark.svg" alt="IONITY" class="wm-dark" />
+      <span>Scraper <b>with</b> <i>AEDi</i></span>
+    </a>
+    <div class="spacer"></div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="/gdpr">GDPR</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+    </nav>
+    <button id="authBtn" class="btn btn-google" type="button" title="Sign in with Google">
+      <svg width="16" height="16" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.5 2.5 30.1 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.8 6.1C12.3 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.5 3-2.2 5.5-4.7 7.2l7.6 5.9c4.4-4.1 6.9-10.1 6.9-17.6z"/><path fill="#FBBC05" d="M10.4 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.8-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.1 0 11.2-2 15-5.4l-7.6-5.9c-2.1 1.4-4.8 2.3-7.4 2.3-6.3 0-11.7-4.1-13.6-9.8l-7.8 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+      <span id="authLabel">Login with Google</span>
+    </button>
+    <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme">◐</button>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="/gdpr">GDPR</a>
+    <a href="/privacy">Privacy</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-inner">
+        <img class="node-mark" src="/assets/scraper-hook-ring.svg" alt="IONITY Scraper emblem" />
+        <h1 class="glare-title">Web assets, categorised<span class="dots"><i>.</i><i>.</i><i>.</i></span></h1>
+        <p class="lead">Capture every image and stripped-down page backdrop in one click. Categorise offline with a built-in 17 MB AI + OCR engine, and save to Local Downloads or your own Google Drive.</p>
+        <div class="pills"><span>Images &amp; SVGs</span><span>Stripped Backdrop</span><span>17 MB Offline AI + OCR</span><span>Local or Google Drive</span><span>No data kept</span></div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#install">Install the extension</a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="sec">
+      <h2>Built for clean asset capture</h2>
+      <p class="sec-sub">A Manifest V3 Chrome extension, styled with Ionity Global design tokens.</p>
+      <div class="grid">
+        <article class="card"><h3>Full-page image capture</h3><p>Collects images, srcset, lazy media, picture sources, CSS background-image, inline SVGs, video posters, canvases and favicons.</p></article>
+        <article class="card"><h3>Stripped-down backdrop</h3><p>Keeps the pure background colours, gradients and ambient layers as a standalone backdrop.html, backdrop.css and PNG.</p></article>
+        <article class="card"><h3>17 MB offline AI + OCR</h3><p>Bundled recognition engine runs on your device with no uploads and sorts every asset into nine categories.</p></article>
+        <article class="card"><h3>Local or Google Drive</h3><p>Captures go to your Local Downloads folder or your own Google Drive with the narrow drive.file scope. No data is kept.</p></article>
+      </div>
+    </section>
+
+    <section id="install" class="sec">
+      <div class="split">
+        <div class="card">
+          <h3>Quick start</h3>
+          <ol class="steps">
+            <li>Download the extension package or add it from the Chrome Web Store.</li>
+            <li>Open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong> and choose <strong>Load unpacked</strong>.</li>
+            <li>Open the side panel and accept the Terms.</li>
+            <li>Pick <strong>Local</strong> or <strong>Google Drive</strong>, then click <strong>Scrape Page</strong> on any site.</li>
+          </ol>
+          <div class="btn-row" style="margin-top:14px;">
+            <a class="btn btn-primary btn-sm" href="/downloads/ionity-scraper-v2.0.0.zip" target="_blank" rel="noopener">Download extension</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>What you get</h3>
+          <ol class="steps">
+            <li>A <strong>scraper-report.md</strong> and a session log in the top folder.</li>
+            <li>Every asset sorted into one of nine categories.</li>
+            <li>A stripped backdrop with its own HTML, CSS and PNG snapshot.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ionity Global (Pty) Ltd · <strong>scraper.ionity.co.za</strong> · <a href="mailto:ai@ionity.today">ai@ionity.today</a> · <a href="/gdpr">GDPR Compliance</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy Policy</a> · Building Tomorrow, Today. Proudly South African.</footer>
+  <script src="/app.js"></script>
+  <script src="/motion.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fa9bdd5b351eb8',t:'MTc5ODIzMDY4MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fa9bdd5b351eb8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

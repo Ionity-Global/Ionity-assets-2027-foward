@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="IONITY NFT Official Emblem">
+  <title>IONITY NFT Official Emblem — Ionity Global (Pty) Ltd</title>
+  <defs>
+    <linearGradient id="ionNftHex" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0079E3"/>
+      <stop offset="55%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#FF9500"/>
+    </linearGradient>
+    <radialGradient id="ionNftCore" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#0079E3"/>
+    </radialGradient>
+    <linearGradient id="ionNftBg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1224"/>
+      <stop offset="100%" stop-color="#07080D"/>
+    </linearGradient>
+  </defs>
+  <polygon points="120,14 212,67 212,173 120,226 28,173 28,67" fill="url(#ionNftBg)" stroke="url(#ionNftHex)" stroke-width="5"/>
+  <polygon points="120,28 200,74 200,166 120,212 40,166 40,74" stroke="#00D2FF" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <g transform="translate(120 116)">
+    <ellipse rx="62" ry="25" stroke="url(#ionNftHex)" stroke-width="4.2" transform="rotate(28)"/>
+    <ellipse rx="62" ry="25" stroke="url(#ionNftHex)" stroke-width="4.2" transform="rotate(-28)"/>
+    <circle cx="54" cy="29" r="6" fill="#00D2FF"/>
+    <circle cx="-54" cy="-29" r="5.5" fill="#0079E3"/>
+    <circle cx="54" cy="-29" r="5.5" fill="#FF9500"/>
+    <circle cx="0" cy="0" r="15" fill="url(#ionNftCore)"/>
+  </g>
+  <text x="120" y="196" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#EEF2FB">IONITY NFT</text>
+</svg>

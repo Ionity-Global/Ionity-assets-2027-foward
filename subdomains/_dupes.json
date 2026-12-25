@@ -13,6 +13,12 @@
   },
   {
     "subdomain": "format",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "format",
     "path": "assets/docs/ionity-global-portfolio-v7.pdf",
     "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
     "bytes": 3512805
@@ -31,6 +37,42 @@
   },
   {
     "subdomain": "format",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "format",
     "path": "assets/img/ionity-anim.webp",
     "same_as": "ai/assets/img/ionity-anim.webp",
     "bytes": 221600
@@ -40,6 +82,54 @@
     "path": "assets/img/wordmark.png",
     "same_as": "ai/assets/img/wordmark.png",
     "bytes": 130805
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
   },
   {
     "subdomain": "format",
@@ -97,12 +187,198 @@
   },
   {
     "subdomain": "format",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "format",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "format",
     "path": "manifest.json",
     "same_as": "ai/manifest.json",
     "bytes": 1181
   },
   {
     "subdomain": "format",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "iam",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "iam",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "iam",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "iam",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "iam",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "iam",
+    "path": "llms-full.txt",
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
+  },
+  {
+    "subdomain": "iam",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "iam",
     "path": "opensearch.xml",
     "same_as": "ai/opensearch.xml",
     "bytes": 580
@@ -181,6 +457,12 @@
   },
   {
     "subdomain": "key-scan",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "key-scan",
     "path": "assets/docs/ionity-global-portfolio-v7.pdf",
     "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
     "bytes": 3512805
@@ -193,9 +475,81 @@
   },
   {
     "subdomain": "key-scan",
+    "path": "assets/favicon.png",
+    "same_as": "ai/assets/favicon.png",
+    "bytes": 9160
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ic-aeo.png",
+    "same_as": "ai/assets/ic-aeo.png",
+    "bytes": 75290
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ic-agentic.png",
+    "same_as": "ai/assets/ic-agentic.png",
+    "bytes": 58570
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ic-analytics.png",
+    "same_as": "ai/assets/ic-analytics.png",
+    "bytes": 56640
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ic-authority.png",
+    "same_as": "ai/assets/ic-authority.png",
+    "bytes": 56981
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ic-seo.png",
+    "same_as": "ai/assets/ic-seo.png",
+    "bytes": 64088
+  },
+  {
+    "subdomain": "key-scan",
     "path": "assets/img/aedi-edge-node-poster.webp",
     "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
     "bytes": 29502
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
   },
   {
     "subdomain": "key-scan",
@@ -211,6 +565,12 @@
   },
   {
     "subdomain": "key-scan",
+    "path": "assets/ion-motion.js",
+    "same_as": "ai/assets/ion-motion.js",
+    "bytes": 5111
+  },
+  {
+    "subdomain": "key-scan",
     "path": "assets/ionity-wordmark-blue.png",
     "same_as": "ai/assets/ionity-wordmark-blue.png",
     "bytes": 20950
@@ -220,6 +580,60 @@
     "path": "assets/ionity-wordmark-white.png",
     "same_as": "ai/assets/ionity-wordmark-white.png",
     "bytes": 11386
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/neumathway.js",
+    "same_as": "ai/assets/neumathway.js",
+    "bytes": 7037
   },
   {
     "subdomain": "key-scan",
@@ -247,6 +661,18 @@
   },
   {
     "subdomain": "key-scan",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "key-scan",
     "path": "llms-full.txt",
     "same_as": "ai/llms-full.txt",
     "bytes": 86574
@@ -254,8 +680,8 @@
   {
     "subdomain": "key-scan",
     "path": "llms.txt",
-    "same_as": "ai/llms.txt",
-    "bytes": 44751
+    "same_as": "iam/llms.txt",
+    "bytes": 45528
   },
   {
     "subdomain": "key-scan",
@@ -271,9 +697,21 @@
   },
   {
     "subdomain": "key-scan",
+    "path": "sdk.js",
+    "same_as": "ai/sdk.js",
+    "bytes": 12427
+  },
+  {
+    "subdomain": "key-scan",
     "path": "sitemap.xml",
     "same_as": "ai/sitemap.xml",
     "bytes": 6617
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "theme.js",
+    "same_as": "ai/theme.js",
+    "bytes": 392
   },
   {
     "subdomain": "key-view",
@@ -289,6 +727,12 @@
   },
   {
     "subdomain": "key-view",
+    "path": "app.js",
+    "same_as": "key-scan/app.js",
+    "bytes": 6720
+  },
+  {
+    "subdomain": "key-view",
     "path": "assets/aedi-avatar.png",
     "same_as": "ai/assets/aedi-avatar.png",
     "bytes": 88987
@@ -298,6 +742,18 @@
     "path": "assets/branding/apple-touch-icon.png",
     "same_as": "key-scan/assets/branding/apple-touch-icon.png",
     "bytes": 26390
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/branding/keyview-orb-64.png",
+    "same_as": "key-scan/assets/branding/keyview-orb-64.png",
+    "bytes": 7690
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
   },
   {
     "subdomain": "key-view",
@@ -313,9 +769,87 @@
   },
   {
     "subdomain": "key-view",
+    "path": "assets/favicon.png",
+    "same_as": "ai/assets/favicon.png",
+    "bytes": 9160
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ic-aeo.png",
+    "same_as": "ai/assets/ic-aeo.png",
+    "bytes": 75290
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ic-agentic.png",
+    "same_as": "ai/assets/ic-agentic.png",
+    "bytes": 58570
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ic-analytics.png",
+    "same_as": "ai/assets/ic-analytics.png",
+    "bytes": 56640
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ic-authority.png",
+    "same_as": "ai/assets/ic-authority.png",
+    "bytes": 56981
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ic-seo.png",
+    "same_as": "ai/assets/ic-seo.png",
+    "bytes": 64088
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/icon-192.png",
+    "same_as": "key-scan/assets/icon-192.png",
+    "bytes": 60699
+  },
+  {
+    "subdomain": "key-view",
     "path": "assets/img/aedi-edge-node-poster.webp",
     "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
     "bytes": 29502
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
   },
   {
     "subdomain": "key-view",
@@ -331,6 +865,12 @@
   },
   {
     "subdomain": "key-view",
+    "path": "assets/ion-motion.js",
+    "same_as": "ai/assets/ion-motion.js",
+    "bytes": 5111
+  },
+  {
+    "subdomain": "key-view",
     "path": "assets/ionity-wordmark-blue.png",
     "same_as": "ai/assets/ionity-wordmark-blue.png",
     "bytes": 20950
@@ -343,9 +883,93 @@
   },
   {
     "subdomain": "key-view",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/neumathway.js",
+    "same_as": "ai/assets/neumathway.js",
+    "bytes": 7037
+  },
+  {
+    "subdomain": "key-view",
     "path": "assets/official/ionity-wordmark-transparent-dark.svg",
     "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
     "bytes": 10796
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/og-image.png",
+    "same_as": "key-scan/assets/og-image.png",
+    "bytes": 297849
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/screenshots/panel-ai.png",
+    "same_as": "key-scan/assets/screenshots/panel-ai.png",
+    "bytes": 48275
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/screenshots/panel-detail.png",
+    "same_as": "key-scan/assets/screenshots/panel-detail.png",
+    "bytes": 46310
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/screenshots/panel-filter.png",
+    "same_as": "key-scan/assets/screenshots/panel-filter.png",
+    "bytes": 54505
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/screenshots/panel-keys.png",
+    "same_as": "key-scan/assets/screenshots/panel-keys.png",
+    "bytes": 48547
   },
   {
     "subdomain": "key-view",
@@ -379,6 +1003,18 @@
   },
   {
     "subdomain": "key-view",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "key-view",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "key-view",
     "path": "llms-full.txt",
     "same_as": "ai/llms-full.txt",
     "bytes": 86574
@@ -386,8 +1022,8 @@
   {
     "subdomain": "key-view",
     "path": "llms.txt",
-    "same_as": "ai/llms.txt",
-    "bytes": 44751
+    "same_as": "iam/llms.txt",
+    "bytes": 45528
   },
   {
     "subdomain": "key-view",
@@ -409,9 +1045,195 @@
   },
   {
     "subdomain": "key-view",
+    "path": "sdk.js",
+    "same_as": "ai/sdk.js",
+    "bytes": 12427
+  },
+  {
+    "subdomain": "key-view",
     "path": "sitemap.xml",
     "same_as": "ai/sitemap.xml",
     "bytes": 6617
+  },
+  {
+    "subdomain": "key-view",
+    "path": "styles.css",
+    "same_as": "key-scan/styles.css",
+    "bytes": 20489
+  },
+  {
+    "subdomain": "key-view",
+    "path": "theme.js",
+    "same_as": "ai/theme.js",
+    "bytes": 392
+  },
+  {
+    "subdomain": "nft",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "nft",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "nft",
+    "path": "app.js",
+    "same_as": "ai/app.js",
+    "bytes": 246430
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/aedi-avatar.png",
+    "same_as": "ai/assets/aedi-avatar.png",
+    "bytes": 88987
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/favicon.png",
+    "same_as": "ai/assets/favicon.png",
+    "bytes": 9160
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ic-aeo.png",
+    "same_as": "ai/assets/ic-aeo.png",
+    "bytes": 75290
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ic-agentic.png",
+    "same_as": "ai/assets/ic-agentic.png",
+    "bytes": 58570
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ic-analytics.png",
+    "same_as": "ai/assets/ic-analytics.png",
+    "bytes": 56640
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ic-authority.png",
+    "same_as": "ai/assets/ic-authority.png",
+    "bytes": 56981
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ic-seo.png",
+    "same_as": "ai/assets/ic-seo.png",
+    "bytes": 64088
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/icon-192.png",
+    "same_as": "key-scan/assets/icon-192.png",
+    "bytes": 60699
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ion-motion.js",
+    "same_as": "ai/assets/ion-motion.js",
+    "bytes": 5111
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity-wordmark-blue.png",
+    "same_as": "ai/assets/ionity-wordmark-blue.png",
+    "bytes": 20950
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity-wordmark-white.png",
+    "same_as": "ai/assets/ionity-wordmark-white.png",
+    "bytes": 11386
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity/ionity-apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity/ionity-favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
   },
   {
     "subdomain": "nft",
@@ -433,57 +1255,141 @@
   },
   {
     "subdomain": "nft",
-    "path": "assets/official/ionity-node-mark-transparent.svg",
-    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
-    "bytes": 1186
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
   },
   {
     "subdomain": "nft",
-    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
-    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
-    "bytes": 10796
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
   },
   {
     "subdomain": "nft",
-    "path": "assets/official/ionity-wordmark-transparent-light.svg",
-    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
-    "bytes": 10788
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
   },
   {
     "subdomain": "nft",
-    "path": "codex-memoria/book.pdf",
-    "same_as": "ai/codex-memoria/book.pdf",
-    "bytes": 9005726
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
   },
   {
     "subdomain": "nft",
-    "path": "files/codex-memoria/cover-codex-ionity.jpg",
-    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
-    "bytes": 784077
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
   },
   {
     "subdomain": "nft",
-    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
-    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
-    "bytes": 650642
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
   },
   {
     "subdomain": "nft",
-    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
-    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
-    "bytes": 212827
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/neumathway.js",
+    "same_as": "ai/assets/neumathway.js",
+    "bytes": 7037
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "nft",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "nft",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
   },
   {
     "subdomain": "nft",
     "path": "llms-full.txt",
-    "same_as": "format/llms-full.txt",
-    "bytes": 181540
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
   },
   {
     "subdomain": "nft",
     "path": "llms.txt",
-    "same_as": "format/llms.txt",
-    "bytes": 43804
+    "same_as": "iam/llms.txt",
+    "bytes": 45528
+  },
+  {
+    "subdomain": "nft",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "nft",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "nft",
+    "path": "sdk.js",
+    "same_as": "ai/sdk.js",
+    "bytes": 12427
+  },
+  {
+    "subdomain": "nft",
+    "path": "sitemap.xml",
+    "same_as": "ai/sitemap.xml",
+    "bytes": 6617
+  },
+  {
+    "subdomain": "nft",
+    "path": "styles.css",
+    "same_as": "ai/styles.css",
+    "bytes": 242251
+  },
+  {
+    "subdomain": "nft",
+    "path": "theme.js",
+    "same_as": "ai/theme.js",
+    "bytes": 392
+  },
+  {
+    "subdomain": "pdf",
+    "path": "app.js",
+    "same_as": "ai/app.js",
+    "bytes": 246430
   },
   {
     "subdomain": "pdf",
@@ -493,9 +1399,123 @@
   },
   {
     "subdomain": "pdf",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ic-aeo.png",
+    "same_as": "ai/assets/ic-aeo.png",
+    "bytes": 75290
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ic-agentic.png",
+    "same_as": "ai/assets/ic-agentic.png",
+    "bytes": 58570
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ic-analytics.png",
+    "same_as": "ai/assets/ic-analytics.png",
+    "bytes": 56640
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ic-authority.png",
+    "same_as": "ai/assets/ic-authority.png",
+    "bytes": 56981
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ic-seo.png",
+    "same_as": "ai/assets/ic-seo.png",
+    "bytes": 64088
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/icon-192.png",
+    "same_as": "key-scan/assets/icon-192.png",
+    "bytes": 60699
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "pdf",
     "path": "assets/img/ionity-node-mark-transparent.svg",
     "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
     "bytes": 1186
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ion-motion.js",
+    "same_as": "ai/assets/ion-motion.js",
+    "bytes": 5111
   },
   {
     "subdomain": "pdf",
@@ -508,6 +1528,60 @@
     "path": "assets/ionity-wordmark-white.png",
     "same_as": "ai/assets/ionity-wordmark-white.png",
     "bytes": 11386
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/neumathway.js",
+    "same_as": "ai/assets/neumathway.js",
+    "bytes": 7037
   },
   {
     "subdomain": "pdf",
@@ -535,6 +1609,18 @@
   },
   {
     "subdomain": "pdf",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "pdf",
     "path": "codex-memoria/book.pdf",
     "same_as": "ai/codex-memoria/book.pdf",
     "bytes": 9005726
@@ -559,9 +1645,111 @@
   },
   {
     "subdomain": "pdf",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "pdf",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "pdf",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "pdf",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "pdf",
+    "path": "sdk.js",
+    "same_as": "ai/sdk.js",
+    "bytes": 12427
+  },
+  {
+    "subdomain": "pdf",
     "path": "sitemap.xml",
     "same_as": "ai/sitemap.xml",
     "bytes": 6617
+  },
+  {
+    "subdomain": "prep",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "prep",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
   },
   {
     "subdomain": "prep",
@@ -574,6 +1762,102 @@
     "path": "assets/img/ionity-wordmark-light.svg",
     "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
     "bytes": 10788
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "prep",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "prep",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
+  },
+  {
+    "subdomain": "prep",
+    "path": "llms-full.txt",
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
+  },
+  {
+    "subdomain": "prep",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "prep",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
   },
   {
     "subdomain": "sally-app",
@@ -589,9 +1873,57 @@
   },
   {
     "subdomain": "sally-app",
+    "path": "brand/apple-touch-icon.png",
+    "same_as": "sally/brand/apple-touch-icon.png",
+    "bytes": 32395
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/favicon-16x16.png",
+    "same_as": "sally/brand/favicon-16x16.png",
+    "bytes": 608
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/favicon-32x32.png",
+    "same_as": "sally/brand/favicon-32x32.png",
+    "bytes": 1758
+  },
+  {
+    "subdomain": "sally-app",
     "path": "brand/official/sally-logo-official-trimmed.png",
     "same_as": "sally/brand/official/sally-logo-official-trimmed.png",
     "bytes": 352478
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/og-share-1200x630.png",
+    "same_as": "sally/brand/og-share-1200x630.png",
+    "bytes": 525800
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/sally-mark-white.svg",
+    "same_as": "sally/brand/sally-mark-white.svg",
+    "bytes": 1498
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/twitter-card-1200x600.png",
+    "same_as": "sally/brand/twitter-card-1200x600.png",
+    "bytes": 507657
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "favicon.ico",
+    "same_as": "sally/favicon.ico",
+    "bytes": 6703
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "site.webmanifest",
+    "same_as": "sally/site.webmanifest",
+    "bytes": 678
   },
   {
     "subdomain": "scope",
@@ -601,21 +1933,75 @@
   },
   {
     "subdomain": "scraper",
-    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "path": "assets/ionity-wordmark-dark.svg",
     "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
     "bytes": 10796
   },
   {
     "subdomain": "scraper",
-    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "path": "assets/ionity-wordmark-light.svg",
     "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
     "bytes": 10788
+  },
+  {
+    "subdomain": "seo",
+    "path": "app.js",
+    "same_as": "ai/app.js",
+    "bytes": 246430
   },
   {
     "subdomain": "seo",
     "path": "assets/aedi-avatar.png",
     "same_as": "ai/assets/aedi-avatar.png",
     "bytes": 88987
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/favicon.png",
+    "same_as": "ai/assets/favicon.png",
+    "bytes": 9160
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ic-aeo.png",
+    "same_as": "ai/assets/ic-aeo.png",
+    "bytes": 75290
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ic-agentic.png",
+    "same_as": "ai/assets/ic-agentic.png",
+    "bytes": 58570
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ic-analytics.png",
+    "same_as": "ai/assets/ic-analytics.png",
+    "bytes": 56640
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ic-authority.png",
+    "same_as": "ai/assets/ic-authority.png",
+    "bytes": 56981
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ic-seo.png",
+    "same_as": "ai/assets/ic-seo.png",
+    "bytes": 64088
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/icon-192.png",
+    "same_as": "key-scan/assets/icon-192.png",
+    "bytes": 60699
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ion-motion.js",
+    "same_as": "ai/assets/ion-motion.js",
+    "bytes": 5111
   },
   {
     "subdomain": "seo",
@@ -631,9 +2017,21 @@
   },
   {
     "subdomain": "seo",
+    "path": "assets/neumathway.js",
+    "same_as": "ai/assets/neumathway.js",
+    "bytes": 7037
+  },
+  {
+    "subdomain": "seo",
     "path": "assets/seopilot-hero-1200x630.png",
     "same_as": "ai/assets/seopilot-hero-1200x630.png",
     "bytes": 634858
+  },
+  {
+    "subdomain": "seo",
+    "path": "sdk.js",
+    "same_as": "ai/sdk.js",
+    "bytes": 12427
   },
   {
     "subdomain": "seo",
@@ -642,10 +2040,148 @@
     "bytes": 6617
   },
   {
+    "subdomain": "seo",
+    "path": "styles.css",
+    "same_as": "ai/styles.css",
+    "bytes": 242251
+  },
+  {
+    "subdomain": "seo",
+    "path": "theme.js",
+    "same_as": "ai/theme.js",
+    "bytes": 392
+  },
+  {
     "subdomain": "sso",
     "path": "favicon.svg",
     "same_as": "nft/assets/ionity/ionity-favicon.svg",
     "bytes": 1527
+  },
+  {
+    "subdomain": "text",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
   },
   {
     "subdomain": "text",
@@ -667,45 +2203,45 @@
   },
   {
     "subdomain": "text",
-    "path": "assets/official/ionity-wordmark-transparent-light.svg",
-    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
-    "bytes": 10788
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
   },
   {
     "subdomain": "text",
-    "path": "codex-memoria/book.pdf",
-    "same_as": "ai/codex-memoria/book.pdf",
-    "bytes": 9005726
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
   },
   {
     "subdomain": "text",
-    "path": "files/codex-memoria/cover-codex-ionity.jpg",
-    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
-    "bytes": 784077
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
   },
   {
     "subdomain": "text",
-    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
-    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
-    "bytes": 650642
-  },
-  {
-    "subdomain": "text",
-    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
-    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
-    "bytes": 212827
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
   },
   {
     "subdomain": "text",
     "path": "llms-full.txt",
-    "same_as": "format/llms-full.txt",
-    "bytes": 181540
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
   },
   {
     "subdomain": "text",
     "path": "llms.txt",
-    "same_as": "format/llms.txt",
-    "bytes": 43804
+    "same_as": "iam/llms.txt",
+    "bytes": 45528
+  },
+  {
+    "subdomain": "text",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
   },
   {
     "subdomain": "text",
@@ -738,6 +2274,12 @@
     "bytes": 10788
   },
   {
+    "subdomain": "text",
+    "path": "wiki/splitz.css",
+    "same_as": "text/splitz.css",
+    "bytes": 208
+  },
+  {
     "subdomain": "www",
     "path": ".well-known/agent-card.json",
     "same_as": "ai/.well-known/agent-card.json",
@@ -748,6 +2290,18 @@
     "path": ".well-known/mcp.json",
     "same_as": "ai/.well-known/mcp.json",
     "bytes": 1792
+  },
+  {
+    "subdomain": "www",
+    "path": "SPLITZ-v0.5.ttf",
+    "same_as": "text/SPLITZ-v0.5.ttf",
+    "bytes": 17432
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/css/ionity.css",
+    "same_as": "ai/assets/css/ionity.css",
+    "bytes": 119404
   },
   {
     "subdomain": "www",
@@ -769,9 +2323,57 @@
   },
   {
     "subdomain": "www",
+    "path": "assets/img/ai-mark-white.png",
+    "same_as": "ai/assets/img/ai-mark-white.png",
+    "bytes": 13001
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/apple-touch-icon.png",
+    "same_as": "ai/assets/img/apple-touch-icon.png",
+    "bytes": 11615
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/crt-scratches.png",
+    "same_as": "ai/assets/img/crt-scratches.png",
+    "bytes": 16492
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/favicon-64.png",
+    "same_as": "ai/assets/img/favicon-64.png",
+    "bytes": 2919
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/favicon.ico",
+    "same_as": "ai/assets/img/favicon.ico",
+    "bytes": 2941
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/icon-192.png",
+    "same_as": "ai/assets/img/icon-192.png",
+    "bytes": 12568
+  },
+  {
+    "subdomain": "www",
     "path": "assets/img/ionity-anim.webp",
     "same_as": "ai/assets/img/ionity-anim.webp",
     "bytes": 221600
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/sally/sally-hero-1200x630.png",
+    "same_as": "sally/brand/og-share-1200x630.png",
+    "bytes": 525800
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/software/keyview-hero.png",
+    "same_as": "key-scan/assets/og-image.png",
+    "bytes": 297849
   },
   {
     "subdomain": "www",
@@ -805,6 +2407,84 @@
   },
   {
     "subdomain": "www",
+    "path": "assets/ionity-final.css",
+    "same_as": "text/assets/ionity-final.css",
+    "bytes": 15368
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/ionity-final.js",
+    "same_as": "text/assets/ionity-final.js",
+    "bytes": 2945
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/aedi-chat.js",
+    "same_as": "ai/assets/js/aedi-chat.js",
+    "bytes": 27507
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/backdrop.bundle.js",
+    "same_as": "ai/assets/js/backdrop.bundle.js",
+    "bytes": 687950
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/cookies.js",
+    "same_as": "ai/assets/js/cookies.js",
+    "bytes": 4181
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/core.js",
+    "same_as": "ai/assets/js/core.js",
+    "bytes": 15899
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/disciplines-graph.js",
+    "same_as": "ai/assets/js/disciplines-graph.js",
+    "bytes": 6434
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/glitch.js",
+    "same_as": "ai/assets/js/glitch.js",
+    "bytes": 15273
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/refine.js",
+    "same_as": "ai/assets/js/refine.js",
+    "bytes": 3751
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/js/ui-sound.js",
+    "same_as": "ai/assets/js/ui-sound.js",
+    "bytes": 5058
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/official/ionity-favicon.svg",
+    "same_as": "nft/assets/ionity/ionity-favicon.svg",
+    "bytes": 1527
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "www",
     "path": "assets/video/aedi-edge-node-x870m.mp4",
     "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
     "bytes": 498697
@@ -817,9 +2497,75 @@
   },
   {
     "subdomain": "www",
+    "path": "brand/apple-touch-icon.png",
+    "same_as": "sally/brand/apple-touch-icon.png",
+    "bytes": 32395
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/favicon-16x16.png",
+    "same_as": "sally/brand/favicon-16x16.png",
+    "bytes": 608
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/favicon-32x32.png",
+    "same_as": "sally/brand/favicon-32x32.png",
+    "bytes": 1758
+  },
+  {
+    "subdomain": "www",
     "path": "brand/official/sally-logo-official-trimmed.png",
     "same_as": "sally/brand/official/sally-logo-official-trimmed.png",
     "bytes": 352478
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/og-share-1200x630.png",
+    "same_as": "sally/brand/og-share-1200x630.png",
+    "bytes": 525800
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/sally-mark-white.svg",
+    "same_as": "sally/brand/sally-mark-white.svg",
+    "bytes": 1498
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/twitter-card-1200x600.png",
+    "same_as": "sally/brand/twitter-card-1200x600.png",
+    "bytes": 507657
+  },
+  {
+    "subdomain": "www",
+    "path": "favicon.ico",
+    "same_as": "sally/favicon.ico",
+    "bytes": 6703
+  },
+  {
+    "subdomain": "www",
+    "path": "ionity-api.js",
+    "same_as": "text/ionity-api.js",
+    "bytes": 5497
+  },
+  {
+    "subdomain": "www",
+    "path": "ionity-static.js",
+    "same_as": "text/ionity-static.js",
+    "bytes": 1637
+  },
+  {
+    "subdomain": "www",
+    "path": "ionity.mcp.json",
+    "same_as": "ai/ionity.mcp.json",
+    "bytes": 8137
+  },
+  {
+    "subdomain": "www",
+    "path": "ionity.schema.json",
+    "same_as": "ai/ionity.schema.json",
+    "bytes": 6187
   },
   {
     "subdomain": "www",
@@ -830,8 +2576,8 @@
   {
     "subdomain": "www",
     "path": "llms.txt",
-    "same_as": "ai/llms.txt",
-    "bytes": 44751
+    "same_as": "iam/llms.txt",
+    "bytes": 45528
   },
   {
     "subdomain": "www",
@@ -844,5 +2590,23 @@
     "path": "opensearch.xml",
     "same_as": "ai/opensearch.xml",
     "bytes": 580
+  },
+  {
+    "subdomain": "www",
+    "path": "packs/SPLITZ-v0.5.ttf",
+    "same_as": "text/SPLITZ-v0.5.ttf",
+    "bytes": 17432
+  },
+  {
+    "subdomain": "www",
+    "path": "site.webmanifest",
+    "same_as": "sally/site.webmanifest",
+    "bytes": 678
+  },
+  {
+    "subdomain": "www",
+    "path": "splitz.css",
+    "same_as": "text/splitz.css",
+    "bytes": 208
   }
 ]

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="ionityLineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5746E3"/>
+      <stop offset="52%" stop-color="#0079E3"/>
+      <stop offset="100%" stop-color="#00B39C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#141824" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="216" height="216" rx="48" fill="#FFFFFF" stroke="#E4E7EE" stroke-width="2.5" filter="url(#cardShadow)"/>
+  <!-- Outer S chat-bubble line -->
+  <path d="M162 104 C162 82 144 70 118 70 C92 70 74 84 74 106 C74 126 90 134 120 136 C146 138 158 146 158 162 C158 178 142 188 118 188 L98 188 L82 204 L86 184 C76 178 70 168 70 156"
+        fill="none" stroke="url(#ionityLineGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner Ionity parallel line-way S -->
+  <path d="M146 104 C146 91 134 84 118 84 C101 84 90 92 90 105 C90 117 101 122 122 124 C154 127 174 140 174 163 C174 187 152 202 118 202"
+        fill="none" stroke="url(#ionityLineGrad)" stroke-width="7" stroke-linecap="round"/>
+  <!-- 4-point Sparkle -->
+  <path d="M182 54 L187 68 L201 73 L187 78 L182 92 L177 78 L163 73 L177 68 Z" fill="url(#ionityLineGrad)"/>
+</svg>

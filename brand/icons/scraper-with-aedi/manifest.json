@@ -1,0 +1,177 @@
+{
+  "name": "IONITY Scraper with AEDi - brand asset pack",
+  "slug": "scraper-with-aedi",
+  "product": "IONITY Scraper with AEDi",
+  "domain": "https://scraper.ionity.co.za/",
+  "version": "2.0.0",
+  "updated": "2026-12-25",
+  "publisher": "Ionity Global (Pty) Ltd",
+  "governance": "Policy 986 AED",
+  "license": "AED 900",
+  "rights": "(c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved",
+  "web": "https://www.ionity.co.za",
+  "contact": "ai@ionity.today",
+  "files": [
+    {
+      "path": "icons/icon-16.png",
+      "bytes": 4141,
+      "sha256": "7875c774f69818e184960c26772613bfd6da13ac221cd0288439113bdcaa3b3e"
+    },
+    {
+      "path": "icons/icon-32.png",
+      "bytes": 4681,
+      "sha256": "f69374aa890416b419d6e3c970c3f0d355c0051d6d0dad54701c4a525cef76a5"
+    },
+    {
+      "path": "icons/icon-48.png",
+      "bytes": 5431,
+      "sha256": "4bfcf8ae991dbab7d00ee020b19c9ae280324860df14381be2e1dc5360c3528c"
+    },
+    {
+      "path": "icons/icon-96.png",
+      "bytes": 8155,
+      "sha256": "a2d6b75e05156e467bfd7f8162c7b1f4a738b4bb7f48c13caed66cda322d5339"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 16430,
+      "sha256": "c0d9b9049662956838bafea0d343edff8cb1efa4f03034e8fb7330a20d3f8df4"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 66100,
+      "sha256": "2e4483d8e4baeea3d34d89484acbd6a7129f2a7d03ca8322613fb863c9db8103"
+    },
+    {
+      "path": "icons/apple-touch-icon-180.png",
+      "bytes": 11797,
+      "sha256": "1a8a06823dd1939d43cc7c4e2cd26575dfee55513d2a8dc2cf6b1be0024ae31e"
+    },
+    {
+      "path": "icons/mstile-150x150.png",
+      "bytes": 7787,
+      "sha256": "28850d07a9810d6f40055a4205697a77af4c7a881fd96d9873716915813d46d6"
+    },
+    {
+      "path": "icons/extension/icon16.png",
+      "bytes": 4141,
+      "sha256": "7875c774f69818e184960c26772613bfd6da13ac221cd0288439113bdcaa3b3e"
+    },
+    {
+      "path": "icons/extension/icon32.png",
+      "bytes": 4681,
+      "sha256": "f69374aa890416b419d6e3c970c3f0d355c0051d6d0dad54701c4a525cef76a5"
+    },
+    {
+      "path": "icons/extension/icon48.png",
+      "bytes": 5431,
+      "sha256": "4bfcf8ae991dbab7d00ee020b19c9ae280324860df14381be2e1dc5360c3528c"
+    },
+    {
+      "path": "icons/extension/icon128.png",
+      "bytes": 10572,
+      "sha256": "0e07e1fad8bfca02022a2ca4c56a63a9ffab522c6fc80a0a43c70930e32b91db"
+    },
+    {
+      "path": "marks/ionity-wordmark-light.svg",
+      "bytes": 10788,
+      "sha256": "add84cd5c4722b412bccba9ced4bd42d79609b800f487d48fa40e1375c611452"
+    },
+    {
+      "path": "marks/ionity-wordmark-dark.svg",
+      "bytes": 10796,
+      "sha256": "8f9b0f11ddc7e0d0051c781addb210ec42b494f659e4abb01033f2c62f531a18"
+    },
+    {
+      "path": "marks/ionity-node-mark.svg",
+      "bytes": 1186,
+      "sha256": "5f38f0e9956a9112eb5fbb9145a123a969415beb6cca1f747f2cb42827866722"
+    },
+    {
+      "path": "marks/ionity-orbit-logo.svg",
+      "bytes": 1984,
+      "sha256": "0fc4ec4932bc4e16a415c0fc8be3cb2d57a13676081f4bcb990f8c961dbfa456"
+    },
+    {
+      "path": "marks/ionity-ai-logo.svg",
+      "bytes": 744,
+      "sha256": "7e9023e870dc4a142e8ab46e8ec0dc5c7a074d5497441b60948440b2a1ba273b"
+    },
+    {
+      "path": "marks/ionity-favicon.svg",
+      "bytes": 1527,
+      "sha256": "f747ffafca3657109ae60816d423c580de34213816de44fece34dc86f4b06955"
+    },
+    {
+      "path": "marks/scraper-hook-ring.svg",
+      "bytes": 2491,
+      "sha256": "30f3cbf28caee1f265834d3b6158f0ef042acf1c6aeb07e6190873c8b18e1b73"
+    },
+    {
+      "path": "categories/cat-background.svg",
+      "bytes": 469,
+      "sha256": "d6e6a6965dfb2f2366bf3534e0c6ab61d9e2b41cc1309c2e3d9a52db788ffd96"
+    },
+    {
+      "path": "categories/cat-icon.svg",
+      "bytes": 395,
+      "sha256": "8871489d81b41098bc1ebb2e39001f5c1fb2daaaa037044fff51e2f6b0dc2116"
+    },
+    {
+      "path": "categories/cat-illustration.svg",
+      "bytes": 431,
+      "sha256": "10be6edaad148327cd1169a5e4ed922bc7dac84125fdea752baa1f672b4ba114"
+    },
+    {
+      "path": "categories/cat-logo.svg",
+      "bytes": 419,
+      "sha256": "b41f438f56473b0523afa475f2404c97f37cfd3658ba7fec7336258d726fb2be"
+    },
+    {
+      "path": "categories/cat-photo.svg",
+      "bytes": 457,
+      "sha256": "9b8b7e39ce6d76e691f842576aacdd53388f65b78abf5cf5edb6aa8a705c8abd"
+    },
+    {
+      "path": "categories/cat-product.svg",
+      "bytes": 431,
+      "sha256": "d52dce642884f8c06fcdc84ec2e732d5ebf64d9fd8fee08a3616a9f49db15b10"
+    },
+    {
+      "path": "categories/cat-screenshot.svg",
+      "bytes": 434,
+      "sha256": "46d72c87357ba23bef4016b9f7f06c1d65336c364bf2392dfc776c9939ab2818"
+    },
+    {
+      "path": "categories/cat-text.svg",
+      "bytes": 374,
+      "sha256": "665d6ed4ddd1f7cc30da28ebf68b152cc1ad0e295a1f9f6539ae2249e4089d41"
+    },
+    {
+      "path": "categories/cat-ui.svg",
+      "bytes": 432,
+      "sha256": "c10a9b434f59055699ddd042722cd53c3bc7ac2eb05b3b85c5e0d5061cd2f16a"
+    },
+    {
+      "path": "categories/tool-schema.svg",
+      "bytes": 553,
+      "sha256": "3e6aff4c7334e0e22ffab033debcd999ab7564862016e891a380870dd6cd6237"
+    }
+  ],
+  "groups": {
+    "icons": "PWA / favicon / touch / mstile PNGs (16-512 px)",
+    "icons/extension": "Chrome extension icons (16, 32, 48, 128 px)",
+    "marks": "IONITY Global wordmarks, node mark, orbit logo, AI logo + Scraper hook ring",
+    "categories": "AEDi 9 asset-category glyphs + tool-schema glyph (SVG, 24px grid)"
+  },
+  "colours": {
+    "brand": "#5746E3",
+    "cyan": "#00B8D9",
+    "ink": "#0b0d12",
+    "paper": "#ffffff"
+  },
+  "formats": {
+    "png": 12,
+    "svg": 17
+  }
+}

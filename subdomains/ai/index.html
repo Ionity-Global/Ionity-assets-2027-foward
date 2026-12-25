@@ -18,6 +18,7 @@
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://ai.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://ai.ionity.co.za/" />
 <link rel="manifest" href="manifest.webmanifest" />
+<link rel="alternate" type="text/plain" title="LLMs guide" href="llms.txt" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
@@ -86,7 +87,7 @@
     --soft: #f5f8fd; --soft-2: #eef4fc; --white: #fff;
     --shadow: 0 18px 50px -28px rgba(15, 50, 100, .28); --shadow-sm: 0 10px 26px -18px rgba(15, 50, 100, .35);
     --radius: 16px; --max: 1080px;
-    --mono: ui-monospace, "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+    --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -103,7 +104,7 @@
   /* Header */
   header.site {
     position: sticky; top: 0; z-index: 40;
-    background: rgba(255,255,255,.88); backdrop-filter: blur(16px) saturate(1.2);
+    background: rgba(255,255,255,.74); backdrop-filter: blur(18px) saturate(1.25);
     border-bottom: 1px solid var(--line);
   }
   .nav { display: flex; align-items: center; gap: 20px; height: 64px; }
@@ -147,7 +148,7 @@
   /* Hero */
   .hero {
     position: relative; padding: 74px 0 36px; text-align: center; overflow: hidden;
-    background: linear-gradient(180deg, #f7fbff 0%, #ffffff 86%);
+    background: transparent;
     --px: 50%; --py: 35%;
   }
   .hero::before {
@@ -164,24 +165,30 @@
     -webkit-mask-image: radial-gradient(650px 420px at 50% 24%, #000 18%, transparent 76%);
     mask-image: radial-gradient(650px 420px at 50% 24%, #000 18%, transparent 76%);
   }
+  /* Page-wide Aether Matrix backdrop (fixed behind every section, no hard cutoff) */
   #heroFx {
-    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;
-    opacity: 0.92;
-    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.95) 0%, rgba(0,0,0,.88) 58%, rgba(0,0,0,0) 98%);
-    mask-image: linear-gradient(180deg, rgba(0,0,0,.95) 0%, rgba(0,0,0,.88) 58%, rgba(0,0,0,0) 98%);
+    position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh;
+    z-index: 0; pointer-events: none; opacity: 0.92;
   }
+  /* Smooth paper fade over the fixed backdrop — vivid at the top, softly dissolving down the page */
+  body { position: relative; }
+  body::before {
+    content: ""; position: absolute; inset: 0; min-height: 100%; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0vh, rgba(255,255,255,0) 76vh, rgba(255,255,255,.28) 96vh, rgba(255,255,255,.58) 124vh, rgba(255,255,255,.84) 165vh, rgba(255,255,255,.93) 100%);
+  }
+  body > * { position: relative; z-index: 2; }
   /* Soft paper veil so text stays crisp over the halftone matrix while edges stay vivid */
   .hero > .wrap::before {
     content: ""; position: absolute; left: 50%; top: 8px; width: min(760px, 92vw); height: 470px;
     transform: translateX(-50%); z-index: -1; pointer-events: none;
-    background: radial-gradient(ellipse at 50% 42%, rgba(255,255,255,.82) 0%, rgba(255,255,255,.58) 48%, rgba(255,255,255,0) 76%);
-    filter: blur(2px);
+    background: radial-gradient(ellipse at 50% 42%, rgba(255,255,255,.64) 0%, rgba(255,255,255,.34) 47%, rgba(255,255,255,0) 76%);
+    filter: blur(3px);
   }
   .hero > .wrap { position: relative; z-index: 2; }
 
   .hero-lockup {
     display: inline-flex; align-items: center; gap: 9px; padding: 7px 14px;
-    border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.88);
+    border: 1px solid rgba(255,255,255,.72); border-radius: 999px; background: rgba(255,255,255,.62); backdrop-filter: blur(10px) saturate(1.2);
     box-shadow: var(--shadow-sm); margin-bottom: 20px; backdrop-filter: blur(8px);
   }
   .hero-lockup img { height: 20px; width: auto; }
@@ -192,8 +199,9 @@
   header.site .brand { transform: perspective(600px) rotateX(var(--hnx, 0deg)) rotateY(var(--hny, 0deg)); transition: transform .18s ease; will-change: transform; }
   header.site .brand img { transition: transform .18s ease, filter .18s ease; }
   header.site:hover .brand img { filter: drop-shadow(0 6px 12px rgba(21,101,192,.22)); }
-  .nav-burger { display: none; margin-left: auto; width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; align-items: center; justify-content: center; }
-  .nav-burger svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+  .nav-burger { display: none; margin-left: auto; width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line-2); background: #fff; color: var(--navy); cursor: pointer; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+  .nav-burger:focus-visible, .btn:focus-visible, .mobile-dock a:focus-visible, .nav-links a:focus-visible, .nav-install:focus-visible { outline: 3px solid rgba(21,101,192,.45); outline-offset: 2px; }
+  .nav-burger svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; }
   .nav-mobile { display: none; flex-direction: column; gap: 2px; padding: 8px 24px 14px; border-top: 1px solid var(--line); background: #fff; }
   .nav-mobile.open { display: flex; }
   .nav-mobile a { padding: 11px 4px; font-size: 14px; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
@@ -233,7 +241,7 @@
   }
   .stat-pill {
     display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
-    background: rgba(255,255,255,.86); border: 1px solid var(--line); font-size: 11.5px; font-weight: 600; color: var(--ink-2);
+    background: rgba(255,255,255,.64); border: 1px solid rgba(255,255,255,.75); backdrop-filter: blur(8px); font-size: 11.5px; font-weight: 600; color: var(--ink-2);
     box-shadow: 0 4px 12px -10px rgba(15,50,100,.3);
   }
   .stat-pill i { width: 6px; height: 6px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--cyan)); flex: none; }
@@ -241,7 +249,7 @@
   /* Interactive hero preview */
   .mock-wrap { perspective: 1200px; margin: 36px auto 0; max-width: 860px; }
   .mock {
-    border: 1px solid var(--line); border-radius: 17px; background: #fff; box-shadow: var(--shadow);
+    border: 1px solid rgba(255,255,255,.8); border-radius: 17px; background: rgba(255,255,255,.86); backdrop-filter: blur(12px) saturate(1.1); box-shadow: var(--shadow);
     overflow: hidden; text-align: left; position: relative;
     transform: perspective(1200px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px));
     transition: transform .18s ease, box-shadow .2s ease;
@@ -297,7 +305,7 @@
   .feature .ic, .dl-tile .dl-ic { width: 36px; height: 36px; border-radius: 10px; }
   .feature .ic svg, .dl-tile .dl-ic svg { width: 18px; height: 18px; }
   .lead { color: var(--ink-2); font-size: 14.5px; margin: 0; }
-  .band { background: linear-gradient(180deg, var(--soft) 0%, #f8fbff 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .band { background: linear-gradient(180deg, rgba(245,248,253,.70) 0%, rgba(248,251,255,.56) 100%); backdrop-filter: blur(2px); border-top: 1px solid rgba(226,233,243,.75); border-bottom: 1px solid rgba(226,233,243,.75); }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
@@ -321,13 +329,13 @@
   .feature:hover::before, .feature:hover::after { opacity: 1; }
   .feature > * { position: relative; z-index: 1; }
   .feature .ic {
-    width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 11px;
+    width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 11px;
     background: linear-gradient(135deg, #eef5ff, #e8f7fe);
     border: 1px solid #d3e3f8; color: var(--blue);
     transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
   }
   .feature:hover .ic { transform: translateY(-2px) rotate(-3deg); background: linear-gradient(135deg, var(--blue), var(--cyan)); color: #fff; box-shadow: 0 10px 20px -10px rgba(21,101,192,.65); }
-  .feature .ic svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .feature .ic svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .feature h3 { margin: 0 0 5px; font-size: 15px; letter-spacing: -.01em; color: var(--navy); }
   .feature p { margin: 0; font-size: 13px; color: var(--ink-2); }
 
@@ -388,12 +396,13 @@
   .dl-foot a { color: var(--ink-2); font-weight: 550; }
   .notice { max-width: 760px; margin: 10px auto 0; text-align: center; font-size: 11.5px; color: var(--muted); line-height: 1.55; }
 
-  footer { padding: 26px 0 34px; border-top: 1px solid var(--line); background: #fff; }
+  footer { padding: 26px 0 34px; border-top: 1px solid var(--line); background: rgba(255,255,255,.72); backdrop-filter: blur(14px); }
   .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
   .foot-brand { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: var(--muted); }
   .foot-brand .brand img { height: 18px; }
   .foot-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; }
   .foot-links a { color: var(--ink-2); }
+  .foot-links a.mcp-quiet { color: var(--muted); font-size: 11px; letter-spacing: .04em; }
 
   .wrap { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); }
   footer { padding-bottom: max(30px, env(safe-area-inset-bottom)); }
@@ -441,13 +450,13 @@
     .mobile-dock {
       display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
       padding: 0 6px env(safe-area-inset-bottom);
-      background: rgba(255,255,255,.94); backdrop-filter: blur(16px) saturate(1.2);
+      background: rgba(255,255,255,.84); backdrop-filter: blur(18px) saturate(1.25);
       border-top: 1px solid var(--line); box-shadow: 0 -10px 28px -22px rgba(15,50,100,.45);
     }
     .mobile-dock a { min-height: 50px; }
     .hero { padding: 34px 0 24px; }
     .hero .sub { font-size: 14.5px; padding: 0 2px; }
-    .hero > .wrap::before { height: 650px; width: 118vw; background: radial-gradient(ellipse at 50% 36%, rgba(255,255,255,.9) 0%, rgba(255,255,255,.7) 52%, rgba(255,255,255,0) 78%); }
+    .hero > .wrap::before { height: 660px; width: 120vw; background: radial-gradient(ellipse at 50% 36%, rgba(255,255,255,.74) 0%, rgba(255,255,255,.44) 52%, rgba(255,255,255,0) 78%); }
     .hero-title { font-size: clamp(30px, 9.2vw, 46px); line-height: 1.08; }
     .hero-claim { font-size: 14px; padding: 0 8px; }
     .hero-title .mag-inner { transform: none !important; }
@@ -489,6 +498,7 @@
 </style>
 </head>
 <body>
+<canvas id="heroFx" aria-hidden="true" title="Page-wide Aether Matrix white-edition halftone wave backdrop - click for ripples, double-click for wave modes"></canvas>
 
 <header class="site">
   <div class="wrap nav">
@@ -522,7 +532,6 @@
 </header>
 
 <section class="hero" id="hero">
-  <canvas id="heroFx" aria-hidden="true" title="AETHER Matrix white-edition halftone wave backdrop — click for ripples, double-click for wave modes"></canvas>
   <div class="wrap">
     <div class="hero-lockup">
       <img src="assets/app-icon-256.png" alt="" />
@@ -653,17 +662,17 @@
       <div class="dl-tile reveal">
         <h3><span class="dl-ic"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg></span> Windows Installer <span class="os">X64</span></h3>
         <p class="dl-summary">Installs for this user with Start Menu shortcuts and the bundled engine.</p>
-        <a class="btn btn-primary" href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/Ionity.Fusion_1.0.0_x64-setup.exe">Download installer</a>
+        <a class="btn btn-primary tip" data-tip="Recommended: installs Ionity Fusion for this user with Start Menu shortcuts, bundled engine and all resources." title="Installs for this user with Start Menu shortcuts, bundled engine and all resources." href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/Ionity.Fusion_1.0.0_x64-setup.exe">Download installer</a>
       </div>
       <div class="dl-tile reveal">
         <h3><span class="dl-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span> Windows Portable <span class="os">X64</span></h3>
         <p class="dl-summary">Runs from any folder — keep <span class="mono">resources</span> beside it.</p>
-        <a class="btn btn-ghost" href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/IonityFusion.exe">Download portable</a>
+        <a class="btn btn-ghost tip" data-tip="Portable executable: run from any folder without installing. Keep the resources folder beside it." title="Portable executable: run from any folder without installing." href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/IonityFusion.exe">Download portable</a>
       </div>
       <div class="dl-tile reveal">
         <h3><span class="dl-ic"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 1 6 0v1h3a2 2 0 0 1 2 2v3h-1a3 3 0 0 0 0 6h1v3a2 2 0 0 1-2 2h-4v-1a3 3 0 0 0-6 0v1H6a2 2 0 0 1-2-2v-4h1a3 3 0 0 0 0-6H4V7a2 2 0 0 1 2-2h3V4Z"/></svg></span> Browser Extension</h3>
         <p class="dl-summary">Captures pages and screenshots into Fusion — Chrome, Edge, Brave.</p>
-        <a class="btn btn-soft" href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/IonityFusion-chrome-extension.zip">Download extension</a>
+        <a class="btn btn-soft tip" data-tip="Manifest V3 side-panel extension for Chrome, Edge and Brave with offline OCR and a native bridge." title="Manifest V3 side-panel extension for Chrome, Edge and Brave with offline OCR." href="https://github.com/AntwerpDesignsIonity/ionity-fusion/releases/download/v1.0.0/IonityFusion-chrome-extension.zip">Download extension</a>
       </div>
     </div>
     <div class="dl-foot">Linux or enterprise deployment? <a href="https://www.ionity.co.za">www.ionity.co.za</a> · <a href="mailto:ai@ionity.today">ai@ionity.today</a></div>
@@ -685,6 +694,7 @@
       <a href="https://index.ionity.co.za">Ionity Index</a>
       <a href="https://seo.ionity.co.za">SEO</a>
       <a href="references.pdf">References</a>
+      <a href="https://mcp.ionity.co.za/" class="mcp-quiet" title="Ionity MCP relay for agents">MCP</a>
     </div>
   </div>
 </footer>
@@ -723,6 +733,6 @@
 </div>
 
 <script src="assets/site-app.js" defer></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f9c4befeb71841',t:'MTc5ODIyMTg2OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f9c4befeb71841',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fa8fb1ba11eda5',t:'MTc5ODIzMDE4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fa8fb1ba11eda5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>

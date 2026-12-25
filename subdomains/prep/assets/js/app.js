@@ -53,7 +53,7 @@ const state = {
   vault: { clientId: '', data: null, folderFilter: '', datasetFilter: '', search: '', uploadDocs: [], uploadBusy: false },
   selfhelp: {
     matterId: '', packId: '', saved: null, matterData: null, loadToken: 0, saveTimer: null, saveState: '',
-    vaultFiles: null, vaultClientId: '', autoMatches: {}, city: '', mapShown: false, mapToken: 0,
+    vaultFiles: null, vaultClientId: '', autoMatches: {}, city: '', mapShown: false, mapToken: 0, starting: false,
   },
   signPad: null,
   source: null,
@@ -2717,7 +2717,7 @@ async function exportAuditRecord() {
   .signoff li{margin:4px 0} code{font-family:Consolas,monospace;font-size:11.5px;word-break:break-all}
   .foot{margin-top:22px;font-size:11.5px;color:#596175}
 </style></head><body>
-<div class="brand">Prep · Citation-verified legal AI · An Ionity product</div>
+<div class="brand">Prep · Legal help, guided by AI · An IONITY Global product · www.ionity.co.za</div>
 <h1>Citation Audit &amp; Verification Record</h1>
 <dl class="meta">
   <dt>Generated</dt><dd>${escapeHtml(timestamp)}</dd>
@@ -4172,9 +4172,8 @@ function renderSelfHelpPackCards() {
     btn.type = 'button';
     btn.className = 'sh-pack' + (state.selfhelp.packId === p.id ? ' is-active' : '');
     btn.dataset.shPack = p.id;
-    btn.title = p.short + (hasMatter ? '' : ' — onboard a person first');
+    btn.title = p.short + (hasMatter ? '' : ' — start this situation');
     btn.setAttribute('aria-pressed', state.selfhelp.packId === p.id ? 'true' : 'false');
-    btn.disabled = !hasMatter;
     const ic = document.createElement('span');
     ic.className = 'sh-pack-icon';
     ic.appendChild(svgIcon(p.icon || 'i-compass'));
@@ -4197,7 +4196,9 @@ function renderSelfHelpEmpty(message) {
 async function selectSelfHelpPack(packId) {
   const pack = getSelfHelpPack(packId);
   if (!pack) return;
-  if (!state.selfhelp.matterId) { toast('Open or start a matter first — then choose the situation.'); return; }
+  if (!isAuthed()) { lockApp('Enter your PIN to continue.'); return; }
+  // No matter open yet: every chip must lead somewhere — start a matter for this situation.
+  if (!state.selfhelp.matterId) { await startSelfHelpPack(pack); return; }
   if (state.selfhelp.packId === packId && state.selfhelp.saved) return;
   if (state.selfhelp.saveTimer) await saveSelfHelpNow();
   state.selfhelp.packId = packId;
@@ -4208,6 +4209,42 @@ async function selectSelfHelpPack(packId) {
   await loadSelfHelpPack();
   // Remember the pack on the matter so reopening the tab resumes it.
   scheduleSelfHelpSave();
+}
+
+/** Chosen a situation before any matter exists: create a self-help matter for it and open the pack. */
+async function startSelfHelpPack(pack) {
+  if (state.selfhelp.starting) return;
+  state.selfhelp.starting = true;
+  const firstPath = (pack.paths || [])[0];
+  toast('Opening ' + pack.title + '…');
+  try {
+    const data = await api('/matter/start', { method: 'POST', body: {
+      client: { name: 'You', language: 'en' },
+      matter: { title: pack.title, packId: pack.id, pathId: firstPath ? firstPath.id : '', facts: '' },
+    } });
+    const m = data.matter;
+    state.ws.activeMatterId = m.id;
+    state.ws.matter = m;
+    state.ws.loadedMatterId = null;
+    state.ws.loadingMatterId = null;
+    state.ws.documents = [];
+    state.ws.messages = [];
+    state.ws.clientsLoaded = false;
+    state.selfhelp.matterId = m.id;
+    state.selfhelp.packId = pack.id;
+    state.selfhelp.pendingPathId = data.pathId || (firstPath ? firstPath.id : '');
+    state.selfhelp.saved = null;
+    state.selfhelp.matterData = null;
+    state.selfhelp.autoMatches = {};
+    state.selfhelp.vaultClientId = '';
+    state.selfhelp.vaultFiles = null;
+    await initSelfHelpTab();
+  } catch (err) {
+    if (err && err.locked) { lockApp('Your session expired. Enter your PIN to continue.'); return; }
+    toast((err && err.message) || 'Could not open this situation.');
+  } finally {
+    state.selfhelp.starting = false;
+  }
 }
 
 /* ---------- Tab init / pack loading ---------- */
@@ -4231,7 +4268,7 @@ async function initSelfHelpTab() {
       state.selfhelp.saved = null;
       state.selfhelp.matterData = null;
       renderSelfHelpPackCards();
-      renderSelfHelpEmpty('No matter yet. Choose "New matter" in the top bar, tell Prep what is going on, and your guided path will open here.');
+      renderSelfHelpEmpty('Pick a situation above to open it straight away — or choose "New matter" and let Prep work out the right path.');
       return;
     }
     list.forEach((m) => {
@@ -5582,8 +5619,24 @@ function runShieldCheck() {
 function initSpotlight() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (!matchMedia('(pointer: fine)').matches) return;
-  const sel = '.option-card, .tab, .client-card, .audit-card, .draft-history-item, .summary-tile, .review-card, .brief-card, .matter-bar, .starter, .draft-output, .pin-card, .composer, .pill-btn, .sh-pack, .sh-path, .sh-card, .sh-hero';
-  const tiltSel = '.option-card, .tab';
+  // Spotlight follows the pointer on every interactive block; tabs, cards and display
+  // headlines tilt in 3D towards it (subtle, never on touch or reduced-motion devices).
+  const spotSel = '.option-card, .tab, .track-card, .card, .sh-hero, .sh-card, .sh-path, .sh-pack, .client-card, .audit-card, .draft-history-item, .summary-tile, .review-card, .brief-card, .filing-card, .filing-summary, .guide-card, .tool-block, .price-card, .matter-bar, .starter, .draft-output, .pin-card, .composer, .pill-btn';
+  const tiltSel = '.option-card, .track-card, .tab, .card, .sh-hero, .sh-card, .client-card, .brief-card, .filing-card, .filing-summary, .review-card, .audit-card, .guide-card, .draft-output, .tool-block, .price-card';
+  const textSel = '.gate-title, .page-head h1, .chat-empty h2, .guide-home h2, .practice-home h2';
+  const allSel = spotSel + ', ' + textSel;
+  const maxTilt = (el) => {
+    if (el.matches('.option-card')) return 7;
+    if (el.matches('.track-card, .tab')) return 5;
+    if (el.matches(textSel)) return 3;
+    if (el.matches('.card, .sh-hero, .sh-card, .guide-card, .tool-block, .price-card, .filing-card, .filing-summary')) return 2.2;
+    return 2;
+  };
+  const reset = (el, text) => {
+    el.style.removeProperty('--rx');
+    el.style.removeProperty('--ry');
+    if (text) { el.style.removeProperty('--mx'); el.style.removeProperty('--my'); }
+  };
   let raf = 0;
   let last = null;
 
@@ -5591,7 +5644,7 @@ function initSpotlight() {
     raf = 0;
     const e = last;
     if (!e || !e.target || !e.target.closest) return;
-    const el = e.target.closest(sel);
+    const el = e.target.closest(allSel);
     if (!el) return;
     const r = el.getBoundingClientRect();
     if (!r.width || !r.height) return;
@@ -5599,8 +5652,8 @@ function initSpotlight() {
     const py = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
     el.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
     el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-    if (el.matches(tiltSel)) {
-      const max = el.classList.contains('option-card') ? 7 : 4;
+    if (el.matches(tiltSel) || el.matches(textSel)) {
+      const max = maxTilt(el);
       el.style.setProperty('--ry', ((px - 0.5) * 2 * max).toFixed(2) + 'deg');
       el.style.setProperty('--rx', ((0.5 - py) * 2 * max).toFixed(2) + 'deg');
     }
@@ -5613,15 +5666,14 @@ function initSpotlight() {
 
   document.addEventListener('pointerout', (e) => {
     const t = e.target;
-    const el = t && t.closest ? t.closest(tiltSel) : null;
+    const el = t && t.closest ? t.closest(allSel) : null;
     if (el && (!e.relatedTarget || !el.contains(e.relatedTarget))) {
-      el.style.removeProperty('--rx');
-      el.style.removeProperty('--ry');
+      reset(el, el.matches(textSel));
     }
   }, { passive: true });
 
   window.addEventListener('blur', () => {
-    $$(tiltSel).forEach((el) => { el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); });
+    $$(allSel).forEach((el) => reset(el, el.matches(textSel)));
   });
 }
 

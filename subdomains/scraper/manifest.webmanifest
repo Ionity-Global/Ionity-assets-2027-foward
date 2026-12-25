@@ -1,0 +1,29 @@
+{
+  "name": "IONITY Scraper with AEDi",
+  "short_name": "IONITY Scraper",
+  "description": "Capture web assets and stripped-down backdrops, categorised offline into 9 AEDi categories with a built-in 17 MB AI + OCR engine.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "categories": ["productivity", "utilities", "developer"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    { "src": "/assets/icons/icon-16.png", "sizes": "16x16", "type": "image/png" },
+    { "src": "/assets/icons/icon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/assets/icons/icon-48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "/assets/icons/icon-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "shortcuts": [
+    { "name": "Features", "url": "/#features" },
+    { "name": "Install", "url": "/#install" },
+    { "name": "GDPR Compliance", "url": "/gdpr" }
+  ]
+}
