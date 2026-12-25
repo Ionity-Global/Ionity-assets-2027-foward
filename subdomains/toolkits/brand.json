@@ -1,0 +1,56 @@
+{
+  "name": "Ionity Toolkit",
+  "products": [
+    "Resize",
+    "Convert",
+    "Encode"
+  ],
+  "by": "Ionity Global (Pty) Ltd (Antwerp Designs)",
+  "license": "Policy 986 AED",
+  "colors": {
+    "Ionity Purple": "#5746E3",
+    "Ionity Purple Light": "#7B6EF0",
+    "Ionity Purple Dark": "#3D30C4",
+    "Ionity Teal": "#00B39C",
+    "Ionity Teal Dark (dark theme)": "#00A892",
+    "Ionity Cyan (dark theme)": "#00D2FF",
+    "Ink (light text)": "#141824",
+    "Paper (light bg)": "#FFFFFF",
+    "Night (dark bg)": "#090B10",
+    "Night Surface": "#12151D",
+    "Gradient (brand)": "linear-gradient(135deg, #5746E3, #00B39C)"
+  },
+  "iconFamily": "ionity-line-24 (24px grid, 1.55 stroke, round caps, currentColor)",
+  "source": "https://github.com/Ionity-Global/Ionity-assets-2027-foward/tree/main/subdomains/toolkits",
+  "files": {
+    "resize/png/apple-touch-180.png": "Resize - Apple touch icon 180x180",
+    "resize/png/app-192.png": "Resize - PWA icon 192x192",
+    "resize/png/app-512.png": "Resize - PWA icon 512x512 (maskable)",
+    "resize/png/favicon-64.png": "Resize - Favicon 64x64",
+    "resize/png/favicon-32.png": "Resize - Favicon 32x32",
+    "resize/png/og-1200x630.png": "Resize Open Graph card 1200x630",
+    "resize/svg/app-icon.svg": "Resize app tile vector",
+    "convert/png/apple-touch-180.png": "Convert - Apple touch icon 180x180",
+    "convert/png/app-192.png": "Convert - PWA icon 192x192",
+    "convert/png/app-512.png": "Convert - PWA icon 512x512 (maskable)",
+    "convert/png/favicon-64.png": "Convert - Favicon 64x64",
+    "convert/png/favicon-32.png": "Convert - Favicon 32x32",
+    "convert/png/og-1200x630.png": "Convert Open Graph card 1200x630",
+    "convert/svg/app-icon.svg": "Convert app tile vector",
+    "encode/png/apple-touch-180.png": "Encode - Apple touch icon 180x180",
+    "encode/png/app-192.png": "Encode - PWA icon 192x192",
+    "encode/png/app-512.png": "Encode - PWA icon 512x512 (maskable)",
+    "encode/png/favicon-64.png": "Encode - Favicon 64x64",
+    "encode/png/favicon-32.png": "Encode - Favicon 32x32",
+    "encode/png/og-1200x630.png": "Encode Open Graph card 1200x630",
+    "encode/svg/app-icon.svg": "Encode app tile vector"
+  },
+  "shared": {
+    "ionity-wordmark-blue.png": "shared/ionity-wordmark-blue.png",
+    "ionity-wordmark-white.png": "shared/ionity-wordmark-white.png",
+    "ionity-node-mark-transparent.svg": "shared/ionity-node-mark-transparent.svg",
+    "sa-flag.png": "shared/sa-flag.png",
+    "ionity-wordmark-transparent-light.svg": "shared/ionity-wordmark-transparent-light.svg",
+    "ionity-wordmark-transparent-dark.svg": "shared/ionity-wordmark-transparent-dark.svg"
+  }
+}
