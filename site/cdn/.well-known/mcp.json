@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "za.co.ionity/assets",
+  "title": "Ionity Assets",
+  "description": "Ionity Global official digital asset library — search and resolve brand assets (logos, icons, templates, media, tokens). Policy 986 AED.",
+  "version": "1.0.0",
+  "homepage": "https://assets.ionity.co.za/",
+  "catalog": "https://assets.ionity.co.za/catalog.json",
+  "asset_store": "https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/",
+  "owner": "Ionity Global (Pty) Ltd",
+  "contact": "ai@ionity.today",
+  "endpoints": {
+    "site": "https://assets.ionity.co.za/",
+    "catalog": "https://assets.ionity.co.za/catalog.json",
+    "search": "https://assets.ionity.co.za/?q={query}",
+    "cdn_index": "https://assets.ionity.co.za/index.json"
+  }
+}
