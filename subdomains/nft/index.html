@@ -1,0 +1,1448 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IONITY NFT · Mint on Ethereum Mainnet · nft.ionity.co.za</title>
+<meta name="description" content="IONITY NFT — mint your brand asset as an ERC-721 token directly on Ethereum Mainnet (chain 1). Connect MetaMask, Trust Wallet, Coinbase, Rabby, OKX or any WalletConnect wallet. Built on index.ionity.co.za brand assets. Policy 986 AED v7.3.1 · RTP-NFT." />
+<meta property="og:title" content="IONITY NFT · Mint on Ethereum Mainnet" />
+<meta property="og:description" content="Ethereum Mainnet ERC-721 minting for Ionity Global brand assets · nft.ionity.co.za" />
+<meta property="og:image" content="https://nft.ionity.co.za/assets/ionity/social-card.png" />
+<meta property="og:url" content="https://nft.ionity.co.za/" />
+<meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://nft.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="icon" type="image/svg+xml" href="/assets/ionity/ionity-favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  /* IONITY NFT — design tokens lifted from index.ionity.co.za (v1.6.0) */
+  :root, [data-theme="light"] {
+    --ionity-blue: #0079e3; --ionity-blue-deep: #0a51ab; --ionity-cyan: #0099cc; --ionity-cyan-bright: #00b8e6;
+    --ionity-purple: #5746e3; --ionity-purple-light: #7a5cff; --ionity-purple-soft: rgba(0, 121, 227, 0.09);
+    --ionity-teal: #00a892; --ionity-teal-dark: #007f6e; --ionity-teal-soft: rgba(0, 168, 146, 0.10);
+    --ionity-amber: #c26200; --ionity-amber-soft: rgba(255, 149, 0, 0.12);
+    --ionity-bg: #f6f8fc; --ionity-stage-bg: radial-gradient(circle at 46% 42%, #ffffff 0%, #eef3fb 58%, #e3ebf8 100%);
+    --ionity-surface-1: #ffffff; --ionity-surface-2: #eef2fa; --ionity-glass: rgba(255, 255, 255, 0.90);
+    --ionity-border: rgba(15, 35, 75, 0.12); --ionity-border-strong: rgba(0, 121, 227, 0.30);
+    --ionity-text: #0d1424; --ionity-text-muted: #4b566e; --ionity-text-subtle: #76829c;
+    --grad: linear-gradient(125deg, #0079e3 0%, #00b8e6 55%, #5746e3 100%);
+    --ico-bg: linear-gradient(145deg, rgba(0, 121, 227, 0.12), rgba(0, 184, 230, 0.06));
+    --ico-border: rgba(0, 121, 227, 0.28); --ico-color: #0066cc; --wm-filter: drop-shadow(0 2px 10px rgba(0, 121, 227, 0.16));
+    --shadow-sm: 0 2px 10px rgba(13, 20, 36, 0.05); --shadow-md: 0 12px 30px rgba(13, 20, 36, 0.09); --shadow-lg: 0 22px 54px rgba(13, 20, 36, 0.16);
+  }
+  [data-theme="dark"] {
+    --ionity-cyan: #00d2ff; --ionity-cyan-bright: #00e5ff; --ionity-purple: #00d2ff; --ionity-purple-light: #7a5cff;
+    --ionity-purple-soft: rgba(0, 210, 255, 0.12); --ionity-teal: #2be5a0; --ionity-teal-dark: #2be5a0; --ionity-teal-soft: rgba(43, 229, 160, 0.11);
+    --ionity-amber: #ffb23e; --ionity-amber-soft: rgba(255, 149, 0, 0.14);
+    --ionity-bg: #07080d;
+    --ionity-stage-bg: radial-gradient(55vw 55vw at 18% 8%, rgba(0, 121, 227, 0.16), transparent 62%), radial-gradient(50vw 50vw at 84% 16%, rgba(0, 210, 255, 0.12), transparent 62%), radial-gradient(circle at 46% 45%, #0d1220 0%, #07080d 78%);
+    --ionity-surface-1: #0e111b; --ionity-surface-2: #141927; --ionity-glass: rgba(11, 14, 24, 0.86);
+    --ionity-border: rgba(135, 175, 255, 0.14); --ionity-border-strong: rgba(0, 210, 255, 0.34);
+    --ionity-text: #eef2fb; --ionity-text-muted: #a6b3cc; --ionity-text-subtle: #6d7b96;
+    --grad: linear-gradient(120deg, #0079e3 0%, #00d2ff 65%, #7a5cff 100%);
+    --ico-bg: linear-gradient(145deg, rgba(0, 210, 255, 0.18), rgba(0, 121, 227, 0.07)); --ico-border: rgba(0, 210, 255, 0.32); --ico-color: #00d2ff;
+    --wm-filter: drop-shadow(0 0 12px rgba(0, 121, 227, 0.45)) drop-shadow(0 0 24px rgba(0, 210, 255, 0.24));
+    --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.42); --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.58); --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.78);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--ionity-bg); color: var(--ionity-text);
+    -webkit-font-smoothing: antialiased; min-height: 100vh; overflow-x: hidden;
+  }
+  h1, h2, h3, .display { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.015em; }
+  a { color: var(--ico-color); }
+  button { font-family: inherit; cursor: pointer; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .logo-for-dark { display: none; } .logo-for-light { display: block; }
+  [data-theme="dark"] .logo-for-dark { display: block; } [data-theme="dark"] .logo-for-light { display: none; }
+  [data-theme="light"] .logo-for-dark { display: none !important; } [data-theme="light"] .logo-for-light { display: block !important; }
+
+  /* Stage backdrop with grid */
+  .backdrop { position: fixed; inset: 0; z-index: 0; background: var(--ionity-stage-bg); pointer-events: none; }
+  .backdrop::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(0, 150, 255, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 150, 255, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(circle at 40% 30%, #000 0%, transparent 80%); mask-image: radial-gradient(circle at 40% 30%, #000 0%, transparent 80%);
+  }
+  .backdrop::after {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(60vw 60vw at 80% 10%, rgba(0, 210, 255, 0.10), transparent 60%), radial-gradient(50vw 50vw at 10% 90%, rgba(87, 70, 227, 0.10), transparent 60%);
+  }
+
+  /* Header */
+  .top { position: sticky; top: 0; z-index: 60; background: var(--ionity-glass); backdrop-filter: blur(18px) saturate(140%); border-bottom: 1px solid var(--ionity-border); }
+  .top-inner { max-width: 1280px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ionity-text); flex-shrink: 0; }
+  .brand-node { width: 42px; height: 42px; filter: var(--wm-filter); animation: floatNode 7s ease-in-out infinite; }
+  @keyframes floatNode { 0%,100% { transform: translateY(-1px) rotate(-4deg); } 50% { transform: translateY(2px) rotate(4deg); } }
+  .brand-word { height: 40px; width: auto; filter: var(--wm-filter); }
+  .brand-sub { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ionity-text-muted); line-height: 1.3; border-left: 1px solid var(--ionity-border); padding-left: 11px; }
+  .brand-sub b { color: var(--ico-color); font-weight: 600; }
+  nav.tabs { display: flex; gap: 4px; flex-wrap: wrap; margin-left: 6px; }
+  .tab { background: transparent; border: 1px solid transparent; color: var(--ionity-text-muted); font: 500 12px/1 'Inter', sans-serif; padding: 8px 11px; border-radius: 8px; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; }
+  .tab:hover { background: var(--ionity-surface-2); color: var(--ionity-text); border-color: var(--ionity-border); }
+  .tab.active { background: var(--ionity-purple-soft); color: var(--ionity-text); border-color: var(--ionity-border-strong); font-weight: 600; }
+  .tab svg { width: 14px; height: 14px; stroke: var(--ico-color); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  .top-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .icon-btn { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); color: var(--ionity-text); border-radius: 8px; padding: 8px 11px; font: 500 12px/1 'Inter', sans-serif; display: inline-flex; align-items: center; gap: 6px; }
+  .icon-btn:hover { border-color: var(--ionity-border-strong); }
+  .btn-primary { background: var(--grad); border: none; color: #fff; font: 600 13px/1 'Inter', sans-serif; padding: 11px 16px; border-radius: 10px; box-shadow: 0 8px 24px rgba(0, 121, 227, 0.35); display: inline-flex; gap: 8px; align-items: center; }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(0, 121, 227, 0.5); }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+  .btn-ghost { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); color: var(--ionity-text); font: 600 13px/1 'Inter', sans-serif; padding: 11px 14px; border-radius: 10px; display: inline-flex; gap: 7px; align-items: center; }
+  .btn-ghost:hover { border-color: var(--ionity-border-strong); color: var(--ico-color); }
+
+  /* Wallet pill */
+  .wallet-pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--ionity-border-strong); background: var(--ionity-surface-1); border-radius: 999px; padding: 6px 6px 6px 12px; font-size: 12px; font-weight: 600; }
+  .wallet-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ionity-teal); box-shadow: 0 0 0 4px rgba(43, 229, 160, 0.15); }
+  .wallet-pill .dot.warn { background: var(--ionity-amber); box-shadow: 0 0 0 4px rgba(255, 149, 0, 0.15); }
+  .wallet-pill button { border: none; background: var(--ionity-purple-soft); color: var(--ico-color); font: 600 11px/1 'Inter', sans-serif; padding: 6px 9px; border-radius: 999px; }
+
+  /* Main layout */
+  main { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 26px 20px 120px; }
+  .view { display: none; animation: fadeUp 0.35s ease both; }
+  .view.active { display: block; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center; padding: 28px 4px 34px; }
+  .hero-left { position: relative; }
+  .kicker { display: inline-flex; align-items: center; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; background: var(--ionity-purple-soft); color: var(--ico-color); border: 1px solid var(--ionity-border); }
+  .kicker .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--ionity-teal); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(43, 229, 160, 0.5); } 50% { box-shadow: 0 0 0 6px rgba(43, 229, 160, 0); } }
+  .hero h1 { font-size: clamp(34px, 5vw, 60px); line-height: 1.02; margin: 18px 0 14px; font-weight: 700; }
+  .hero h1 .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p.lead { color: var(--ionity-text-muted); font-size: 16px; line-height: 1.62; max-width: 620px; margin: 0 0 22px; }
+  .hero-cta { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 620px; }
+  .stat { background: var(--ionity-glass); border: 1px solid var(--ionity-border); border-radius: 14px; padding: 13px 14px; backdrop-filter: blur(14px); }
+  .stat b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 21px; }
+  .stat span { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--ionity-text-muted); }
+
+  /* Orb visual (mirrors index.ionity.co.za 3D node stage in pure CSS) */
+  .orb-wrap { position: relative; display: flex; align-items: center; justify-content: center; min-height: 420px; }
+  .watermark { position: absolute; top: -6px; right: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(56px, 8vw, 110px); letter-spacing: -0.04em; line-height: 0.9; color: transparent; -webkit-text-stroke: 1.2px var(--ionity-border-strong); opacity: 0.55; user-select: none; }
+  .orb { position: relative; width: min(380px, 74vw); aspect-ratio: 1; }
+  .orb .ring { position: absolute; inset: 0; border-radius: 50%; border: 1px dashed var(--ionity-border-strong); animation: spin 34s linear infinite; }
+  .orb .ring.r2 { inset: 9%; border-style: solid; border-color: var(--ionity-border); animation: spinRev 26s linear infinite; }
+  .orb .ring.r3 { inset: 19%; border-style: dashed; border-color: rgba(0, 210, 255, 0.28); animation: spin 18s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } } @keyframes spinRev { to { transform: rotate(-360deg); } }
+  .orb .orbit { position: absolute; inset: -2%; border-radius: 50%; animation: spin 16s linear infinite; }
+  .orb .orbit.rev { animation: spinRev 22s linear infinite; }
+  .orb .node { position: absolute; top: 50%; left: 50%; width: 13px; height: 13px; margin: -6.5px; border-radius: 50%; background: var(--ionity-cyan); box-shadow: 0 0 18px rgba(0, 210, 255, 0.9); }
+  .orb .core { position: absolute; inset: 33%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffffff 0%, #00d2ff 38%, #0079e3 70%, #0a2a66 100%); box-shadow: 0 0 60px rgba(0, 121, 227, 0.55), inset 0 0 24px rgba(255, 255, 255, 0.35); }
+  .orb .core .mark { position: absolute; inset: 14%; display: grid; place-items: center; animation: spinRev 30s linear infinite; }
+  .orb .core .mark img { width: 100%; height: 100%; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4)); opacity: 0.85; }
+  .orb .halo { position: absolute; inset: 24%; border-radius: 50%; box-shadow: 0 0 80px 12px rgba(87, 70, 227, 0.28); }
+  .orb-tag { position: absolute; background: var(--ionity-glass); border: 1px solid var(--ionity-border-strong); border-radius: 9px; padding: 5px 9px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600; backdrop-filter: blur(10px); box-shadow: var(--shadow-sm); white-space: nowrap; }
+  .orb-tag .b { color: var(--ico-color); }
+  .orb-tag.t1 { top: 6%; right: 4%; animation: bob 6s ease-in-out infinite; }
+  .orb-tag.t2 { bottom: 9%; left: 0; animation: bob 7s ease-in-out infinite reverse; }
+  .orb-tag.t3 { top: 44%; left: -2%; animation: bob 8s ease-in-out infinite; }
+  .orb-tag.t4 { bottom: 28%; right: -2%; animation: bob 6.5s ease-in-out infinite reverse; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+  /* Section heads */
+  .section { padding: 34px 0 6px; }
+  .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+  .sec-head h2 { margin: 8px 0 6px; font-size: 26px; }
+  .sec-head p { margin: 0; color: var(--ionity-text-muted); font-size: 13.5px; line-height: 1.6; max-width: 720px; }
+  .card { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 16px; padding: 20px; box-shadow: var(--shadow-sm); position: relative; }
+  .card.glow::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 16px 16px 0 0; background: var(--grad); }
+
+  /* Step indicator */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 18px; }
+  .step { display: flex; gap: 10px; align-items: center; background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 12px; padding: 10px 12px; opacity: 0.72; }
+  .step.active { opacity: 1; border-color: var(--ionity-border-strong); box-shadow: 0 0 0 2px var(--ionity-purple-soft); }
+  .step.done { opacity: 1; border-color: rgba(43, 229, 160, 0.4); }
+  .step .n { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; background: var(--ionity-purple-soft); color: var(--ico-color); flex-shrink: 0; }
+  .step.done .n { background: var(--ionity-teal-soft); color: var(--ionity-teal); }
+  .step b { display: block; font-size: 12.5px; }
+  .step span { font-size: 11px; color: var(--ionity-text-muted); }
+
+  /* Mint studio grid */
+  .studio { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 18px; align-items: start; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ionity-text-muted); font-weight: 600; }
+  .field input, .field textarea, .field select { background: var(--ionity-bg); border: 1px solid var(--ionity-border); border-radius: 10px; color: var(--ionity-text); font: 400 13.5px/1.45 'Inter', sans-serif; padding: 10px 12px; outline: none; width: 100%; }
+  .field textarea { min-height: 64px; resize: vertical; }
+  .field input:focus, .field textarea:focus, .field select:focus { border-color: var(--ionity-blue); box-shadow: 0 0 0 3px var(--ionity-purple-soft); }
+  .field .hint { font-size: 11px; color: var(--ionity-text-subtle); line-height: 1.45; }
+  .field .err { font-size: 11px; color: var(--ionity-amber); }
+
+  /* Artwork + preview */
+  .art-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .art-thumb { position: relative; border: 1px solid var(--ionity-border); border-radius: 12px; overflow: hidden; background: var(--ionity-surface-2); aspect-ratio: 4/3; display: grid; place-items: center; cursor: pointer; }
+  .art-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+  .art-thumb:hover img { transform: scale(1.04); }
+  .art-thumb .lbl { position: absolute; left: 8px; bottom: 8px; right: 8px; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 600; color: #fff; background: rgba(5, 8, 16, 0.68); padding: 4px 7px; border-radius: 6px; backdrop-filter: blur(6px); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .art-thumb.wide { grid-column: 1 / -1; aspect-ratio: 16/6.5; }
+  .art-thumb.wide img { object-fit: contain; padding: 10px 18px 22px; }
+  .art-thumb.wide .lbl { left: 50%; transform: translateX(-50%); right: auto; }
+  .art-thumb.sel { outline: 2px solid var(--ico-color); outline-offset: 2px; }
+
+  .preview-card { position: sticky; top: 84px; }
+  .nft-preview { border-radius: 16px; border: 1px solid var(--ionity-border-strong); overflow: hidden; background: linear-gradient(160deg, #0b1224 0%, #0a1a33 60%, #0d1030 100%); position: relative; }
+  .nft-preview .img { aspect-ratio: 1; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, rgba(0, 210, 255, 0.18), transparent 65%); }
+  .nft-preview .img img { width: 100%; height: 100%; object-fit: contain; padding: 16px; }
+  .nft-preview .img .cardimg { width: 76%; height: auto; border-radius: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55); }
+  .nft-preview .meta { padding: 14px 16px 16px; border-top: 1px solid rgba(135, 175, 255, 0.16); }
+  .nft-preview .meta .nm { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #eef2fb; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+  .nft-preview .meta .ds { font-size: 12.5px; color: #a6b3cc; line-height: 1.5; margin-top: 5px; min-height: 34px; }
+  .nft-preview .meta .row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .nft-preview .meta .pill { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; color: #00d2ff; background: rgba(0, 210, 255, 0.12); border: 1px solid rgba(0, 210, 255, 0.3); border-radius: 6px; padding: 3px 7px; }
+  .nft-preview .meta .pill.eth { color: #c9b8ff; border-color: rgba(160, 140, 255, 0.35); background: rgba(124, 92, 255, 0.14); }
+
+  .preview-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+  .status-line { display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--ionity-text-muted); min-height: 18px; }
+  .status-line .d { width: 7px; height: 7px; border-radius: 50%; background: var(--ionity-text-subtle); flex-shrink: 0; }
+  .status-line.ok .d { background: var(--ionity-teal); } .status-line.warn .d { background: var(--ionity-amber); } .status-line.bad .d { background: #ff5f6d; }
+
+  /* Info strips */
+  .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .info { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 14px; padding: 16px; }
+  .info .ico { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--ico-bg); border: 1px solid var(--ico-border); color: var(--ico-color); margin-bottom: 10px; }
+  .info .ico svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  .info h3 { margin: 0 0 5px; font-size: 14.5px; }
+  .info p { margin: 0; font-size: 12.5px; color: var(--ionity-text-muted); line-height: 1.55; }
+
+  /* Collection */
+  .coll-toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .coll-toolbar input { flex: 1; min-width: 200px; background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); color: var(--ionity-text); border-radius: 10px; padding: 10px 12px; font: 400 13px/1.2 'Inter', sans-serif; outline: none; }
+  .coll-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 14px; }
+  .coll-card { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s; }
+  .coll-card:hover { transform: translateY(-3px); border-color: var(--ionity-border-strong); box-shadow: var(--shadow-md); }
+  .coll-card .thumb { aspect-ratio: 4/3; background: var(--ionity-surface-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+  .coll-card .thumb img { width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+  .coll-card .body { padding: 12px 14px 13px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .coll-card .body h4 { margin: 0; font-size: 14px; line-height: 1.3; }
+  .coll-card .body p { margin: 0; font-size: 12px; color: var(--ionity-text-muted); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .coll-card .foot { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 600; border-radius: 6px; padding: 3px 7px; background: var(--ionity-purple-soft); color: var(--ico-color); border: 1px solid var(--ionity-border); }
+  .tag.teal { background: var(--ionity-teal-soft); color: var(--ionity-teal-dark); border-color: rgba(43, 229, 160, 0.3); }
+  .tag.amber { background: var(--ionity-amber-soft); color: var(--ionity-amber); border-color: rgba(255, 149, 0, 0.3); }
+  .coll-card .actions { display: flex; gap: 8px; padding: 0 14px 14px; }
+  .coll-card .actions button { flex: 1; justify-content: center; padding: 9px 10px; font-size: 12px; }
+  .empty { text-align: center; padding: 40px 20px; color: var(--ionity-text-muted); font-size: 13.5px; border: 1px dashed var(--ionity-border-strong); border-radius: 14px; }
+
+  /* Brand kit */
+  .kit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+  .kit { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .kit .prev { aspect-ratio: 16/9; border-radius: 10px; background: var(--ionity-surface-2); display: grid; place-items: center; padding: 12px; overflow: hidden; }
+  .kit .prev img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .kit b { font-size: 12.5px; }
+  .kit small { color: var(--ionity-text-muted); font-size: 11px; line-height: 1.45; }
+  .kit .row { display: flex; gap: 6px; margin-top: auto; }
+  .kit .row a, .kit .row button { flex: 1; text-align: center; text-decoration: none; font: 600 11px/1 'Inter', sans-serif; padding: 8px 8px; border-radius: 8px; background: var(--ionity-purple-soft); color: var(--ico-color); border: 1px solid var(--ionity-border); }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
+  .swatch { border: 1px solid var(--ionity-border); border-radius: 12px; overflow: hidden; background: var(--ionity-surface-1); }
+  .swatch .chip { height: 46px; }
+  .swatch .txt { padding: 8px 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ionity-text-muted); }
+  .swatch .txt b { display: block; color: var(--ionity-text); font-size: 11px; margin-bottom: 2px; }
+  .token-pre { background: var(--ionity-bg); border: 1px solid var(--ionity-border); border-radius: 12px; padding: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.6; color: var(--ionity-text-muted); overflow-x: auto; white-space: pre; }
+  .token-pre .k { color: var(--ico-color); }
+
+  /* Tracker table */
+  .table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .table th { text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ionity-text-muted); padding: 8px 10px; border-bottom: 1px solid var(--ionity-border); }
+  .table td { padding: 10px; border-bottom: 1px solid var(--ionity-border); vertical-align: middle; }
+  .table tr:last-child td { border-bottom: none; }
+  .table .mono { font-size: 11px; }
+  .table a { text-decoration: none; font-weight: 600; }
+
+  /* Docs */
+  .doc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .doc h3 { font-size: 15px; margin: 0 0 8px; }
+  .doc p, .doc li { font-size: 12.5px; color: var(--ionity-text-muted); line-height: 1.6; }
+  .doc ul { margin: 6px 0 0; padding-left: 18px; }
+  details { border: 1px solid var(--ionity-border); border-radius: 12px; background: var(--ionity-surface-1); overflow: hidden; }
+  details + details { margin-top: 8px; }
+  summary { cursor: pointer; padding: 12px 14px; font-weight: 600; font-size: 13px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  summary::after { content: '+'; font-family: 'JetBrains Mono', monospace; color: var(--ico-color); }
+  details[open] summary::after { content: '−'; }
+  details .inner { padding: 0 14px 14px; }
+
+  /* Toasts + modal */
+  .toasts { position: fixed; right: 16px; bottom: 16px; z-index: 90; display: flex; flex-direction: column; gap: 8px; max-width: min(380px, calc(100vw - 32px)); }
+  .toast { background: var(--ionity-surface-1); border: 1px solid var(--ionity-border-strong); border-left: 3px solid var(--ico-color); border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow-md); font-size: 12.5px; line-height: 1.5; animation: fadeUp 0.25s ease both; }
+  .toast.bad { border-left-color: #ff5f6d; } .toast.ok { border-left-color: var(--ionity-teal); } .toast.warn { border-left-color: var(--ionity-amber); }
+  .toast b { display: block; margin-bottom: 2px; }
+  .toast .mono { font-size: 11px; color: var(--ionity-text-muted); word-break: break-all; }
+
+  .modal-backdrop { position: fixed; inset: 0; z-index: 80; background: rgba(4, 7, 14, 0.72); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 20px; }
+  .modal-backdrop.open { display: flex; }
+  .modal { width: min(520px, 100%); background: var(--ionity-surface-1); border: 1px solid var(--ionity-border-strong); border-radius: 18px; box-shadow: var(--shadow-lg); overflow: hidden; animation: fadeUp 0.25s ease both; }
+  .modal-head { padding: 16px 18px; border-bottom: 1px solid var(--ionity-border); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .modal-head h3 { margin: 0; font-size: 17px; }
+  .modal-head button { border: none; background: var(--ionity-surface-2); color: var(--ionity-text-muted); width: 30px; height: 30px; border-radius: 8px; font-size: 16px; }
+  .modal-body { padding: 16px 18px 18px; max-height: 70vh; overflow-y: auto; }
+  .witem { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--ionity-bg); border: 1px solid var(--ionity-border); border-radius: 12px; padding: 11px 12px; margin-bottom: 8px; color: var(--ionity-text); text-align: left; }
+  .witem:hover { border-color: var(--ionity-border-strong); }
+  .witem .wic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--ico-bg); border: 1px solid var(--ico-border); color: var(--ico-color); font-weight: 700; font-size: 13px; flex-shrink: 0; }
+  .witem b { display: block; font-size: 13px; } .witem span { font-size: 11px; color: var(--ionity-text-muted); }
+  .witem .badge { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; padding: 3px 7px; border-radius: 6px; background: var(--ionity-teal-soft); color: var(--ionity-teal-dark); }
+  .witem .badge.off { background: var(--ionity-surface-2); color: var(--ionity-text-subtle); }
+
+  /* Footer */
+  footer { position: relative; z-index: 2; border-top: 1px solid var(--ionity-border); background: var(--ionity-glass); backdrop-filter: blur(14px); }
+  .foot-inner { max-width: 1280px; margin: 0 auto; padding: 26px 20px; display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; }
+  .foot-brand { display: flex; flex-direction: column; gap: 10px; max-width: 420px; }
+  .foot-brand p { margin: 0; font-size: 12px; color: var(--ionity-text-muted); line-height: 1.6; }
+  .foot-links { display: flex; gap: 26px; flex-wrap: wrap; }
+  .foot-links div { display: flex; flex-direction: column; gap: 6px; }
+  .foot-links h5 { margin: 0 0 4px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ionity-text-subtle); }
+  .foot-links a { font-size: 12.5px; color: var(--ionity-text-muted); text-decoration: none; }
+  .foot-links a:hover { color: var(--ico-color); }
+  .foot-base { max-width: 1280px; margin: 0 auto; padding: 12px 20px 22px; border-top: 1px solid var(--ionity-border); display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ionity-text-subtle); }
+
+  /* Responsive */
+  @media (max-width: 1020px) {
+    .hero { grid-template-columns: 1fr; } .orb-wrap { min-height: 340px; order: -1; }
+    .studio { grid-template-columns: 1fr; } .preview-card { position: static; }
+    .doc-grid { grid-template-columns: 1fr; }
+    .info-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .brand-sub { display: none; } nav.tabs { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 2px; }
+    .hero-stats { grid-template-columns: 1fr 1fr 1fr; } .steps { grid-template-columns: 1fr 1fr; }
+    .form-grid { grid-template-columns: 1fr; } .top-actions .hide-sm { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#home" onclick="go('home');return false;" aria-label="IONITY NFT Home">
+      <img class="brand-node" src="/assets/ionity/ionity-node-mark-transparent.svg" alt="" />
+      <img class="brand-word logo-for-light" src="/assets/ionity/ionity-wordmark-transparent-light.svg" alt="IONITY" />
+      <img class="brand-word logo-for-dark" src="/assets/ionity/ionity-wordmark-transparent-dark.svg" alt="IONITY" />
+      <div class="brand-sub"><b>IONITY NFT</b><br/>Ethereum Mainnet · ERC-721</div>
+    </a>
+    <nav class="tabs" aria-label="Sections">
+      <button class="tab active" data-nav="home" onclick="go('home')">
+        <svg viewBox="0 0 24 24"><path d="M12 2.5 20.5 7.3v9.4L12 21.5 3.5 16.7V7.3z"/><circle cx="12" cy="12" r="2.6"/></svg><span>Mint</span>
+      </button>
+      <button class="tab" data-nav="collect" onclick="go('collect')">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 15.5l-4.8-4.5L7 20"/></svg><span>Collection</span>
+      </button>
+      <button class="tab" data-nav="brand" onclick="go('brand')">
+        <svg viewBox="0 0 24 24"><polygon points="12 3 21 7.8 12 12.6 3 7.8 12 3"/><path d="M3 12.2l9 4.8 9-4.8"/><path d="M3 16.6l9 4.4 9-4.4"/></svg><span>Brand Kit</span>
+      </button>
+      <button class="tab" data-nav="tracker" onclick="go('tracker')">
+        <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 2 4-6"/></svg><span>Explorer</span>
+      </button>
+      <button class="tab" data-nav="docs" onclick="go('docs')">
+        <svg viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8L14 2.5z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 16.5h5"/></svg><span>Docs</span>
+      </button>
+    </nav>
+    <div class="top-actions">
+      <span id="chainBadge" class="tag amber hide-sm" title="Wallet network">chain –</span>
+      <button id="walletBtn" class="btn-primary" onclick="openWalletModal()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h12A2.5 2.5 0 0 1 20 7.5v1H5.5A2.5 2.5 0 0 0 3 11z"/><path d="M3 11v6a2.5 2.5 0 0 0 2.5 2.5h13A2.5 2.5 0 0 0 21 17v-6z"/><circle cx="16.5" cy="14" r="1.2" fill="currentColor"/></svg>
+        <span id="walletBtnTxt">Connect Wallet</span>
+      </button>
+      <button class="icon-btn" onclick="toggleTheme()" title="Toggle light / dark">
+        <span id="themeIcon">☾</span><span class="hide-sm" id="themeLbl">Light</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============================ HOME ============================ -->
+  <section class="view active" id="view-home">
+    <div class="hero">
+      <div class="hero-left">
+        <span class="kicker"><span class="pulse"></span> nft.ionity.co.za · Ethereum Mainnet · chainId 1</span>
+        <h1>Mint your brand asset.<br/><span class="grad">Own it on Ethereum.</span></h1>
+        <p class="lead">IONITY NFT turns any Ionity Global brand asset — logos, crests, Codex Memoria plates, anything you create — into an on-chain <b>ERC-721 token on Ethereum Mainnet</b>. Your wallet signs, your wallet pays gas, the token lands permanently in your wallet. No custody. No middleman. Connected to the Ionity ecosystem index.</p>
+        <div class="hero-cta">
+          <button class="btn-primary" onclick="scrollToMint()">Start Minting</button>
+          <a class="btn-ghost" href="https://index.ionity.co.za" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5h17M3.5 14.5h17M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/></svg>
+            index.ionity.co.za
+          </a>
+          <a class="btn-ghost" href="https://ionity.co.za" target="_blank" rel="noopener">ionity.co.za ↗</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statBlock">–</b><span>Ethereum block</span></div>
+          <div class="stat"><b id="statGas">–</b><span>Gas price</span></div>
+          <div class="stat"><b id="statMints">–</b><span>Minted on-chain</span></div>
+        </div>
+      </div>
+      <div class="orb-wrap" aria-hidden="true">
+        <div class="watermark">IONITY</div>
+        <div class="orb">
+          <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <div class="halo"></div>
+          <div class="orbit"><span class="node" style="left:100%;top:50%"></span></div>
+          <div class="orbit rev"><span class="node" style="left:0%;top:50%;background:#7a5cff;box-shadow:0 0 18px rgba(122,92,255,0.9)"></span></div>
+          <div class="core"><div class="mark"><img src="/assets/ionity/ionity-node-mark-transparent.svg" alt=""/></div></div>
+        </div>
+        <div class="orb-tag t1"><span class="b">ERC-721</span> · safeMint()</div>
+        <div class="orb-tag t2"><span class="b">chain 1</span> · Ethereum Mainnet</div>
+        <div class="orb-tag t3"><span class="b">IPFS</span> · tokenURI</div>
+        <div class="orb-tag t4"><span class="b">Policy</span> 986 AED v7.3.1</div>
+      </div>
+    </div>
+
+    <!-- MINT STUDIO -->
+    <div class="section" id="mint-section">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Mint Studio</span>
+          <h2>Asset → Metadata → Sign → Token</h2>
+          <p>Pick a brand asset or describe your own. The site builds ERC-721 metadata, stores it on the Ionity NFT resolver (<span class="mono">/api/meta/{key}</span>) and sends the on-chain <span class="mono">safeMint(to, tokenURI)</span> call to your wallet.</p>
+        </div>
+        <span class="status-line" id="netStatus"><span class="d"></span><span id="netStatusTxt">Checking Ethereum Mainnet…</span></span>
+      </div>
+      <div class="steps" id="steps">
+        <div class="step active" data-step="1"><span class="n">1</span><div><b>Connect wallet</b><span>MetaMask, Trust, Coinbase…</span></div></div>
+        <div class="step" data-step="2"><span class="n">2</span><div><b>Choose asset</b><span>Brand kit or custom</span></div></div>
+        <div class="step" data-step="3"><span class="n">3</span><div><b>Sign mint</b><span>ERC-721 on Ethereum Mainnet</span></div></div>
+        <div class="step" data-step="4"><span class="n">4</span><div><b>Token in wallet</b><span>Verified on-chain</span></div></div>
+      </div>
+
+      <div class="studio">
+        <!-- LEFT: form -->
+        <div class="card glow">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="f-art">Brand asset</label>
+              <div class="art-pick" id="assetPicker"></div>
+              <span class="hint">Assets come from index.ionity.co.za and the official ionity-assets brand pack. Pick one or write your own title, description and image URL below.</span>
+            </div>
+            <div class="field full">
+              <label for="f-name">Token name *</label>
+              <input id="f-name" type="text" maxlength="64" placeholder="e.g. IONITY Orbital Node — Genesis" oninput="onFieldChange()" />
+              <span class="err" id="e-name"></span>
+            </div>
+            <div class="field full">
+              <label for="f-desc">Description</label>
+              <textarea id="f-desc" maxlength="600" placeholder="What does this token represent? Author credit: Johan Wilhelm van Antwerp · Antwerp Designs ~ Ionity Global (Pty) Ltd" oninput="onFieldChange()"></textarea>
+            </div>
+            <div class="field full">
+              <label for="f-image">Artwork / media URL</label>
+              <input id="f-image" type="text" placeholder="ipfs://… or https://…" oninput="onFieldChange()" />
+              <span class="hint">Any public https:// or ipfs:// URL (IPFS, GitHub Pages, ionity-assets…). Leave blank to use the selected brand asset image.</span>
+            </div>
+            <div class="field">
+              <label for="f-recipient">Mint to address</label>
+              <input id="f-recipient" type="text" placeholder="0x… (defaults to connected wallet)" oninput="onFieldChange()" />
+              <span class="hint">Send the token to any Ethereum address.</span>
+            </div>
+            <div class="field">
+              <label for="f-royalty">Royalty % <span class="mono" style="text-transform:none">(metadata)</span></label>
+              <input id="f-royalty" type="number" min="0" max="10" step="0.5" value="0" oninput="onFieldChange()" />
+              <span class="hint">Stored in metadata · EIP-2981 needs a contract supporting it.</span>
+            </div>
+            <div class="field full">
+              <label>Attributes <span class="mono" style="text-transform:none">(optional — maximum 6)</span></label>
+              <div id="attrRows"></div>
+              <button class="btn-ghost" style="padding:8px 12px;font-size:12px;margin-top:8px;align-self:flex-start" type="button" onclick="addAttrRow()">+ Add attribute</button>
+            </div>
+            <div class="field full">
+              <label for="f-key">Asset key <span class="mono" style="text-transform:none">(the permanent resolver slug)</span></label>
+              <input id="f-key" type="text" maxlength="64" placeholder="auto-generated from name — editable" oninput="onFieldChange(true)" />
+              <span class="hint">Resolves at <span class="mono" id="uriPreview">https://nft.ionity.co.za/api/meta/{key}</span> — this exact URI is written into the token on-chain.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: preview + actions -->
+        <div class="card preview-card">
+          <div class="nft-preview">
+            <div class="img" id="pvImgWrap"><img id="pvImg" alt="Token artwork preview" src="/assets/ionity/social-card.png" /></div>
+            <div class="meta">
+              <div class="nm"><span id="pvName">Untitled IONITY Asset</span><span class="mono" style="font-size:10px;color:#6d7b96">ERC-721</span></div>
+              <div class="ds" id="pvDesc">Your description appears here — it is stored in the on-chain token metadata.</div>
+              <div class="row" id="pvRow">
+                <span class="pill eth">Ethereum Mainnet · 1</span>
+                <span class="pill" id="pvAttrCount">0 attributes</span>
+                <span class="pill" id="pvRoyalty">0% royalty</span>
+              </div>
+            </div>
+          </div>
+          <div class="preview-actions">
+            <button class="btn-primary" id="btnMint" onclick="startMint()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg>
+              <span id="btnMintTxt">Connect wallet to mint</span>
+            </button>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn-ghost" style="flex:1;justify-content:center" onclick="loadExample()">Load example</button>
+              <button class="btn-ghost" style="flex:1;justify-content:center" onclick="resetForm()">Reset</button>
+              <a class="btn-ghost" style="flex:1;justify-content:center;text-decoration:none" href="/api/meta.json" target="_blank" rel="noopener">API JSON</a>
+            </div>
+            <div class="status-line" id="mintStatus"><span class="d"></span><span id="mintStatusTxt">Waiting for a wallet connection…</span></div>
+            <div id="mintResult" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How it works -->
+    <div class="section">
+      <div class="sec-head"><div><span class="kicker">How it works</span><h2>Four signatures from asset to token</h2></div></div>
+      <div class="info-grid">
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h12A2.5 2.5 0 0 1 20 7.5v1H5.5A2.5 2.5 0 0 0 3 11z"/><path d="M3 11v6a2.5 2.5 0 0 0 2.5 2.5h13A2.5 2.5 0 0 0 21 17v-6z"/></svg></div>
+          <h3>1 · Connect any wallet</h3>
+          <p>MetaMask, Trust Wallet, Coinbase Wallet, Rabby, OKX and 300+ WalletConnect wallets. The site asks your wallet to switch to <b>Ethereum Mainnet (chain 1)</b> and keeps you there — wrong-network mints are blocked.</p>
+        </div>
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><polygon points="12 3 21 7.8 12 12.6 3 7.8 12 3"/><path d="M3 12.2l9 4.8 9-4.8"/><path d="M3 16.6l9 4.4 9-4.4"/></svg></div>
+          <h3>2 · Choose a brand asset</h3>
+          <p>Brand assets and artwork streams straight from index.ionity.co.za (official wordmarks, orbital node mark, AEDi emblem, Codex Memoria plates). Or mint your own name, description, image URL and attributes.</p>
+        </div>
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.6-3 8-7 9-4-1-7-4.4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>3 · Sign the on-chain mint</h3>
+          <p>The site stores the permanent metadata at <b>nft.ionity.co.za/api/meta/{key}</b>, assigns the next token id and asks your wallet to sign <b>safeMint(yourAddress, tokenURI)</b> on the ERC-721 minter. You pay the ~$1–10 mainnet gas.</p>
+        </div>
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></svg></div>
+          <h3>4 · Token lives in your wallet</h3>
+          <p>Once the transaction confirms, the token is in your wallet (add the contract address as an ERC-721 in MetaMask → Import NFT). Verify it on <a href="https://etherscan.io" target="_blank" rel="noopener">Etherscan</a> and on this site's Explorer tab.</p>
+        </div>
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2.5l8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3z"/><circle cx="12" cy="12" r="2.6"/></svg></div>
+          <h3>Built for Ionity</h3>
+          <p>Brand tokens use the official index.ionity.co.za lockup, typography and colour system. Attribution follows Policy 986 AED v7.3.1 and RTP-NFT (Pol986-NFT-2024): author credit to Johan Wilhelm van Antwerp is permanent.</p>
+        </div>
+        <div class="info">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>No keys, no custody</h3>
+          <p>This site never sees your private key or seed phrase and never asks you to sign a message that authorises transfers. Only the mint transaction you review in your wallet is broadcast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ COLLECTION ============================ -->
+  <section class="view" id="view-collect">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Collection</span>
+        <h2>Minted IONITY tokens</h2>
+        <p>Every token minted through nft.ionity.co.za — indexed in the Worker's D1 database and verified against Ethereum Mainnet. Tap any card for its tokenURI metadata JSON.</p>
+      </div>
+      <button class="btn-ghost" onclick="loadCollection()">↻ Refresh</button>
+    </div>
+    <div class="coll-toolbar">
+      <input id="collSearch" type="search" placeholder="Search by name, key or address…" oninput="renderCollection()" />
+      <button class="btn-ghost" onclick="setCollFilter('all')" id="f-all">All</button>
+      <button class="btn-ghost" onclick="setCollFilter('mine')" id="f-mine">My wallet</button>
+    </div>
+    <div id="collGrid" class="coll-grid"></div>
+  </section>
+
+  <!-- ============================ BRAND KIT ============================ -->
+  <section class="view" id="view-brand">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Brand Kit · sourced from index.ionity.co.za</span>
+        <h2>Official Ionity assets you can mint</h2>
+        <p>The same assets the index serves at <span class="mono">/assets/official/</span> and the <span class="mono">ionity-assets</span> pack. Copy the URL into the mint form, or press “Mint this” to load it straight into the studio.</p>
+      </div>
+      <a class="btn-ghost" href="https://index.ionity.co.za" target="_blank" rel="noopener">Open index.ionity.co.za ↗</a>
+    </div>
+    <div class="kit-grid" id="kitGrid"></div>
+
+    <div class="section">
+      <div class="sec-head"><div><span class="kicker">Colour system</span><h2>Ionity tokens</h2><p>Mirrored from the index.ionity.co.za design system so anything you mint sits inside the family.</p></div></div>
+      <div class="swatches" id="swatches"></div>
+      <div class="token-pre" style="margin-top:14px"><span class="k">:root</span> {
+  <span class="k">--ionity-blue</span>:#0079e3;  <span class="k">--ionity-cyan</span>:#00d2ff;  <span class="k">--ionity-purple</span>:#7a5cff;
+  <span class="k">--ionity-teal</span>:#2be5a0;  <span class="k">--ionity-amber</span>:#ffb23e;  <span class="k">--bg</span>: #07080d;
+  <span class="k">--grad</span>: linear-gradient(120deg, #0079e3 0%, #00d2ff 65%, #7a5cff 100%);
+  <span class="k">--font-display</span>: 'Space Grotesk', sans-serif;  <span class="k">--font-body</span>: 'Inter', sans-serif;  <span class="k">--font-mono</span>: 'JetBrains Mono', monospace;
+}</div>
+    </div>
+  </section>
+
+  <!-- ============================ TRACKER ============================ -->
+  <section class="view" id="view-tracker">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Explorer</span>
+        <h2>Mint tracker &amp; network telemetry</h2>
+        <p>Live read-only telemetry from Ethereum Mainnet plus the history of every mint routed through this site.</p>
+      </div>
+      <button class="btn-ghost" onclick="loadCollection();refreshStatus()">↻ Refresh</button>
+    </div>
+    <div class="info-grid" style="margin-bottom:18px">
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5h17M3.5 14.5h17M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/></svg></div><h3 id="trChain">Ethereum Mainnet · chainId 1</h3><p id="trChainSub">Loading network telemetry…</p></div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 2 4-6"/></svg></div><h3 id="trBlock">Block –</h3><p id="trBlockSub">–</p></div>
+      <div class="info"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 21h14"/><path d="M4 7h16M6 7l-3 6h6zM18 7l-3 6h6z"/></svg></div><h3 id="trGas">Gas – gwei</h3><p id="trGasSub">Read from cloudflare-eth.com</p></div>
+    </div>
+    <div class="card" style="overflow-x:auto">
+      <table class="table">
+        <thead><tr><th>Asset</th><th>Token URI</th><th>Min txn</th><th>Contract</th><th>When</th></tr></thead>
+        <tbody id="trBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============================ DOCS ============================ -->
+  <section class="view" id="view-docs">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Docs · API · Contracts</span>
+        <h2>How the IONITY NFT mint really works</h2>
+        <p>Everything is deliberately simple: static site assets on Cloudflare, a Worker for metadata + index, and the user's wallet for the actual Ethereum Mainnet transaction.</p>
+      </div>
+    </div>
+    <div class="doc-grid">
+      <div class="card doc">
+        <h3>Architecture</h3>
+        <ul>
+          <li><b>Frontend</b> — this page, served as Cloudflare static assets on <span class="mono">nft.ionity.co.za</span>.</li>
+          <li><b>Worker API</b> — <span class="mono">/api/asset</span> creates the metadata record, <span class="mono">/api/meta/{key}</span> is the permanent ERC-721 <b>tokenURI</b>, <span class="mono">/api/mint</span> records the mint tx.</li>
+          <li><b>D1</b> — <span class="mono">ionity-nft-db</span> holds the mint index; <b>KV</b> caches tokenURI payloads.</li>
+          <li><b>Ethereum</b> — read via <span class="mono">cloudflare-eth.com</span> RPC (chainId 1) and <span class="mono">ethereum-rpc.publicnode.com</span> fallback. The mint transaction is signed in your wallet; the Worker never holds keys.</li>
+        </ul>
+      </div>
+      <div class="card doc">
+        <h3>Token contract</h3>
+        <p>Any ERC-721 contract with <span class="mono">safeMint(address to, string memory uri)</span> and OpenZeppelin <span class="mono">ERC721URIStorage</span> works — the site encodes exactly this call. The metadata JSON follows the OpenSea / ERC-721 Metadata standard:</p>
+        <div class="token-pre" style="margin-top:8px">{
+  <span class="k">"name"</span>: "IONITY Orbital Node — Genesis",
+  <span class="k">"description"</span>: "…",
+  <span class="k">"image"</span>: "https://nft.ionity.co.za/assets/ionity/ionity-node-mark-transparent.svg",
+  <span class="k">"external_url"</span>: "https://nft.ionity.co.za/#/asset/…",
+  <span class="k">"attributes"</span>: [ { "trait_type": "Brand", "value": "IONITY" } ]
+}</div>
+      </div>
+      <div class="card doc" style="grid-column:1/-1">
+        <h3>REST API</h3>
+        <details open><summary>POST /api/asset — create the metadata record</summary><div class="inner"><div class="token-pre">curl -X POST https://nft.ionity.co.za/api/asset \
+  -H 'content-type: application/json' \
+  -d '{ "name":"IONITY Orbital Node — Genesis",
+        "description":"Genesis brand token",
+        "image":"https://nft.ionity.co.za/assets/ionity/ionity-node-mark-transparent.svg",
+        "attributes":[{"trait_type":"Edition","value":"Genesis"}] }'</div></div></details>
+        <details><summary>GET /api/meta/{key} — the permanent tokenURI</summary><div class="inner"><p>Returns the ERC-721 Metadata JSON with <span class="mono">name</span>, <span class="mono">description</span>, <span class="mono">image</span>, <span class="mono">external_url</span> and <span class="mono">attributes</span> (including the mint contract, minter and tx hash once minted).</p></div></details>
+        <details><summary>POST /api/mint — record the completed mint</summary><div class="inner"><div class="token-pre">curl -X POST https://nft.ionity.co.za/api/mint \
+  -H 'content-type: application/json' \
+  -d '{ "key":"…", "txHash":"0x…", "contract":"0x…", "minter":"0x…" }'</div></div></details>
+        <details><summary>GET /api/mints · /api/status · /api/rpc/balance?address=0x…</summary><div class="inner"><p>The mint index, live Ethereum Mainnet telemetry, and a balance helper used by the Explorer tab.</p></div></details>
+      </div>
+      <div class="card doc">
+        <h3>Governance &amp; attribution</h3>
+        <ul>
+          <li><b>Policy 986 AED v7.3.1</b> — Ionity Global IP standard; attribution and no metadata stripping.</li>
+          <li><b>RTP-NFT · Pol986-NFT-2024</b> — digital collectible attribution; author credit to Johan Wilhelm van Antwerp / Antwerp Designs is written into every token's metadata.</li>
+          <li><b>RULES 991</b> — control headers/footers on Ionity artefacts.</li>
+          <li>Brand assets © Ionity Global (Pty) Ltd · Antwerp Designs (Est. 2018) · AEDi — see <a href="https://index.ionity.co.za" target="_blank" rel="noopener">index.ionity.co.za</a>.</li>
+        </ul>
+      </div>
+      <div class="card doc">
+        <h3>Deploy notes</h3>
+        <ul>
+          <li>Worker: <span class="mono">ionity-nft</span> · route <span class="mono">nft.ionity.co.za/*</span> (zone ionity.co.za)</li>
+          <li>D1: <span class="mono">ionity-nft-db</span> → table <span class="mono">mints</span> (see <span class="mono">schema.sql</span>)</li>
+          <li>KV: <span class="mono">ionity-nft-kv</span> → metadata cache + URI cache</li>
+          <li>Assets: <span class="mono">public/</span> → <span class="mono">/assets/ionity/*</span> (copied from index.ionity.co.za)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div style="display:flex;align-items:center;gap:10px">
+        <img src="/assets/ionity/ionity-node-mark-transparent.svg" alt="" style="width:36px;height:36px" />
+        <img class="logo-for-light" src="/assets/ionity/ionity-wordmark-transparent-light.svg" alt="IONITY" style="height:32px" />
+        <img class="logo-for-dark" src="/assets/ionity/ionity-wordmark-transparent-dark.svg" alt="IONITY" style="height:32px" />
+      </div>
+      <p><b>IONITY NFT</b> — Ethereum Mainnet ERC-721 minting for the Ionity Global ecosystem. Johan Wilhelm van Antwerp // Antwerp Designs ~ Ionity Global (Pty) Ltd. Policy 986 AED v7.3.1 · License AED 900 · RULES 991 · RTP-NFT (Pol986-NFT-2024).</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:10px">ORCID 0009-0005-7181-0347 · Reg. 2026/276325/07 · https://nft.ionity.co.za</p>
+    </div>
+    <div class="foot-links">
+      <div>
+        <h5>Ionity</h5>
+        <a href="https://ionity.co.za" target="_blank" rel="noopener">ionity.co.za</a>
+        <a href="https://index.ionity.co.za" target="_blank" rel="noopener">index.ionity.co.za</a>
+        <a href="https://index.ionity.co.za/codex-memoria" target="_blank" rel="noopener">Codex Memoria</a>
+        <a href="https://index.ionity.co.za/api/assets" target="_blank" rel="noopener">Assets API</a>
+      </div>
+      <div>
+        <h5>NFT</h5>
+        <a href="#mint" onclick="go('home');scrollToMint();return false;">Mint studio</a>
+        <a href="#collect" onclick="go('collect');return false;">Collection</a>
+        <a href="#brand" onclick="go('brand');return false;">Brand kit</a>
+        <a href="/api/meta.json" target="_blank" rel="noopener">NFT API manifest</a>
+      </div>
+      <div>
+        <h5>Ethereum</h5>
+        <a href="https://etherscan.io" target="_blank" rel="noopener">Etherscan</a>
+        <a href="https://cloudflare-eth.com" target="_blank" rel="noopener">Cloudflare ETH RPC</a>
+        <a href="https://eips.ethereum.org/EIPS/eip-721" target="_blank" rel="noopener">ERC-721 spec</a>
+        <a href="https://ipfs.tech" target="_blank" rel="noopener">IPFS</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 IONITY GLOBAL (PTY) LTD · ANTWERP DESIGNS · AEDi</span>
+    <span>Chain 1 · Ethereum Mainnet · your keys, your tokens</span>
+  </div>
+</footer>
+
+<!-- Wallet modal -->
+<div class="modal-backdrop" id="walletModal" onclick="if(event.target===this) closeModal()">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Connect a wallet">
+    <div class="modal-head"><h3>Connect a wallet</h3><button onclick="closeModal()" aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <p style="margin:0 0 12px;font-size:12.5px;color:var(--ionity-text-muted);line-height:1.55">Choose one or more wallet providers. You can connect several at once and switch the active wallet at any time — all mints land on Ethereum Mainnet (chain 1).</p>
+      <div id="walletList"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn-ghost" style="flex:1;justify-content:center" onclick="connectAllInjected()">Connect all detected</button>
+        <button class="btn-ghost" style="flex:1;justify-content:center" onclick="openWalletConnect()">WalletConnect…</button>
+      </div>
+      <p style="margin:12px 0 0;font-size:11px;color:var(--ionity-text-subtle);line-height:1.5">No wallet installed? MetaMask / Rabby / Coinbase Wallet browser extensions or any WalletConnect v2 mobile wallet (Trust Wallet, Rainbow, OKX, Zerion, imToken, SafePal) work.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts"></div>
+
+<script>
+/* =====================================================================
+   IONITY NFT — frontend logic (vanilla JS, no build step)
+   ===================================================================== */
+const ETH = 1;
+const RPC = ['https://cloudflare-eth.com', 'https://ethereum-rpc.publicnode.com'];
+const API = '';
+const EXPLORER = 'https://etherscan.io/tx/';
+const ASSET_BASE = '/assets/ionity/';
+
+// ---- Brand kit assets (served from /assets/ionity, copied from index.ionity.co.za) ----
+const BRAND_ASSETS = [
+  { id: 'node', name: 'IONITY Orbital Node Mark', file: 'ionity-node-mark-transparent.svg', desc: 'Official transparent orbital telemetry node mark — the IONITY AI signature.', kind: 'mark' },
+  { id: 'word-dark', name: 'IONITY Wordmark · Dark Theme', file: 'ionity-wordmark-transparent-dark.svg', desc: 'Official transparent wordmark for dark backgrounds. Index.ionity.co.za header lockup.', kind: 'wordmark' },
+  { id: 'word-light', name: 'IONITY Wordmark · Light Theme', file: 'ionity-wordmark-transparent-light.svg', desc: 'Official transparent wordmark for light backgrounds.', kind: 'wordmark' },
+  { id: 'orbit', name: 'Ion Orbitals Emblem', file: 'ionity-orbit-logo.svg', desc: 'Ion Orbitals emblem from the Native-AI lockup.', kind: 'mark' },
+  { id: 'today', name: 'Ionity Today Lockup', file: 'ionity-today-logo.svg', desc: 'Ionity Today / Native-AI lockup served at /assets/official.', kind: 'mark' },
+  { id: 'aedi', name: 'AEDi Emblem', file: 'aedi-mark.svg', desc: 'AEDi — Automated Ecosystem Design Intelligence official vector emblem.', kind: 'emblem', heavy: true },
+  { id: 'eagle', name: 'Ionity Ecosystems Eagle Crest', file: 'ionity-ecosystems-eagle.svg', desc: 'Antwerp Ecosystems Designs Ionity eagle crest (ionity.world).', kind: 'emblem', heavy: true },
+  { id: 'crest', name: 'Ionity Global Transparent Crest', file: 'ionity-global-pty-ltd-transparent-1000.png', desc: 'Ionity Global (Pty) Ltd official transparent crest, 1000px.', kind: 'crest' },
+  { id: 'primary-png', name: 'Ionity Global Wordmark · Primary PNG', file: 'ionity-global-logo-primary.png', desc: 'Primary Ionity Global wordmark (C2PA-signed original PNG).', kind: 'wordmark' },
+  { id: 'dark-png', name: 'Ionity Lockup · Dark Ink PNG', file: 'ionity-logo-dark.png', desc: 'Ionity official light-theme lockup, dark ink.', kind: 'wordmark' },
+  { id: 'white-png', name: 'Ionity Lockup · White Ink PNG', file: 'ionity-logo-white.png', desc: 'Ionity official dark-theme lockup, white ink.', kind: 'wordmark' },
+  { id: 'social', name: 'Ionity Social Card', file: 'social-card.png', desc: 'Official social preview card (ionity.co.za OG image).', kind: 'card' },
+  { id: 'johan', name: 'Author Signature — Johan van Antwerp', file: 'author-johan.svg', desc: 'Author mark for Johan Wilhelm van Antwerp (index.ionity.co.za).', kind: 'mark' },
+  { id: 'icc', name: 'ICC Logo', file: 'icc-logo.svg', desc: 'ICC mark from the official index assets.', kind: 'mark' },
+  { id: 'ai', name: 'Ionity AI Emblem', file: 'ionity-ai-logo.svg', desc: 'Ionity AI emblem.', kind: 'mark' },
+];
+const BRAND_COLORS = [
+  ['Ionity Blue', '#0079e3'], ['Ionity Cyan', '#00d2ff'], ['Ionity Purple', '#7a5cff'], ['Ionity Teal', '#2be5a0'],
+  ['Ionity Amber', '#ffb23e'], ['Deep BG', '#07080d'], ['Surface 1', '#0e111b'], ['Surface 2', '#141927'],
+  ['Light BG', '#f6f8fc'], ['Light Text', '#0d1424'], ['Blue Deep', '#0a51ab'], ['Purple Light', '#7a5cff'],
+];
+
+// ---- State ----
+const state = {
+  view: 'home',
+  theme: localStorage.getItem('ion-nft-theme') || 'dark',
+  wallets: [],            // [{ id, name, type, provider, address, chainId, kind }]
+  activeWallet: null,     // wallet id
+  selectedAsset: null,    // brand asset id
+  keyTouched: false,
+  autoKey: '',
+  mints: [],
+  collFilter: 'all',
+  status: null,
+  minting: false,
+};
+
+// ---- Utilities ----
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function short(a, n = 4) { return a ? a.slice(0, 2 + n) + '…' + a.slice(-n) : ''; }
+function toast(title, msg = '', kind = '') {
+  const el = document.createElement('div');
+  el.className = 'toast ' + kind;
+  el.innerHTML = '<b>' + esc(title) + '</b>' + (msg ? '<span>' + msg + '</span>' : '');
+  $('toasts').appendChild(el);
+  setTimeout(() => { el.style.opacity = '0'; el.style.transform = 'translateY(6px)'; el.style.transition = 'all .3s'; setTimeout(() => el.remove(), 350); }, 5200);
+}
+function setStatus(id, txt, kind = '') {
+  const el = $(id); if (!el) return;
+  el.className = 'status-line ' + kind;
+  el.querySelector('span:last-child').textContent = txt;
+}
+async function rpc(method, params) {
+  let lastErr;
+  for (const url of RPC) {
+    try {
+      const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method, params }) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      if (j.error) {
+        lastErr = new Error(j.error.message || 'rpc error');
+        if (/method not found|not supported|unsupported/i.test(String(j.error.message || ''))) continue;
+        throw lastErr;
+      }
+      return j.result;
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error('rpc unavailable');
+}
+function hexToNum(h) { return h ? parseInt(h, 16) : 0; }
+function toHex(n) { return '0x' + Number(n).toString(16); }
+function isAddress(a) { return /^0x[0-9a-fA-F]{40}$/.test(a || ''); }
+function sameAddr(a, b) { return (a || '').toLowerCase() === (b || '').toLowerCase(); }
+function slugify(s) {
+  return String(s || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'ionity-asset';
+}
+function randomBytes(n) { const a = new Uint8Array(n); crypto.getRandomValues(a); return a; }
+function bytesToHex(b) { return [...b].map(x => x.toString(16).padStart(2, '0')).join(''); }
+
+// ---- Theme ----
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', state.theme);
+  $('themeIcon').textContent = state.theme === 'dark' ? '☀' : '☾';
+  $('themeLbl').textContent = state.theme === 'dark' ? 'Light' : 'Dark';
+}
+function toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('ion-nft-theme', state.theme); applyTheme(); }
+
+// ---- Views / routing ----
+function go(view) {
+  state.view = view;
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + view));
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.nav === view));
+  if (view === 'collect') loadCollection();
+  if (view === 'tracker') { loadCollection(); refreshStatus(); }
+  if (location.hash !== '#' + view) history.replaceState(null, '', '#' + view);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function scrollToMint() { go('home'); setTimeout(() => $('mint-section').scrollIntoView({ behavior: 'smooth', block: 'start' }), 60); }
+
+// ---- Wallets (EIP-1193 + EIP-6963 + WalletConnect opt-in) ----
+const ICON_LETTERS = { metamask: 'M', trust: 'T', coinbase: 'C', rabby: 'R', okx: 'O', brave: 'B', zerion: 'Z', rainbow: 'R', imtoken: 'I', safepal: 'S', walletconnect: 'W', injected: 'E' };
+
+function detectInjected() {
+  const found = [];
+  const add = (id, name, provider, kind = 'injected') => {
+    if (provider && !found.some(w => w.provider === provider || w.id === id)) found.push({ id, name, provider, kind });
+  };
+  const eth = window.ethereum;
+  if (eth) {
+    const list = eth.providers || [eth];
+    for (const p of list) {
+      const flags = p.providerInfo || {};
+      if (p.isMetaMask && !p.isBraveWallet) add('metamask', 'MetaMask', p);
+      else if (p.isTrust || p.isTrustWallet) add('trust', 'Trust Wallet', p);
+      else if (p.isCoinbaseWallet) add('coinbase', 'Coinbase Wallet', p);
+      else if (p.isRabby) add('rabby', 'Rabby', p);
+      else if (p.isOKExWallet || p.isOkxWallet) add('okx', 'OKX Wallet', p);
+      else if (p.isBraveWallet) add('brave', 'Brave Wallet', p);
+      else if (p.isZerion) add('zerion', 'Zerion', p);
+      else if (p.isRainbow) add('rainbow', 'Rainbow', p);
+      else if (p.isImToken) add('imtoken', 'imToken', p);
+      else if (p.isSafePal) add('safepal', 'SafePal', p);
+      else if (flags.name) add(flags.uuid || flags.name, flags.name, p);
+      else add('injected', 'Browser Wallet', p);
+    }
+  }
+  // EIP-6963 announcements (in case providers did not set window.ethereum yet)
+  for (const ann of window.__eip6963 || []) {
+    const info = ann.info || {};
+    const nm = (info.name || '').toLowerCase();
+    const id = nm.includes('metamask') ? 'metamask' : nm.includes('trust') ? 'trust' : nm.includes('coinbase') ? 'coinbase' : nm.includes('rabby') ? 'rabby' : nm.includes('okx') ? 'okx' : nm.includes('brave') ? 'brave' : 'injected';
+    add(id, info.name || 'Wallet', ann.provider);
+  }
+  return found;
+}
+
+function availableWallets() {
+  const list = detectInjected();
+  const wc = { id: 'walletconnect', name: 'WalletConnect', provider: null, kind: 'walletconnect' };
+  const already = state.wallets.find(w => w.id === 'walletconnect');
+  if (!already) list.push(wc);
+  return list;
+}
+
+function openWalletModal() { renderWalletList(); $('walletModal').classList.add('open'); }
+function closeModal() { $('walletModal').classList.remove('open'); }
+
+function renderWalletList() {
+  const list = availableWallets();
+  const btn = (w, detected) => {
+    const connected = state.wallets.find(x => x.id === w.id);
+    return `<button class="witem" onclick="connectWallet('${esc(w.id)}')">
+      <span class="wic">${esc(ICON_LETTERS[w.id] || w.name.slice(0, 1).toUpperCase())}</span>
+      <span><b>${esc(w.name)}</b><span>${connected ? 'Connected · ' + short(connected.address, 4) + ' · chain ' + (connected.chainId ?? '–') : (w.kind === 'walletconnect' ? 'Mobile wallets (Trust, Rainbow, OKX…) · WalletConnect v2' : detected ? 'Browser extension detected' : 'Not detected in this browser')}</span></span>
+      ${connected ? '<span class="badge">CONNECTED</span>' : detected ? '<span class="badge">DETECTED</span>' : '<span class="badge off">' + (w.kind === 'walletconnect' ? 'WC' : 'OFF') + '</span>'}
+    </button>`;
+  };
+  $('walletList').innerHTML = list.map(w => btn(w, !!w.provider)).join('');
+}
+
+async function connectWallet(id) {
+  const list = availableWallets();
+  const w = list.find(x => x.id === id);
+  if (!w) { toast('Unknown wallet', esc(id), 'bad'); return; }
+  if (w.kind === 'walletconnect') { openWalletConnect(); return; }
+  if (!w.provider) { toast('Wallet not detected', esc(w.name) + ' — install the browser extension or use WalletConnect.', 'warn'); return; }
+  try {
+    const accounts = await w.provider.request({ method: 'eth_requestAccounts' });
+    const chainHex = await w.provider.request({ method: 'eth_chainId' }).catch(() => '0x1');
+    if (!accounts || !accounts.length) throw new Error('No account returned');
+    // attach listeners once
+    if (!w.provider.__ionityPatched) {
+      w.provider.__ionityPatched = true;
+      w.provider.on && w.provider.on('accountsChanged', (accs) => onAccountsChanged(id, accs));
+      w.provider.on && w.provider.on('chainChanged', (hex) => onChainChanged(id, hex));
+    }
+    const existing = state.wallets.find(x => x.id === id);
+    const rec = existing || { id, name: w.name, provider: w.provider, kind: w.kind };
+    Object.assign(rec, { address: accounts[0], chainId: hexToNum(chainHex) });
+    if (!existing) state.wallets.push(rec);
+    state.activeWallet = id;
+    persistWallets();
+    closeModal();
+    await ensureMainnet(rec);
+    updateWalletUI();
+    toast('Wallet connected', esc(w.name) + ' · ' + short(accounts[0], 5), 'ok');
+  } catch (e) {
+    toast('Connection failed', esc(e && (e.message || e)), 'bad');
+  }
+}
+
+async function connectAllInjected() {
+  const list = detectInjected();
+  if (!list.length) { toast('No injected wallets', 'Install MetaMask, Rabby, Coinbase or Trust, or use WalletConnect.', 'warn'); return; }
+  for (const w of list) { await connectWallet(w.id); }
+}
+
+function onAccountsChanged(id, accs) {
+  const w = state.wallets.find(x => x.id === id); if (!w) return;
+  if (!accs || !accs.length) { disconnectWallet(id); return; }
+  w.address = accs[0];
+  persistWallets(); updateWalletUI();
+}
+function onChainChanged(id, hex) {
+  const w = state.wallets.find(x => x.id === id); if (!w) return;
+  w.chainId = hexToNum(hex);
+  persistWallets(); updateWalletUI();
+  if (w.chainId !== ETH) toast('Wrong network', esc(w.name) + ' is on chain ' + w.chainId + '. Switch to Ethereum Mainnet (1).', 'warn');
+}
+
+async function ensureMainnet(w) {
+  if (!w || !w.provider) return false;
+  try {
+    let cid = hexToNum(await w.provider.request({ method: 'eth_chainId' }));
+    if (cid === ETH) return true;
+    try {
+      await w.provider.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: '0x1' }] });
+    } catch (e) {
+      if (e && (e.code === 4902 || String(e.message || '').includes('Unrecognized chain'))) {
+        await w.provider.request({ method: 'wallet_addEthereumChain', params: [{ chainId: '0x1', chainName: 'Ethereum Mainnet', nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 }, rpcUrls: ['https://cloudflare-eth.com'], blockExplorerUrls: ['https://etherscan.io'] }] });
+      } else throw e;
+    }
+    cid = hexToNum(await w.provider.request({ method: 'eth_chainId' }));
+    w.chainId = cid;
+    return cid === ETH;
+  } catch (e) {
+    return false;
+  }
+}
+
+async function switchActiveWallet() {
+  if (state.wallets.length < 2) return;
+  const i = state.wallets.findIndex(w => w.id === state.activeWallet);
+  const next = state.wallets[(i + 1) % state.wallets.length];
+  state.activeWallet = next.id;
+  persistWallets(); updateWalletUI();
+  toast('Active wallet', esc(next.name) + ' · ' + short(next.address, 5), 'ok');
+  await ensureMainnet(next);
+}
+
+function disconnectWallet(id) {
+  state.wallets = state.wallets.filter(w => w.id !== id);
+  if (state.activeWallet === id) state.activeWallet = state.wallets[0] ? state.wallets[0].id : null;
+  persistWallets(); updateWalletUI();
+  toast('Wallet disconnected', '', 'warn');
+}
+
+function activeWallet() { return state.wallets.find(w => w.id === state.activeWallet) || null; }
+function persistWallets() {
+  try {
+    localStorage.setItem('ion-nft-wallets', JSON.stringify(state.wallets.map(w => ({ id: w.id, name: w.name, kind: w.kind, address: w.address, chainId: w.chainId }))));
+    localStorage.setItem('ion-nft-active', state.activeWallet || '');
+  } catch (_) {}
+}
+
+function updateWalletUI() {
+  const w = activeWallet();
+  const btn = $('walletBtn'), txt = $('walletBtnTxt'), badge = $('chainBadge');
+  if (w) {
+    btn.innerHTML = `<span class="wallet-pill"><span class="dot ${w.chainId === ETH ? '' : 'warn'}"></span>${esc(short(w.address, 4))}${state.wallets.length > 1 ? ' <small style="color:var(--ionity-text-subtle)">+' + (state.wallets.length - 1) + '</small>' : ''} <button onclick="event.stopPropagation();openWalletModal()">Manage</button></span>`;
+    badge.textContent = w.chainId === ETH ? '● Ethereum Mainnet · chain 1' : '⚠ chain ' + (w.chainId ?? '?') + ' — switch to 1';
+    badge.className = 'tag hide-sm ' + (w.chainId === ETH ? 'teal' : 'amber');
+  } else {
+    btn.innerHTML = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h12A2.5 2.5 0 0 1 20 7.5v1H5.5A2.5 2.5 0 0 0 3 11z"/><path d="M3 11v6a2.5 2.5 0 0 0 2.5 2.5h13A2.5 2.5 0 0 0 21 17v-6z"/><circle cx="16.5" cy="14" r="1.2" fill="currentColor"/></svg><span id="walletBtnTxt">Connect Wallet</span>`;
+    badge.textContent = 'chain –';
+    badge.className = 'tag amber hide-sm';
+  }
+  updateSteps();
+  updateMintBtn();
+  renderWalletList();
+}
+
+// restore remembered addresses on load (read-only display; user reconnects to sign)
+function restoreWallets() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('ion-nft-wallets') || '[]');
+    const active = localStorage.getItem('ion-nft-active') || '';
+    const injected = detectInjected();
+    for (const r of raw) {
+      const inj = injected.find(w => w.id === r.id);
+      if (inj) {
+        state.wallets.push({ id: r.id, name: r.name, kind: r.kind, provider: inj.provider, address: r.address, chainId: r.chainId });
+        if (!inj.provider.__ionityPatched) {
+          inj.provider.__ionityPatched = true;
+          inj.provider.on && inj.provider.on('accountsChanged', (accs) => onAccountsChanged(r.id, accs));
+          inj.provider.on && inj.provider.on('chainChanged', (hex) => onChainChanged(r.id, hex));
+        }
+      }
+    }
+    if (active && state.wallets.some(w => w.id === active)) state.activeWallet = active;
+    else if (state.wallets.length) state.activeWallet = state.wallets[0].id;
+  } catch (_) {}
+}
+
+// WalletConnect — optional; requires the WalletConnect project id to be configured in the Worker meta (/api/meta.json)
+let wcProvider = null;
+async function openWalletConnect() {
+  let projectId = null, ready = false;
+  try {
+    const m = await fetch('/api/meta.json').then(r => r.json());
+    projectId = m.walletconnectProjectId || null;
+    // WalletConnect modal library is loaded from a CDN only when a project id exists
+    if (projectId) {
+      if (!window.__wcScript) {
+        window.__wcScript = new Promise((res, rej) => {
+          const s = document.createElement('script');
+          s.src = 'https://unpkg.com/@walletconnect/modal/dist/index.umd.js';
+          s.onload = res; s.onerror = rej; document.head.appendChild(s);
+        });
+      }
+      await window.__wcScript;
+      const modal = new window.WalletConnectModal.WalletConnectModal({ projectId, themeMode: state.theme === 'dark' ? 'dark' : 'light', chains: [1] });
+      const provider = await modal.openModal({ chains: [1], optionalChains: [1], showQrModal: true, rpcMap: { 1: RPC[0] } });
+      wcProvider = provider;
+      const accounts = provider.accounts || [];
+      const addr = accounts.find(a => a.startsWith('0x'));
+      if (!addr) throw new Error('No account returned by WalletConnect');
+      const rec = { id: 'walletconnect', name: 'WalletConnect', kind: 'walletconnect', provider, address: addr, chainId: ETH };
+      const existing = state.wallets.find(w => w.id === 'walletconnect');
+      if (existing) Object.assign(existing, rec); else state.wallets.push(rec);
+      state.activeWallet = 'walletconnect';
+      persistWallets(); updateWalletUI(); closeModal();
+      toast('WalletConnect connected', short(addr, 5), 'ok');
+      return;
+    }
+  } catch (e) {
+    toast('WalletConnect unavailable', esc(e && (e.message || e)), 'warn');
+    return;
+  }
+  toast('WalletConnect not configured', 'Set walletconnectProjectId in the Worker /api/meta.json response (Cloudflare WalletConnect project id) to enable WalletConnect v2. MetaMask, Trust, Coinbase, Rabby & OKX work through the browser extension directly.', 'warn');
+}
+
+// ---- Brand asset picker ----
+function renderAssetPicker() {
+  $('assetPicker').innerHTML = BRAND_ASSETS.slice(0, 8).map(a => `
+    <div class="art-thumb ${a.kind === 'wordmark' ? 'wide' : ''} ${state.selectedAsset === a.id ? 'sel' : ''}" data-id="${esc(a.id)}" onclick="pickAsset('${esc(a.id)}')" title="${esc(a.desc)}">
+      <img src="${ASSET_BASE}${esc(a.file)}" loading="lazy" alt="${esc(a.name)}" onerror="this.style.opacity=.25" />
+      <span class="lbl">${esc(a.name)}</span>
+    </div>`).join('');
+}
+
+function pickAsset(id) {
+  const a = BRAND_ASSETS.find(x => x.id === id); if (!a) return;
+  state.selectedAsset = id;
+  renderAssetPicker();
+  // picking a brand asset re-fills the auto fields (name, description, image)
+  $('f-name').value = a.name + ' — IONITY NFT';
+  $('f-desc').value = a.desc + ' Minted by Johan Wilhelm van Antwerp · Antwerp Designs ~ Ionity Global (Pty) Ltd. Policy 986 AED v7.3.1 · RTP-NFT.';
+  $('f-image').value = location.origin + ASSET_BASE + a.file;
+  $('f-image').dataset.auto = '1';
+  state.keyTouched = false;
+  regenerateKey();
+  renderPreview();
+  updateSteps();
+  updateMintBtn();
+}
+
+function addAttrRow(trait = '', value = '') {
+  const wrap = $('attrRows');
+  if (wrap.children.length >= 6) { toast('Attribute limit', 'Maximum 6 attributes per token.', 'warn'); return; }
+  const row = document.createElement('div');
+  row.style.cssText = 'display:grid;grid-template-columns:1fr 1.3fr auto;gap:8px;margin-bottom:8px';
+  row.innerHTML = `<input type="text" placeholder="trait_type (e.g. Edition)" maxlength="32" value="${esc(trait)}" oninput="onFieldChange()" />
+    <input type="text" placeholder="value (e.g. Genesis)" maxlength="64" value="${esc(value)}" oninput="onFieldChange()" />
+    <button type="button" class="icon-btn" style="padding:8px 10px" onclick="this.parentElement.remove();onFieldChange()" title="Remove attribute">✕</button>`;
+  wrap.appendChild(row);
+}
+function readAttrs() {
+  return [...$('attrRows').children].map(row => {
+    const ins = row.querySelectorAll('input');
+    return { trait_type: ins[0].value.trim(), value: ins[1].value.trim() };
+  }).filter(a => a.trait_type && a.value).slice(0, 6);
+}
+
+function regenerateKey() {
+  const name = $('f-name').value.trim();
+  const base = slugify(name);
+  const sig = bytesToHex(randomBytes(4));
+  state.autoKey = base + '-' + sig;
+  if (!state.keyTouched) $('f-key').value = state.autoKey;
+}
+
+function onFieldChange(keyOnly = false) {
+  if (keyOnly === true) { state.keyTouched = $('f-key').value.trim() !== '' && $('f-key').value.trim() !== state.autoKey; }
+  else {
+    if ($('f-name').value && $('f-name').dataset.auto !== '1' && !state.keyTouched) state.keyTouched = false;
+    if (!state.keyTouched) regenerateKey();
+  }
+  // clear auto flags if the user typed over
+  for (const id of ['f-name', 'f-desc', 'f-image']) { /* dataset.auto stays until value differs from auto-set value */ }
+  renderPreview();
+  updateSteps();
+  updateMintBtn();
+}
+
+function renderPreview() {
+  const name = $('f-name').value.trim() || 'Untitled IONITY Asset';
+  const desc = $('f-desc').value.trim() || 'Your description appears here — it is stored in the on-chain token metadata.';
+  const img = $('f-image').value.trim() || (state.selectedAsset ? location.origin + ASSET_BASE + BRAND_ASSETS.find(a => a.id === state.selectedAsset).file : '/assets/ionity/social-card.png');
+  $('pvName').textContent = name;
+  $('pvDesc').textContent = desc;
+  const pv = $('pvImg');
+  pv.src = img;
+  pv.onerror = () => { pv.src = '/assets/ionity/social-card.png'; };
+  const attrs = readAttrs();
+  $('pvAttrCount').textContent = attrs.length + ' attribute' + (attrs.length === 1 ? '' : 's');
+  $('pvRoyalty').textContent = ($('f-royalty').value || 0) + '% royalty';
+  const key = $('f-key').value.trim() || state.autoKey || '{key}';
+  $('uriPreview').textContent = 'https://nft.ionity.co.za/api/meta/' + key;
+}
+
+function updateSteps() {
+  const hasWallet = !!activeWallet();
+  const ready = $('f-name').value.trim().length > 0;
+  const minted = !!state.lastMint;
+  const steps = document.querySelectorAll('#steps .step');
+  steps.forEach(s => s.classList.remove('active', 'done'));
+  if (hasWallet) steps[0].classList.add('done'); else steps[0].classList.add('active');
+  if (hasWallet && ready) steps[1].classList.add('done'); else if (hasWallet) steps[1].classList.add('active');
+  if (hasWallet && ready && minted) steps[2].classList.add('done'); else if (hasWallet && ready) steps[2].classList.add('active');
+  if (minted) steps[3].classList.add('done'); else if (minted) steps[3].classList.add('active');
+}
+
+function updateMintBtn() {
+  const btn = $('btnMint'), txt = $('btnMintTxt');
+  const w = activeWallet();
+  btn.disabled = state.minting || !w || !$('f-name').value.trim();
+  if (state.minting) txt.textContent = 'Minting…';
+  else if (!w) txt.textContent = 'Connect wallet to mint';
+  else if (!$('f-name').value.trim()) txt.textContent = 'Enter a token name';
+  else if (w.chainId !== ETH) txt.textContent = 'Switch to Ethereum Mainnet to mint';
+  else txt.textContent = 'Sign & mint on Ethereum Mainnet';
+}
+
+// ---- Mint flow ----
+async function startMint() {
+  if (state.minting) return;
+  const w = activeWallet();
+  if (!w) { openWalletModal(); return; }
+  const name = $('f-name').value.trim();
+  if (!name) { toast('Name required', 'Give your token a name (1–64 chars).', 'warn'); return; }
+  const recipient = ($('f-recipient').value.trim() || w.address);
+  if (!isAddress(recipient)) { toast('Bad recipient', 'The mint-to address must be a valid 0x… Ethereum address.', 'bad'); return; }
+  const key = $('f-key').value.trim() || state.autoKey;
+  if (!/^[a-zA-Z0-9_-]{6,64}$/.test(key)) { toast('Bad asset key', 'Use 6–64 chars: letters, digits, - or _.', 'bad'); return; }
+
+  state.minting = true; updateMintBtn();
+  setStatus('mintStatus', 'Switching wallet to Ethereum Mainnet…', 'warn');
+  try {
+    const okNet = await ensureMainnet(w);
+    if (!okNet) throw new Error('Wallet is not on Ethereum Mainnet (chain 1). Switch networks in your wallet and try again.');
+    w.chainId = ETH;
+
+    // 1. Create metadata record (permanent tokenURI)
+    setStatus('mintStatus', '1/3 · Registering asset metadata…', 'warn');
+    const attrs = readAttrs().map(a => ({ trait_type: a.trait_type.slice(0, 32), value: a.value.slice(0, 64) }));
+    const royalty = Number($('f-royalty').value || 0);
+    if (royalty > 0) attrs.push({ trait_type: 'Royalty %', value: String(royalty) });
+    const image = $('f-image').value.trim() || '';
+    if (image && !/^(ipfs:\/\/|https:\/\/)/.test(image)) throw new Error('Image URL must start with ipfs:// or https://');
+    const assetRes = await fetch('/api/asset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key, name, description: $('f-desc').value.trim(), image: image || undefined, attributes: attrs }) });
+    if (!assetRes.ok) { // key may already exist from a previous attempt — fall back to a fresh unique key
+      const err = await assetRes.json().catch(() => ({}));
+      if (assetRes.status === 409 || /exists/i.test(err.error || '')) {
+        const fresh = slugify(name) + '-' + bytesToHex(randomBytes(4));
+        $('f-key').value = fresh; state.keyTouched = true;
+        toast('Key already used', 'New key generated: ' + esc(fresh), 'warn');
+        throw new Error('asset key collision — new key generated, press mint again');
+      }
+      throw new Error(err.error || ('asset API ' + assetRes.status));
+    }
+    const asset = await assetRes.json();
+    // save richer metadata (image + attributes) for the public meta resolver
+    await fetch('/api/meta/' + encodeURIComponent(asset.key), { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ image: image || undefined, attributes: attrs }) }).catch(() => {});
+    const tokenURI = asset.tokenUri;
+    // remember the sanitized metadata for the resolver (PUT is scoped to this immutable key)
+    await fetch('/api/meta/' + encodeURIComponent(asset.key), { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ image: (asset.metadata && asset.metadata.image) || image || undefined, attributes: (asset.metadata && asset.metadata.attributes) || attrs }) }).catch(() => {});
+
+    // 2. Check the contract configuration
+    setStatus('mintStatus', '2/3 · Preparing on-chain mint…', 'warn');
+    const meta = await fetch('/api/meta.json').then(r => r.json());
+    const minter = meta.contracts && meta.contracts.ethereum_mainnet;
+    if (!minter || !minter.address || !minter.safeMintSelector || !minter.deployed) {
+      throw new Error(meta.contracts && meta.contracts.note ? meta.contracts.note : 'The ERC-721 minter contract is not configured yet (contracts.ethereum_mainnet missing in /api/meta.json).');
+    }
+    const data = minter.safeMintSelector + encodeAbiAddress(recipient) + encodeAbiString(tokenURI);
+    // the contract stores the raw tokenURI string (exact bytes stored by /api/asset)
+    const tx = { from: w.address, to: minter.address, data, value: toHex(BigInt(minter.feeWei || '0')) };
+    // let the wallet estimate gas (and fail early on bad contract)
+    let gasHex;
+    try { gasHex = await w.provider.request({ method: 'eth_estimateGas', params: [tx] }); }
+    catch (e) { throw new Error('Gas estimation failed: ' + (e && (e.message || e)).toString().slice(0, 200)); }
+    const txHex = { ...tx, gas: gasHex };
+
+    // 3. Ask the wallet to sign & broadcast
+    setStatus('mintStatus', '3/3 · Confirm the mint in your wallet…', 'warn');
+    const txHash = await w.provider.request({ method: 'eth_sendTransaction', params: [txHex] });
+    setStatus('mintStatus', 'Mint sent · ' + txHash + ' · waiting for confirmation…', 'ok');
+    toast('Mint transaction sent', '<span class="mono">' + esc(txHash) + '</span>', 'ok');
+
+    // record immediately so the tracker has it even while pending
+    await fetch('/api/mint', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key: asset.key, txHash, contract: minter.address, minter: w.address }) }).catch(() => {});
+    showMintResult({ key: asset.key, txHash, tokenURI, contract: minter.address, recipient, tokenId: minter.nextTokenId });
+
+    // wait for receipt (best effort, up to ~3 minutes)
+    const receipt = await waitForReceipt(txHash);
+    if (receipt) {
+      if (receipt.status === '0x0' || receipt.status === 0) {
+        setStatus('mintStatus', 'Transaction reverted on-chain · ' + txHash, 'bad');
+        toast('Mint reverted', 'The transaction failed on-chain. Check Etherscan for the revert reason.', 'bad');
+      } else {
+        setStatus('mintStatus', 'Confirmed in block ' + hexToNum(receipt.blockNumber) + ' · token minted to ' + short(recipient, 4), 'ok');
+        toast('Token minted 🎉', 'Block ' + hexToNum(receipt.blockNumber) + ' · ' + esc(short(recipient, 4)), 'ok');
+        state.lastMint = { key: asset.key, txHash };
+        loadCollection();
+        refreshStatus();
+        updateSteps();
+      }
+    } else {
+      setStatus('mintStatus', 'Still pending — check Etherscan: ' + txHash, 'warn');
+    }
+    state.status = state.status || {};
+  } catch (e) {
+    const msg = (e && (e.message || e)).toString();
+    setStatus('mintStatus', 'Stopped: ' + msg, 'bad');
+    toast('Mint not completed', esc(msg), 'bad');
+  } finally {
+    state.minting = false; updateMintBtn();
+  }
+}
+
+async function waitForReceipt(txHash, tries = 60) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await rpc('eth_getTransactionReceipt', [txHash]);
+      if (r) return r;
+    } catch (_) {}
+    await new Promise(res => setTimeout(res, 3000));
+  }
+  return null;
+}
+
+function showMintResult(info) {
+  const el = $('mintResult');
+  el.style.display = 'block';
+  el.innerHTML = `<div style="margin-top:6px;padding:12px 13px;border:1px solid var(--ionity-border-strong);border-radius:12px;background:var(--ionity-bg);font-size:12px;line-height:1.6">
+    <b>Mint submitted</b><br/>
+    <span class="mono" style="font-size:11px">tx: <a href="${EXPLORER}${esc(info.txHash)}" target="_blank" rel="noopener">${esc(info.txHash)} ↗</a></span><br/>
+    <span class="mono" style="font-size:11px">tokenURI: <a href="/api/meta/${esc(encodeURIComponent(info.key))}" target="_blank" rel="noopener">/api/meta/${esc(info.key)}</a></span><br/>
+    <span class="mono" style="font-size:11px">contract: <a href="https://etherscan.io/address/${esc(info.contract)}" target="_blank" rel="noopener">${esc(info.contract)} ↗</a></span><br/>
+    <span style="color:var(--ionity-text-muted)">Add as NFT in your wallet with contract <span class="mono">${esc(info.contract)}</span> · token id <span class="mono">${esc(info.tokenId ?? '?')}</span>.</span>
+  </div>`;
+}
+
+// ABI encoding: address + dynamic string
+function encodeAbiAddress(addr) { return addr.toLowerCase().replace(/^0x/, '').padStart(64, '0'); }
+function encodeAbiString(str) {
+  const bytes = new TextEncoder().encode(str);
+  const hex = [...bytes].map(b => b.toString(16).padStart(2, '0')).join('');
+  const padded = hex.padEnd(Math.ceil(hex.length / 64) * 64, '0');
+  return toHex(32).slice(2).padStart(64, '0') + toHex(bytes.length).slice(2).padStart(64, '0') + padded;
+}
+
+function loadExample() {
+  $('f-name').value = 'IONITY Orbital Node — Genesis';
+  $('f-desc').value = 'Genesis brand token of the IONITY ecosystem. Official transparent orbital node mark, minted to Ethereum Mainnet under Policy 986 AED v7.3.1 · RTP-NFT. Johan Wilhelm van Antwerp // Antwerp Designs ~ Ionity Global (Pty) Ltd.';
+  $('f-image').value = location.origin + ASSET_BASE + 'ionity-node-mark-transparent.svg';
+  state.selectedAsset = 'node'; state.keyTouched = false;
+  $('attrRows').innerHTML = '';
+  addAttrRow('Edition', 'Genesis'); addAttrRow('Brand', 'IONITY'); addAttrRow('Policy', '986 AED v7.3.1');
+  renderAssetPicker(); regenerateKey(); onFieldChange();
+}
+function resetForm() {
+  $('f-name').value = ''; $('f-desc').value = ''; $('f-image').value = ''; $('f-recipient').value = ''; $('f-royalty').value = '0';
+  $('attrRows').innerHTML = ''; state.selectedAsset = null; state.keyTouched = false; $('f-key').value = '';
+  $('mintResult').style.display = 'none';
+  setStatus('mintStatus', 'Waiting for a wallet connection…', '');
+  renderAssetPicker(); regenerateKey(); onFieldChange();
+}
+
+// ---- Collection ----
+async function loadCollection() {
+  const grid = $('collGrid');
+  try {
+    const r = await fetch('/api/mints?limit=50');
+    const j = await r.json();
+    state.mints = (j.mints || []).map(m => ({ ...m }));
+    // enrich with tokenURI metadata (image, attributes) — small N, fine to fetch in parallel
+    await enrichMints(state.mints);
+    renderCollection();
+  } catch (e) {
+    grid.innerHTML = '<div class="empty">Could not load the mint index: ' + esc(e && e.message || e) + '</div>';
+  }
+}
+async function enrichMints(mints) {
+  await Promise.all(mints.map(async m => {
+    try {
+      const meta = await fetch('/api/meta/' + encodeURIComponent(m.mint_key)).then(r => r.json());
+      m._meta = meta;
+    } catch (_) { m._meta = null; }
+  }));
+}
+function setCollFilter(f) { state.collFilter = f; renderCollection(); }
+function renderCollection() {
+  const grid = $('collGrid');
+  const q = ($('collSearch').value || '').toLowerCase().trim();
+  const active = activeWallet();
+  let list = state.mints.slice();
+  if (state.collFilter === 'mine') list = list.filter(m => active && sameAddr(m.minter, active.address));
+  if (q) list = list.filter(m => (m.title || '').toLowerCase().includes(q) || (m.mint_key || '').toLowerCase().includes(q) || (m.minter || '').toLowerCase().includes(q) || (m.tx_hash || '').toLowerCase().includes(q));
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty" style="grid-column:1/-1">' + (state.mints.length ? 'No mints match this filter.' : 'No tokens minted yet — be the first. Go to the Mint tab, connect a wallet and mint an IONITY brand asset on Ethereum Mainnet.') + '</div>';
+    return;
+  }
+  grid.innerHTML = list.map(m => {
+    const meta = m._meta || {};
+    const img = meta.image || '';
+    const minted = !!m.tx_hash;
+    return `<div class="coll-card">
+      <div class="thumb">${img ? `<img src="${esc(img)}" alt="${esc(m.title)}" loading="lazy" onerror="this.style.display='none'"/>` : `<img src="/assets/ionity/ionity-node-mark-transparent.svg" style="opacity:.5"/>`}</div>
+      <div class="body">
+        <h4>${esc(m.title || 'Untitled')}</h4>
+        <p>${esc(m.description || meta.description || 'No description')}</p>
+        <div class="foot">
+          <span class="tag teal">ERC-721</span>
+          <span class="tag">chain ${esc(m.chain_id || 1)}</span>
+          ${minted ? `<span class="tag">${esc(short(m.tx_hash, 4))}</span>` : `<span class="tag amber">pending</span>`}
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn-ghost" style="text-decoration:none;flex:1;justify-content:center" href="/api/meta/${esc(encodeURIComponent(m.mint_key))}" target="_blank" rel="noopener">Metadata</a>
+        ${minted ? `<a class="btn-ghost" style="text-decoration:none;flex:1;justify-content:center" href="${EXPLORER}${esc(m.tx_hash)}" target="_blank" rel="noopener">Etherscan ↗</a>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ---- Brand kit ----
+function renderBrandKit() {
+  $('kitGrid').innerHTML = BRAND_ASSETS.map(a => `
+    <div class="kit">
+      <div class="prev"><img src="${ASSET_BASE}${esc(a.file)}" alt="${esc(a.name)}" loading="lazy" /></div>
+      <b>${esc(a.name)}</b>
+      <small>${esc(a.desc)}</small>
+      <div class="row">
+        <button onclick="go('home');scrollToMint();pickAsset('${esc(a.id)}')">Mint this</button>
+        <a href="${ASSET_BASE}${esc(a.file)}" download>Download</a>
+      </div>
+    </div>`).join('');
+  $('swatches').innerHTML = BRAND_COLORS.map(([n, c]) => `<div class="swatch"><div class="chip" style="background:${c}"></div><div class="txt"><b>${n}</b>${c}</div></div>`).join('');
+}
+
+// ---- Status ----
+async function refreshStatus() {
+  try {
+    const s = await fetch('/api/status').then(r => r.json());
+    if (!s.ok) throw new Error(s.error || 'status error');
+    state.status = s;
+    $('statBlock').textContent = s.block.toLocaleString();
+    $('statGas').textContent = Number(s.gasPriceGwei).toFixed(2) + ' gwei';
+    setStatus('netStatus', 'Ethereum Mainnet live · block ' + s.block.toLocaleString() + ' · ' + Number(s.gasPriceGwei).toFixed(2) + ' gwei', 'ok');
+    $('trChain').textContent = 'Ethereum Mainnet · chainId ' + s.chainId;
+    $('trChainSub').textContent = 'Cloudflare ETH RPC · checked ' + new Date(s.checkedAt).toLocaleTimeString();
+    $('trBlock').textContent = 'Block ' + s.block.toLocaleString();
+    $('trBlockSub').textContent = 'Latest head · ~12s per block';
+    $('trGas').textContent = Number(s.gasPriceGwei).toFixed(2) + ' gwei';
+    $('trGasSub').textContent = 'eth_gasPrice via ' + s.rpc;
+  } catch (e) {
+    setStatus('netStatus', 'Ethereum status unavailable: ' + (e && e.message || e), 'bad');
+    $('trChainSub').textContent = 'Telemetry unavailable — ' + (e && e.message || e);
+  }
+}
+async function refreshTrackerTable() {
+  try {
+    const j = await fetch('/api/mints?limit=50').then(r => r.json());
+    const rows = j.mints || [];
+    $('statMints').textContent = rows.length;
+    $('trBody').innerHTML = rows.length ? rows.map(m => `<tr>
+      <td><b>${esc(m.title)}</b></td>
+      <td class="mono"><a href="/api/meta/${esc(encodeURIComponent(m.mint_key))}" target="_blank" rel="noopener">/api/meta/${esc(short(m.mint_key, 8))}</a></td>
+      <td class="mono">${m.tx_hash ? `<a href="${EXPLORER}${esc(m.tx_hash)}" target="_blank" rel="noopener">${esc(short(m.tx_hash, 6))} ↗</a>` : '<span style="color:var(--ionity-amber)">pending</span>'}</td>
+      <td class="mono">${m.contract ? `<a href="https://etherscan.io/address/${esc(m.contract)}" target="_blank" rel="noopener">${esc(short(m.contract, 5))}</a>` : '–'}</td>
+      <td class="mono">${esc(new Date(m.created_at).toLocaleString())}</td>
+    </tr>`).join('') : '<tr><td colspan="5" style="text-align:center;color:var(--ionity-text-muted);padding:26px">No mints recorded yet.</td></tr>';
+  } catch (_) { $('trBody').innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--ionity-text-muted);padding:26px">Mint index unavailable.</td></tr>'; }
+}
+
+// ---- EIP-6963 listener ----
+window.__eip6963 = [];
+window.addEventListener('eip6963:announceProvider', (e) => { window.__eip6963.push(e.detail); if ($('walletModal').classList.contains('open')) renderWalletList(); });
+window.addEventListener('eip6963:requestProvider', () => {});
+
+// ---- Boot ----
+function boot() {
+  applyTheme();
+  renderAssetPicker();
+  renderBrandKit();
+  addAttrRow('Edition', 'Genesis'); addAttrRow('Brand', 'IONITY');
+  $('f-name').value = 'IONITY Orbital Node — Genesis'; $('f-name').dataset.auto = '1';
+  $('f-desc').value = 'Genesis brand token of the IONITY ecosystem. Official transparent orbital node mark, minted to Ethereum Mainnet. Johan Wilhelm van Antwerp // Antwerp Designs ~ Ionity Global (Pty) Ltd. Policy 986 AED v7.3.1 · RTP-NFT.'; $('f-desc').dataset.auto = '1';
+  $('f-image').value = location.origin + ASSET_BASE + 'ionity-node-mark-transparent.svg'; $('f-image').dataset.auto = '1';
+  state.selectedAsset = 'node';
+  regenerateKey();
+  restoreWallets();
+  updateWalletUI();
+  renderPreview();
+  refreshStatus();
+  refreshTrackerTable();
+  setInterval(refreshStatus, 60000);
+  // deep links: #home | #collect | #brand | #tracker | #docs | #mint | #asset/{key}
+  const h = (location.hash || '').replace(/^#\/?/, '');
+  if (h.startsWith('asset/')) go('collect');
+  else if (['collect', 'brand', 'tracker', 'docs'].includes(h)) go(h);
+  else if (h === 'mint') { go('home'); setTimeout(scrollToMint, 80); }
+}
+document.addEventListener('DOMContentLoaded', boot);
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f9cb2e3dac03a1',t:'MTc5ODIyMjEzMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f9cb2e3dac03a1',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Key-View by Ionity Global — Floating KEYS Orb, Posture &amp; Shadow-AI Scanner</title>
+  <meta name="description" content="Key-View by Ionity Global (Centurion, Gauteng, South Africa &amp; Global): open-source floating KEYS orb for Windows and Linux. AI Native implementation for credential detection, Shadow-AI discovery, 0-100 Posture score, localhost visibility, RAG/MCP tooling and POPIA-safe privacy." />
+  <meta name="keywords" content="Key-View, Ionity Global, AI Native Implementation, South Africa, Gauteng, Centurion, Pretoria, Global, Cloud infrastructure, Product Design, RAG, MCP, Development, software development, Engineers, Shadow AI, security posture, API key scanner, SSH keys, localhost monitor, MIT open source" />
+  <meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd" />
+  <meta name="theme-color" content="#05070e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Key-View" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="geo.region" content="ZA-GP" />
+  <meta name="geo.placename" content="Centurion, Gauteng, South Africa" />
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://key-view.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="canonical" href="https://key-view.ionity.co.za/" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/branding/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Key-View by Ionity Global" />
+  <meta property="og:title" content="Key-View by Ionity Global — Floating KEYS Orb for Windows &amp; Linux" />
+  <meta property="og:description" content="See every active API key, SSH key, certificate, localhost service, Shadow-AI tool and CLI connector on your PC. 0-100 Posture score &amp; MCP server. 100% local." />
+  <meta property="og:url" content="https://key-view.ionity.co.za/" />
+  <meta property="og:image" content="https://key-view.ionity.co.za/assets/og-image.png?v=1.3.0" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Key-View by Ionity Global" />
+  <meta name="twitter:description" content="Floating KEYS orb for Windows &amp; Linux. Posture score, Shadow-AI discovery, localhost monitor &amp; MCP server. 100% local." />
+  <meta name="twitter:image" content="https://key-view.ionity.co.za/assets/og-image.png?v=1.3.0" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Key-View by Ionity Global",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows 10, Windows 11, Linux",
+        "softwareVersion": "1.3.0",
+        "url": "https://key-view.ionity.co.za/",
+        "downloadUrl": "https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/latest",
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Open-source floating KEYS orb for Windows and Linux. Smart detection of API/AI keys, SSH keys, certificates, .env files, localhost services, Shadow-AI footprint, 0-100 security posture score, activity log and MCP server for engineers.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Ionity Global (Pty) Ltd",
+          "url": "https://www.ionity.co.za",
+          "email": "ai@ionity.today",
+          "telephone": "+27 646 999 877",
+          "address": { "@type": "PostalAddress", "addressLocality": "Centurion", "addressRegion": "Gauteng", "addressCountry": "ZA" }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Key-View ever display or upload secret values?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Key-View runs 100% locally and offline. Secret values are never displayed, stored, logged or transmitted — only metadata and an 8-character SHA-256 fingerprint." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do AI agents connect to Key-View via MCP?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Run KeyView.App.exe --mcp (or keyview --mcp on Linux) to expose metadata-only JSON-RPC tools: keyview_scan, keyview_posture, keyview_localhost, keyview_ai_footprint, keyview_cli_connectors, keyview_activity_log and keyview_neuromathway." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css?v=1.3.1" />
+</head>
+<body>
+  <a class="skip" href="#features">Skip to content</a>
+
+  <header class="hero" id="top">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <a class="lockup" href="https://www.ionity.co.za" target="_blank" rel="noopener" aria-label="Ionity Global — Key-View">
+      <img class="wordmark" src="assets/official/ionity-wordmark-transparent-dark.svg" alt="Ionity Global" width="92" height="24" />
+      <span class="product"><b>Key-View</b> by Ionity Global</span>
+    </a>
+
+    <nav class="top-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#security">Privacy</a>
+      <a href="#preview">Preview</a>
+      <a href="#download">Download</a>
+      <a href="https://www.ionity.co.za/software/#keyview" target="_blank" rel="noopener">Ionity Suite ↗</a>
+    </nav>
+
+    <div class="hero-center" id="heroStage">
+      <h1 class="title">Your keys, <span class="accent">at a glance</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></h1>
+      <p class="hero-sub">Active API &amp; AI keys, SSH keys, certificates, localhost services, Shadow-AI tools and CLI connectors — scored locally, never shown.</p>
+
+      <ul class="pills" aria-label="Quick navigation">
+        <li><a href="#features">Keys · SSH · Certs</a></li>
+        <li><a href="#features">Posture · Shadow AI</a></li>
+        <li><a href="#preview">Localhost · Log</a></li>
+        <li><a class="hl" href="#security"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3.2v5.3c0 4.6-3.4 8.2-8 9.5-4.6-1.3-8-4.9-8-9.5V6.2z"/><path d="M9 12l2.2 2.2L15 10"/></svg> 100% Local · MIT</a></li>
+      </ul>
+
+      <a class="cta-main" href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/latest" target="_blank" rel="noopener">
+        <span class="orb-badge"><img src="assets/branding/keyview-orb-64.png?v=1.3.0" width="30" height="30" alt="" /></span>
+        Download for Windows &amp; Linux
+      </a>
+      <p class="cta-alt">or <a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View" target="_blank" rel="noopener">inspect the MIT source on GitHub</a></p>
+      <p class="trust">v1.3.0 · Free · Open Source (MIT) · Built in South Africa by Ionity Global</p>
+    </div>
+
+    <a class="hero-more" href="#features">Explore Key-View <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="main">
+    <section class="lp-sec" id="features">
+      <h2 class="reveal">Scan. Score. <b>Locate in one click.</b></h2>
+      <p class="lp-lead reveal">Built for engineers, cloud infrastructure teams and AI-native software development — from Gauteng, South Africa to global teams.</p>
+
+      <div class="lp-grid">
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2"/></svg>
+          <h3>Floating KEYS orb</h3>
+          <p>Always-on-top orb with live active and AI counts. Drag it or flick it to bounce across the desktop; click for the full panel.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic b" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="3.6"/><path d="M10.2 12.8l8.3-8.3M15.5 6.5l3 3M13 9l2 2"/></svg>
+          <h3>Smart detection</h3>
+          <p>Detects 29 AI providers and 20+ token formats by value shape across User, Machine and Session scopes — even with plain variable names.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic v" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.8 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg>
+          <h3>SSH, certs &amp; .env</h3>
+          <p>Scans <code>~/.ssh</code> fingerprints, Windows certificate store &amp; local certs, and <code>.env</code> variable names — never unlocking PFX or showing values.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic g" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3.2v5.3c0 4.6-3.4 8.2-8 9.5-4.6-1.3-8-4.9-8-9.5V6.2z"/><path d="M9 12l2.2 2.2L15 10"/></svg>
+          <h3>Posture score (A–F)</h3>
+          <p>0–100 hygiene score flagging machine-scope secrets, unencrypted SSH keys, expiring certs, LAN-exposed ports and credentialed <code>.env</code> files.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic a" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="2.5"/><path d="M9 3v4M15 3v4M8.5 12h.01M12 12h.01M15.5 12h.01M9 16h6"/></svg>
+          <h3>Shadow-AI footprint</h3>
+          <p>Finds AI assistants, agent IDEs, local runtimes with Ollama/LM Studio model lists, provider keys and localhost AI services — fully offline.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic p" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7 9.5l3.2 2.5L7 14.5M12.5 15H17"/></svg>
+          <h3>MCP, RAG &amp; Activity Log</h3>
+          <p>18 CLI connectors, localhost listeners, persistent activity log with uptime, Neuro-Symbolic ranking, <code>--mcp</code> server and <code>--report</code> export.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="lp-sec lp-alt">
+      <h2 class="reveal">Built for modern <b>engineering teams</b></h2>
+      <div class="lp-cols">
+        <ul class="lp-list reveal">
+          <li><strong>Software &amp; AI engineers</strong> — audit active keys, Shadow-AI tools and local model runtimes before shipping.</li>
+          <li><strong>Cloud infrastructure</strong> — spot signed-in CLIs (GitHub, GCP, Azure, AWS, Firebase, Wrangler, kubectl, Terraform) and LAN-exposed ports.</li>
+          <li><strong>Product design &amp; security</strong> — verify workstation posture without ever exposing a single credential value.</li>
+          <li><strong>Agent workflows (MCP &amp; RAG)</strong> — connect agents to <code>--mcp</code> for instant, POPIA-safe metadata context.</li>
+        </ul>
+        <div class="lp-quote reveal tilt-3d">
+          <p>“If it is live on your machine, it is on the orb. <em>The secret value never leaves your PC.</em>”</p>
+          <span>Ionity Global (Pty) Ltd — Building Tomorrow, Today. Proudly South African.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-sec" id="security">
+      <h2 class="reveal">Privacy you can <b>verify in code</b></h2>
+      <p class="lp-lead reveal">Zero telemetry, zero accounts, POPIA-safe de-identification and MIT open source.</p>
+
+      <div class="lp-grid lp-grid-4">
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg>
+          <h3>100% offline scan</h3>
+          <p>Runs locally with or without internet. No cloud uploads, no accounts.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic b" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg>
+          <h3>No secret values</h3>
+          <p>Only names, scopes, lengths and 8-char SHA-256 fingerprints are kept.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic v" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 18L18 6"/></svg>
+          <h3>Passive detection</h3>
+          <p>Reads PATH, config files and OS socket tables — no commands executed.</p>
+        </article>
+        <article class="reveal tilt-3d">
+          <svg class="lp-ic g" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18l-5-3-5 3z"/><path d="M10 8h4M10 12h4"/></svg>
+          <h3>MIT + Policy 986 AED</h3>
+          <p>MIT open-source core (70 tests) with Ionity Global governance &amp; certificate.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="lp-sec lp-alt" id="preview">
+      <h2 class="reveal">Inside <b>Key-View</b></h2>
+      <p class="lp-lead reveal">Uniform obsidian-glass interface across Windows and Linux.</p>
+      <div class="shots">
+        <figure class="shot reveal">
+          <div class="shot-frame tilt-3d"><img src="assets/screenshots/panel-detail.png?v=1.3.0" width="458" height="700" loading="lazy" alt="Key-View WHERE detail card showing key scope, hive and fingerprint" /></div>
+          <figcaption><b>WHERE details.</b> Scope, registry hive, length and fingerprint on click.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot-frame tilt-3d"><img src="assets/screenshots/panel-filter.png?v=1.3.0" width="458" height="700" loading="lazy" alt="Key-View category dropdown filter" /></div>
+          <figcaption><b>Category filter.</b> Filter keys, SSH, certs, .env, localhost and Shadow AI.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot-frame tilt-3d"><img src="assets/screenshots/panel-keys.png?v=1.3.0" width="458" height="700" loading="lazy" alt="Key-View unified credentials and localhost overview" /></div>
+          <figcaption><b>Live overview.</b> Credentials, posture score and active CLI connectors.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot-frame tilt-3d"><img src="assets/screenshots/panel-ai.png?v=1.3.0" width="458" height="700" loading="lazy" alt="Key-View Shadow-AI footprint view" /></div>
+          <figcaption><b>Shadow-AI view.</b> Assistants, IDEs, local runtimes and provider keys.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lp-sec download" id="download">
+      <h2 class="reveal">Get <b>Key-View 1.3.0</b></h2>
+      <p class="lp-lead reveal">Self-contained builds for Windows and Linux — unzip and run, or install the Debian package.</p>
+
+      <div class="cta-row reveal">
+        <a class="cta-main" href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/download/v1.3.0/Key-View-v1.3.0-win-x64.zip" target="_blank" rel="noopener">
+          <span class="orb-badge"><img src="assets/branding/keyview-orb-64.png?v=1.3.0" width="30" height="30" alt="" /></span>
+          Windows x64 (.zip)
+        </a>
+        <a class="cta-main" href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/download/v1.3.0/keyview_1.3.0_amd64.deb" target="_blank" rel="noopener">
+          <span class="orb-badge"><img src="assets/branding/keyview-orb-64.png?v=1.3.0" width="30" height="30" alt="" /></span>
+          Linux x64 (.deb)
+        </a>
+      </div>
+
+      <ul class="ticks reveal">
+        <li>Windows 10/11 x64 portable single <code>.exe</code> · Linux <code>.deb</code> &amp; <code>.tar.gz</code> with icon pack</li>
+        <li>Posture score (A–F), Shadow-AI discovery, localhost monitor &amp; activity log</li>
+        <li>MCP server (<code>--mcp</code>), Markdown audit report (<code>--report</code>) &amp; POPIA SFT export (<code>--export-sft</code>)</li>
+        <li>70 automated tests · MIT License · Open Source Certificate included</li>
+      </ul>
+
+      <ul class="link-pills reveal">
+        <li><a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/download/v1.3.0/Key-View-v1.3.0-linux-x64.tar.gz" target="_blank" rel="noopener">Linux .tar.gz</a></li>
+        <li><a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases" target="_blank" rel="noopener">All releases</a></li>
+        <li><a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/blob/main/OPEN-SOURCE-CERTIFICATE.md" target="_blank" rel="noopener">Certificate</a></li>
+        <li><a href="https://github.com/Ionity-Global-Pty-Ltd/Key-View/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="lp-foot">
+    <div class="foot-links">
+      <a href="#features">Features</a>
+      <a href="#security">Privacy</a>
+      <a href="#preview">Preview</a>
+      <a href="#download">Download</a>
+      <a href="https://www.ionity.co.za" target="_blank" rel="noopener">www.ionity.co.za</a>
+      <a href="https://seo.ionity.co.za" target="_blank" rel="noopener">SEOPilot</a>
+      <a href="mailto:ai@ionity.today">ai@ionity.today</a>
+      <a href="tel:+27646999877">+27 646 999 877</a>
+    </div>
+    <p>Key-View by Ionity Global · MIT License (Core) · Ionity Brand &amp; Expansions: License AED 900 · Policy 986 AED · All Rights Reserved.</p>
+    <p>© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd · Building Tomorrow, Today. Proudly South African.</p>
+  </footer>
+
+  <script src="app.js?v=1.3.1" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f9c9d93a680392',t:'MTc5ODIyMjA3OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f9c9d93a680392',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

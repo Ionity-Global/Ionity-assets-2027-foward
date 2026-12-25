@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>IONITY Survey Hub — Surveys, Simplified</title>
+  <meta name="description" content="Ionity Global Unified Client Survey Hub — Frontier Workers, HR & Effort, and Finance & OpEx intake. Server-enforced passcode gate, instant email alerts, Firestore vault and RAG-ready records." />
+  <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://survey.ionity.co.za/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="icon" type="image/svg+xml" href="/public-hub/assets/official/ionity-node-mark-transparent.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/public-hub/hub.css" />
+</head>
+<body>
+  <canvas id="field" class="field" aria-hidden="true"></canvas>
+
+  <header class="tp-header">
+    <a class="tp-brand" href="/hub" aria-label="IONITY Survey Hub">
+      <img class="tp-official-wordmark" src="/public-hub/assets/official/ionity-wordmark-transparent-light.svg" alt="IONITY" />
+      <span class="tp-brand-sub">Survey Hub <b>with</b> <i>AEDi</i></span>
+    </a>
+    <div class="tp-header-right">
+      <a class="tp-nav-link" href="/hub/clients">Clients</a>
+      <a class="tp-nav-link" href="/hub/clients#partners">Partners</a>
+      <span class="tp-chip tp-chip-live" id="gateStatusBadge">
+        <span class="live-dot"></span>
+        <span id="gateStatusText">Passcode gate armed</span>
+      </span>
+      <button type="button" class="tp-icon-btn" id="lockNowBtn" style="display:none;" aria-label="Lock session">
+        <span id="lockIconSlot"></span><span>Lock</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="hubHomeView">
+    <section class="hub-hero" aria-label="Ionity Survey Hub">
+      <div class="hub-hero-inner">
+        <div class="gate-glow" aria-hidden="true"></div>
+        <h1 class="hub-title">Surveys, Simplified<span class="dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></h1>
+        <a class="btn-google" href="/hub/clients" id="heroUnlockBtn">
+          <svg class="u-svg" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.2a4 4 0 0 1 7.6-1.7"/><circle cx="12" cy="15.5" r="1.3"/></svg>
+          <span>Unlock</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <div id="hubClientsView" style="display:none;">
+  <section class="hub-section hub-clients" id="clients" aria-label="Client survey portals">
+    <div class="hub-section-inner">
+      <div class="hub-section-head">
+        <h2>Clients Survey</h2>
+      </div>
+
+      <div class="client-tabs-section">
+        <div class="client-tabs-label">
+          <span>Clients Survey</span>
+          <span id="selectedClientCode" style="display:none;"></span>
+        </div>
+        <div class="client-tabs-bar" id="clientTabsBar" role="tablist"></div>
+      </div>
+
+      <div id="resumeBar" style="display:none; margin:0 0 14px;">
+        <button type="button" class="btn-secondary" id="resumeBtn" style="padding:9px 16px;">Continue where you left off</button>
+      </div>
+
+      <div class="partners-strip" id="partners" aria-label="Partners">
+        <span class="partners-strip-label">Partners</span>
+        <button type="button" class="partner-shortcut" data-partner-client="aedi">
+          <span class="partner-shortcut-ico" id="partnerIcoAedi"></span>
+          <span><strong>AEDi</strong></span>
+        </button>
+        <button type="button" class="partner-shortcut" data-partner-client="university-of-johannesburg">
+          <span class="partner-shortcut-ico" id="partnerIcoUj"></span>
+          <span><strong>University of Johannesburg</strong></span>
+        </button>
+      </div>
+
+      <div class="portal-grid" id="portalCardsGrid"></div>
+    </div>
+  </section>
+
+  <footer class="tp-footer">© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd · Policy 986 AED</footer>
+  </div>
+
+  <!-- Server-Enforced Non-Bypassable Access Code Modal -->
+  <div class="pin-modal-backdrop" id="pinModal" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
+    <div class="pin-card" id="pinCard">
+      <div id="pinShieldSlot" style="margin-bottom:10px;"></div>
+      <h2 id="pinModalTitle" style="font-size:21px;">Protected Survey Access</h2>
+      <p id="pinModalSub" style="font-size:13px; color:var(--tp-muted); margin:6px 0 0; line-height:1.5;">
+        Enter the authorised access code to unlock this workspace.
+      </p>
+
+      <form id="pinForm" autocomplete="new-password">
+        <input type="password" inputmode="text" maxlength="24" autocomplete="new-password" class="pin-input" id="pinInput" placeholder="••••••••" aria-label="Access Code" required />
+        <div class="pin-err" id="pinErrorBox"></div>
+
+        <div class="pin-keypad" id="pinKeypad" aria-label="Numeric Keypad">
+          <button type="button" class="pin-key" data-k="1">1</button>
+          <button type="button" class="pin-key" data-k="2">2</button>
+          <button type="button" class="pin-key" data-k="3">3</button>
+          <button type="button" class="pin-key" data-k="4">4</button>
+          <button type="button" class="pin-key" data-k="5">5</button>
+          <button type="button" class="pin-key" data-k="6">6</button>
+          <button type="button" class="pin-key" data-k="7">7</button>
+          <button type="button" class="pin-key" data-k="8">8</button>
+          <button type="button" class="pin-key" data-k="9">9</button>
+          <button type="button" class="pin-key" data-k="show" id="togglePinVisBtn">Show</button>
+          <button type="button" class="pin-key" data-k="0">0</button>
+          <button type="button" class="pin-key" data-k="back">⌫</button>
+        </div>
+
+        <div style="display:flex; gap:10px;">
+          <button type="button" class="btn-secondary" id="cancelPinBtn" style="flex:0.42;">Cancel</button>
+          <button type="submit" class="btn-primary" id="unlockSubmitBtn" style="flex:1;"></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module">
+    import { svgIcon, badgeIcon } from '/public-hub/icons.js';
+    import { startField } from '/public-hub/field.js';
+
+    startField(document.getElementById('field'));
+
+    // Page 1 = hero landing; Page 2 = /hub/clients (separate view, no scroll-down).
+    const isClientsPage = /\/hub\/clients\/?$/i.test(window.location.pathname);
+    document.getElementById('hubHomeView').style.display = isClientsPage ? 'none' : 'block';
+    document.getElementById('hubClientsView').style.display = isClientsPage ? 'block' : 'none';
+
+    const CLIENTS = [
+      {
+        slug: 'shout-it-now',
+        name: 'Shout-It-Now (SA) NPC',
+        code: 'ION-SIN-2026 · PHASE 3 DOME',
+        icon: 'dome',
+        portals: [
+          {
+            title: 'Frontier Workers Survey',
+            sub: 'TRACK 1 · RAW FIELD & CLINICAL CAPTURE',
+            route: '/frontier',
+            icon: 'frontier',
+            desc: 'Map ground-floor workflows across NACOSA, Gilead SMART 2.0, TICO and Retamaya Mojo: paper tracing forms, WhatsApp logs, twice-weekly clinic checks and the floor KPIs that make field effort visible.',
+            tags: ['NACOSA DHIS', 'SMART 2.0', 'Retamaya 2x/Wk', 'TICO', 'Mobile Clinics']
+          },
+          {
+            title: 'HR, Payroll & Effort Survey',
+            sub: 'TRACK 2 · WORKFORCE & CONVERSION ANALYTICS',
+            route: '/hr',
+            icon: 'hr',
+            desc: 'Scope S-Cubed HCM, BioSyn biometrics, cross-grant time splits, roster and attendance structures, and the Effort-to-Conversion indicators Exco, HR and floor teams need to see.',
+            tags: ['S-Cubed HCM', 'BioSyn Biometrics', 'Grant Time-Split', 'Effort vs Yield']
+          },
+          {
+            title: 'Finance, Grants & OpEx Survey',
+            sub: 'TRACK 2 · MULTI-GRANT LEDGER & PROCUREMENT BI',
+            route: '/finance',
+            icon: 'finance',
+            desc: 'Trace Fusion POs, Sage 200 GL, donor cost-centres and itemised field OpEx. Capture today’s blockers and the next finance roadmap — Sage Intacct vs X3, CaseWare retained — around the indicators FARC and Exco will use.',
+            tags: ['Sage 200', 'Fusion POs', 'CaseWare', 'Sage Intacct vs X3', 'Itemised OpEx']
+          }
+        ]
+      },
+      {
+        slug: 'national-dept-of-health',
+        name: 'National Dept. of Health',
+        code: 'ION-NDOH · SBCC TWG (27 ORGS)',
+        icon: 'clinic',
+        portals: [
+          {
+            title: 'SBCC DOME & Front-Door Intake',
+            sub: 'NATIONAL DIGITAL HEALTH ARCHITECTURE',
+            route: '/intake/national-dept-of-health/sbcc-dome',
+            icon: 'dome',
+            desc: 'Platform owner workflow, API doorway mapping and P1–P7 ecosystem intake across MomConnect, B-Wise, Coach Mpilo and Healthy Aging.',
+            tags: ['SBCC TWG', 'FHIR / DHIS2', 'One Front Door', 'POPIA Vault']
+          }
+        ]
+      },
+      {
+        slug: 'stellenbosch-university',
+        name: 'Stellenbosch University',
+        code: 'N24/05/063 · MOJAMIND CLINICAL',
+        icon: 'university',
+        portals: [
+          {
+            title: 'MojaMind Study & Telemetry Intake',
+            sub: 'CREATIVE RESILIENCE CLINICAL PWA',
+            route: '/intake/stellenbosch-university/mojamind',
+            icon: 'pill',
+            desc: 'Research coordinator and facilitator workflow mapping, anonymised study-arm layouts and PHQ-9 risk-alert reporting templates.',
+            tags: ['3-Arm Study', 'Number-Only Anonymity', 'africa-south1']
+          }
+        ]
+      },
+      {
+        slug: 'aedi',
+        name: 'AEDi',
+        code: 'AEDI · DATA, ANALYTICS & RESPONSIBLE AI',
+        icon: 'spark',
+        portals: [
+          {
+            title: 'AEDi Partner & AI Intake',
+            sub: 'PARTNER · DATA, ANALYTICS & RESPONSIBLE AI',
+            route: '/intake/aedi/partner-intake',
+            icon: 'bot',
+            desc: 'Partner intake for AEDi engagements — map data sources, workflows, analytics questions and responsible-AI use cases before build.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'office-suite-development-nkosana',
+        name: 'Office Suite Development — Nkosana',
+        code: 'OFFICE SUITE DEVELOPMENT · NKOSANA',
+        icon: 'doc',
+        portals: [
+          {
+            title: 'Office Suite Development — Nkosana',
+            sub: 'OFFICE SUITE DEVELOPMENT · ONBOARDING & PROCESS',
+            route: '/intake/office-suite-development-nkosana/onboarding',
+            icon: 'doc',
+            desc: 'Office suite development onboarding and process intake for Nkosana.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'university-of-johannesburg',
+        name: 'University of Johannesburg',
+        code: 'UJ · SENSOR PROJECT · URC 2027',
+        icon: 'university',
+        portals: [
+          {
+            title: 'UJ Sensor Project Survey',
+            sub: 'SENSOR NETWORK · SPATIAL SENSING & FIELD TELEMETRY',
+            route: '/intake/university-of-johannesburg/sensor-project',
+            icon: 'radar',
+            desc: 'Map the University of Johannesburg sensor project: sensor nodes, pavilion and greenhouse deployment, data streams, edge telemetry and the dashboards the research team needs.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'seamless-law',
+        name: 'Seamless Law',
+        code: 'SL-SPV · LEGAL PRACTICE · ONBOARDING & PROCESS',
+        icon: 'scale',
+        portals: [
+          {
+            title: 'Seamless Law Onboarding & Process Survey',
+            sub: 'CLIENT ONBOARDING · MATTER INTAKE · LEGAL WORKFLOW',
+            route: '/intake/seamless-law/onboarding',
+            icon: 'scale',
+            desc: 'Capture how new clients and matters are onboarded — from conflict and FICA checks to engagement letters, document collection, matter workflow and handover.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'rvw',
+        name: 'RVW',
+        code: 'RVW · ACCOUNTING, TAX & ADVISORY · ONBOARDING & PROCESS',
+        icon: 'calculator',
+        portals: [
+          {
+            title: 'RVW Onboarding & Process Survey',
+            sub: 'CLIENT ONBOARDING · BOOKS, TAX & COMPLIANCE WORKFLOW',
+            route: '/intake/rvw/onboarding',
+            icon: 'calculator',
+            desc: 'Map how new clients are onboarded and how recurring accounting, tax, payroll and compliance work moves through review, approval and delivery.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'cargo-compass-sa',
+        name: 'Cargo Compass SA',
+        code: 'INV033-CC01 · HYBRID SWITCHBOARD',
+        icon: 'truck',
+        portals: [
+          {
+            title: 'Logistics Switchboard & Ops Intake',
+            sub: 'OUTLOOK ATTACHMENT MCP & CUSTOMS FLOW',
+            route: '/intake/cargo-compass-sa/switchboard',
+            icon: 'truck',
+            desc: 'Freight document routing, customs manifest layouts and automated attachment indexing workflows.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'campus-cargo',
+        name: 'Campus Cargo',
+        code: 'CAMPUS CARGO · MCP DEVELOPMENT & ONSITE',
+        icon: 'layers',
+        portals: [
+          {
+            title: 'MCP Development Survey',
+            sub: 'TECHNOLOGY · MCP TOOLS, CONNECTORS & AI INTEGRATION',
+            route: '/intake/campus-cargo/mcp-development',
+            icon: 'cpu',
+            desc: '',
+            tags: []
+          },
+          {
+            title: 'Onsite Survey',
+            sub: 'OPERATIONS · ONSITE DEPLOYMENT, TEAMS & SUPPORT',
+            route: '/intake/campus-cargo/onsite',
+            icon: 'frontier',
+            desc: '',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'higher-health',
+        name: 'Higher Health',
+        code: 'HH-ICT-WRA · CAMPUS HEALTH & SAFETY',
+        icon: 'shield',
+        portals: [
+          {
+            title: 'Higher Health Onboarding & Process Survey',
+            sub: 'CAMPUS HEALTH · SCREENING & REFERRAL WORKFLOW',
+            route: '/intake/higher-health/onboarding',
+            icon: 'shield',
+            desc: 'Map campus health and safety onboarding, student screening flows, zero-PII triage layouts and referral pathways.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'us-delta',
+        name: 'US-Delta',
+        code: 'US-DELTA · NSP-GBVF · PROGRAMME & SAFEGUARDING',
+        icon: 'globe',
+        portals: [
+          {
+            title: 'US-Delta Onboarding & Process Survey',
+            sub: 'PARTNER ONBOARDING · GBVF & COMMUNITY PROGRAMMES',
+            route: '/intake/us-delta/onboarding',
+            icon: 'globe',
+            desc: 'Map partner onboarding, programme setup, beneficiary safeguarding and field reporting workflows.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'tippr',
+        name: 'Tippr',
+        code: 'CZ-01 · WORKFORCE & PATROL VERIFICATION',
+        icon: 'fingerprint',
+        portals: [
+          {
+            title: 'Tippr Onboarding & Process Survey',
+            sub: 'GUARD POSTS · BIOMETRIC CLOCK-IN & PATROL PROOF',
+            route: '/intake/tippr/onboarding',
+            icon: 'fingerprint',
+            desc: 'Map site onboarding, guard rosters, biometric clock-in, NFC patrol checkpoints and incident escalation.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'pillar-delta',
+        name: 'Pillar Delta',
+        code: 'PD-AXIOM · RESEARCH & HARDWARE',
+        icon: 'cpu',
+        portals: [
+          {
+            title: 'Pillar Delta Onboarding & Process Survey',
+            sub: 'AXIOM BRAIN · RESEARCH ONBOARDING & HARDWARE WORKFLOW',
+            route: '/intake/pillar-delta/onboarding',
+            icon: 'cpu',
+            desc: 'Map research and partner onboarding, hardware and software handover, bench-to-field workflow and data responsibilities.',
+            tags: []
+          }
+        ]
+      },
+      {
+        slug: 'gray-aura',
+        name: 'Gray Aura',
+        code: 'PROJECT NETZER · AI-M TELEMETRY',
+        icon: 'radar',
+        portals: [
+          {
+            title: 'Gray Aura Onboarding & Process Survey',
+            sub: 'PROJECT NETZER · AI-M TELEMETRY & EDGE INTEGRATION',
+            route: '/intake/gray-aura/onboarding',
+            icon: 'radar',
+            desc: 'Map project onboarding, passive edge listener deployment, telemetry handover and AI-M hardware integration steps.',
+            tags: []
+          }
+        ]
+      }
+    ];
+
+    const isFirebaseMirror =
+      window.location.hostname.endsWith('.web.app') ||
+      window.location.hostname.endsWith('.firebaseapp.com');
+    const API_CANDIDATES = isFirebaseMirror
+      ? ['https://survey.ionity.co.za', 'https://ionity-sin-phase3-frontier-api.ai-6c0.workers.dev']
+      : [''];
+
+    let activeClientSlug = 'shout-it-now';
+    let pendingRoute = '/frontier';
+    let sessionUnlocked = false;
+    let sessionAudience = null;
+
+    const LAST_CLIENT_KEY = 'ionity-last-client';
+    const LAST_ROUTE_KEY = 'ionity-last-route';
+    function rememberClient(slug) { try { localStorage.setItem(LAST_CLIENT_KEY, slug); } catch {} }
+    function rememberRoute(route) { try { localStorage.setItem(LAST_ROUTE_KEY, route); } catch {} }
+    function findPortalByRoute(route) {
+      for (const c of CLIENTS) {
+        const p = c.portals.find((x) => x.route === route);
+        if (p) return { client: c, portal: p };
+      }
+      return null;
+    }
+    try {
+      const savedClient = localStorage.getItem(LAST_CLIENT_KEY);
+      const savedRoute = localStorage.getItem(LAST_ROUTE_KEY);
+      const fromRoute = savedRoute ? findPortalByRoute(savedRoute) : null;
+      if (fromRoute) activeClientSlug = fromRoute.client.slug;
+      else if (CLIENTS.some((c) => c.slug === savedClient)) activeClientSlug = savedClient;
+    } catch {}
+
+    // Deep links to protected surveys arrive here as ?unlock=/finance so the hub
+    // stays visible behind the modal instead of showing a full-page password wall.
+    const surveyDeepRoute = /^\/(frontier|hr|finance|mcp-development|onsite|shout-it-now\/(frontier|hr|finance|mcp-development|onsite)|intake\/[a-z0-9-]+\/[a-z0-9-]+)\/?$/i;
+    const unlockTarget = new URLSearchParams(window.location.search).get('unlock');
+    const validUnlockTarget = (t) => Boolean(t && surveyDeepRoute.test(t));
+    const audienceForRoute = (route) => {
+      const r = String(route || '');
+      if (r === '/frontier' || r === '/hr' || r === '/finance' || r === '/mcp-development' || r === '/onsite' || r.startsWith('/shout-it-now/')) return 'shout';
+      if (r === '/intake/rvw' || r.startsWith('/intake/rvw/')) return 'rvw';
+      return 'client';
+    };
+    const hasAccessForRoute = (route) => sessionUnlocked && sessionAudience === audienceForRoute(route);
+
+    document.getElementById('pinShieldSlot').innerHTML = badgeIcon('lock', 'lg');
+    document.getElementById('unlockSubmitBtn').innerHTML = `${svgIcon('unlock')} <span>Unlock Survey</span>`;
+    document.getElementById('lockIconSlot').innerHTML = svgIcon('lock');
+    document.getElementById('partnerIcoAedi').innerHTML = badgeIcon('spark', 'purple');
+    document.getElementById('partnerIcoUj').innerHTML = badgeIcon('radar', 'teal');
+
+    function promptUnlockTarget() {
+      if (!validUnlockTarget(unlockTarget)) return;
+      const knownTitle = CLIENTS.flatMap((c) => c.portals).find((p) => p.route === unlockTarget)?.title || 'Protected Survey Access';
+      openPinModal(unlockTarget, knownTitle);
+      try { history.replaceState(null, '', window.location.pathname + '#clients'); } catch {}
+    }
+
+    async function checkExistingSession() {
+      if (isFirebaseMirror) { promptUnlockTarget(); return; }
+      try {
+        const res = await fetch('/api/session', { credentials: 'include' });
+        if (res.ok) {
+          const d = await res.json();
+          sessionAudience = d.audience || null;
+          if (d.unlocked) {
+            sessionUnlocked = true;
+            document.getElementById('gateStatusText').textContent = 'Gate unlocked · Session active';
+            document.getElementById('lockNowBtn').style.display = 'inline-flex';
+            if (validUnlockTarget(unlockTarget)) {
+              if (hasAccessForRoute(unlockTarget)) { window.location.href = unlockTarget; return; }
+              promptUnlockTarget();
+              return;
+            }
+            renderPortals();
+            updateResumeBar();
+          }
+        }
+      } catch {}
+      promptUnlockTarget();
+    }
+
+    document.getElementById('lockNowBtn').addEventListener('click', async () => {
+      try { await fetch('/api/logout', { method: 'POST', credentials: 'include' }); } catch {}
+      sessionUnlocked = false;
+      sessionAudience = null;
+      document.getElementById('gateStatusText').textContent = 'Passcode gate armed';
+      document.getElementById('lockNowBtn').style.display = 'none';
+      renderPortals();
+      updateResumeBar();
+    });
+
+    function activateClient(slug, scrollToPortals = false) {
+      const client = CLIENTS.find((c) => c.slug === slug);
+      if (!client) return;
+      activeClientSlug = slug;
+      rememberClient(slug);
+      document.getElementById('selectedClientCode').textContent = client.code;
+      renderTabs();
+      renderPortals();
+      updateResumeBar();
+      document.querySelectorAll('[data-partner-client]').forEach((btn) => {
+        btn.classList.toggle('active', btn.getAttribute('data-partner-client') === slug);
+      });
+      if (scrollToPortals) {
+        document.getElementById('portalCardsGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function updateResumeBar() {
+      const bar = document.getElementById('resumeBar');
+      const btn = document.getElementById('resumeBtn');
+      if (!bar || !btn) return;
+      let lastRoute = null;
+      try { lastRoute = localStorage.getItem(LAST_ROUTE_KEY); } catch {}
+      const found = lastRoute ? findPortalByRoute(lastRoute) : null;
+      if (!found) { bar.style.display = 'none'; return; }
+      bar.style.display = 'block';
+      btn.textContent = hasAccessForRoute(found.portal.route) ? 'Continue where you left off' : 'Continue where you left off';
+      btn.onclick = () => {
+        activeClientSlug = found.client.slug;
+        rememberClient(found.client.slug);
+        document.getElementById('selectedClientCode').textContent = found.client.code;
+        renderTabs();
+        renderPortals();
+        if (hasAccessForRoute(found.portal.route)) {
+          rememberRoute(found.portal.route);
+          window.location.href = found.portal.route;
+        } else {
+          openPinModal(found.portal.route, found.portal.title);
+        }
+      };
+    }
+
+    function renderTabs() {
+      const bar = document.getElementById('clientTabsBar');
+      bar.innerHTML = '';
+      for (const c of CLIENTS) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.role = 'tab';
+        btn.className = 'client-tab-btn' + (c.slug === activeClientSlug ? ' active' : '');
+        btn.setAttribute('aria-selected', c.slug === activeClientSlug ? 'true' : 'false');
+        btn.innerHTML = `${svgIcon(c.icon)} <span>${c.name}</span> <span class="client-tab-count">${c.portals.length}</span>`;
+        btn.addEventListener('click', () => activateClient(c.slug));
+        bar.appendChild(btn);
+      }
+    }
+
+    function openPinModal(route, title) {
+      pendingRoute = route;
+      rememberRoute(route);
+      document.getElementById('pinModalTitle').textContent = title;
+      document.getElementById('pinModalSub').textContent =
+        `Enter the authorised access code to unlock survey.ionity.co.za${route}`;
+      document.getElementById('pinErrorBox').style.display = 'none';
+      document.getElementById('pinInput').value = '';
+      document.getElementById('pinModal').classList.add('open');
+      setTimeout(() => document.getElementById('pinInput').focus(), 60);
+    }
+
+    function renderPortals() {
+      const client = CLIENTS.find((c) => c.slug === activeClientSlug) || CLIENTS[0];
+      const grid = document.getElementById('portalCardsGrid');
+      grid.innerHTML = '';
+      for (const p of client.portals) {
+        const card = document.createElement('article');
+        card.className = 'portal-card';
+        const cardUnlocked = !isFirebaseMirror && hasAccessForRoute(p.route);
+        const lockLabel = cardUnlocked ? 'UNLOCKED' : 'CODE REQUIRED';
+        const lockIco = cardUnlocked ? svgIcon('unlock') : svgIcon('lock');
+        card.innerHTML = `
+          <div class="portal-card-top">
+            ${badgeIcon(p.icon)}
+            <span class="portal-lock-pill">${lockIco} ${lockLabel}</span>
+          </div>
+          <div class="portal-card-body">
+            <h2 class="portal-card-title">${p.title}</h2>
+            <button type="button" class="portal-cta">
+              ${cardUnlocked ? svgIcon('arrowRight') : svgIcon('lock')}
+              <span>${cardUnlocked ? 'Enter Survey' : 'Unlock with Access Code'}</span>
+            </button>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          if (cardUnlocked) {
+            rememberRoute(p.route);
+            window.location.href = p.route;
+          } else {
+            openPinModal(p.route, p.title);
+          }
+        });
+        grid.appendChild(card);
+      }
+    }
+
+    document.getElementById('cancelPinBtn').addEventListener('click', () => {
+      document.getElementById('pinModal').classList.remove('open');
+    });
+    document.getElementById('pinModal').addEventListener('click', (e) => {
+      if (e.target.id === 'pinModal') document.getElementById('pinModal').classList.remove('open');
+    });
+    document.getElementById('pinInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') e.stopPropagation();
+    });
+
+    document.getElementById('pinKeypad').addEventListener('click', (e) => {
+      const btn = e.target.closest('.pin-key');
+      if (!btn) return;
+      const k = btn.getAttribute('data-k');
+      const inp = document.getElementById('pinInput');
+      if (k === 'back') {
+        inp.value = inp.value.slice(0, -1);
+      } else if (k === 'show') {
+        inp.type = inp.type === 'password' ? 'text' : 'password';
+        btn.textContent = inp.type === 'password' ? 'Show' : 'Hide';
+      } else if (inp.value.length < 24) {
+        inp.value += k;
+      }
+      inp.focus();
+    });
+
+    document.getElementById('pinForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pin = document.getElementById('pinInput').value.trim();
+      const errBox = document.getElementById('pinErrorBox');
+      const submitBtn = document.getElementById('unlockSubmitBtn');
+      const pinCard = document.getElementById('pinCard');
+
+      if (!pin) return;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<span>Verifying on server...</span>`;
+      errBox.style.display = 'none';
+
+      let lastErr = 'Unable to reach the verification gateway. Please retry.';
+      for (const base of API_CANDIDATES) {
+        try {
+          const res = await fetch(`${base}/api/unlock`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: base === '' ? 'include' : 'omit',
+            body: JSON.stringify({ pin, target: pendingRoute })
+          });
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            if (base === '') {
+              window.location.href = pendingRoute;
+            } else {
+              window.location.href = `${base}${pendingRoute}?handoff=${encodeURIComponent(data.token)}`;
+            }
+            return;
+          }
+          lastErr = data.message || 'Invalid access code. Access denied.';
+          if (res.status === 401 || res.status === 429) break;
+        } catch {
+          lastErr = 'Edge DNS propagating — trying backup gateway...';
+        }
+      }
+
+      errBox.textContent = lastErr;
+      errBox.style.display = 'block';
+      pinCard.classList.remove('shake');
+      void pinCard.offsetWidth;
+      pinCard.classList.add('shake');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `${svgIcon('unlock')} <span>Unlock Survey</span>`;
+    });
+
+    document.querySelectorAll('[data-partner-client]').forEach((btn) => {
+      btn.addEventListener('click', () => activateClient(btn.getAttribute('data-partner-client'), true));
+    });
+
+    renderTabs();
+    renderPortals();
+    updateResumeBar();
+    checkExistingSession();
+
+    // Only deep links to real protected surveys on the Firebase mirror auto-open
+    // the passcode modal. /public-hub/hub itself always renders the hub.
+    if (isFirebaseMirror && surveyDeepRoute.test(window.location.pathname)) {
+      openPinModal(window.location.pathname, 'Protected Survey Access');
+    }
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95746b213bf24ab3a9e4e468f2b23794","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f9c8428f340cfc',t:'MTc5ODIyMjAxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f9c8428f340cfc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

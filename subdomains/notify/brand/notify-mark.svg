@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="ionityLineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5746E3"/>
+      <stop offset="52%" stop-color="#0079E3"/>
+      <stop offset="100%" stop-color="#00B39C"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#141824" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#FFFFFF"/>
+  <rect x="20" y="20" width="216" height="216" rx="48" fill="#FFFFFF" stroke="#E4E7EE" stroke-width="2.5" filter="url(#cardShadow)"/>
+  <!-- Outer Notify N chat-frame line -->
+  <path d="M78 186 L78 86 C78 75 91 71 98 80 L152 156 C159 165 172 161 172 150 L172 78"
+        fill="none" stroke="url(#ionityLineGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner Ionity parallel line-way accent -->
+  <path d="M96 186 L96 118 L144 184 C153 196 172 190 172 174"
+        fill="none" stroke="url(#ionityLineGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bullet Notice Dot -->
+  <circle cx="78" cy="204" r="6.5" fill="#00B39C"/>
+  <!-- 4-point Ionity Sparkle -->
+  <path d="M188 50 L193 64 L207 69 L193 74 L188 88 L183 74 L169 69 L183 64 Z" fill="url(#ionityLineGrad)"/>
+</svg>

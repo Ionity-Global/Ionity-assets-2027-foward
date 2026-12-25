@@ -1,0 +1,16 @@
+{
+  "name": "Scope — Forensic Software Analysis",
+  "short_name": "Scope",
+  "description": "Scope by Ionity Global — reverse, decode, blueprint and document authorised software in one calm workbench.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07080d",
+  "theme_color": "#07080d",
+  "lang": "en-ZA",
+  "icons": [
+    { "src": "/assets/scope-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,949 @@
+{
+  "generated_at": "2026-12-25T18:14:31.386Z",
+  "source": "https://<subdomain>.ionity.co.za",
+  "total_files": 160,
+  "total_bytes": 111269875,
+  "subdomains": {
+    "ai": {
+      "files": 38,
+      "bytes": 43922473,
+      "items": [
+        {
+          "path": ".well-known/agent-card.json",
+          "bytes": 3508,
+          "sha256": "0b948589f781695ef79f03388671ad4711ec4da86071f5a8b1d3bef02ac700da"
+        },
+        {
+          "path": ".well-known/mcp.json",
+          "bytes": 1792,
+          "sha256": "5ce5ee6359b0ac52235133cb2bed68404c6f45ce5f515228dba4c2055a215791"
+        },
+        {
+          "path": "assets/aedi-avatar.png",
+          "bytes": 88987,
+          "sha256": "4ee0bc234a68d3e458411b07268c772f36542eb315a32859c4db6b88c668602f"
+        },
+        {
+          "path": "assets/app-icon-256.png",
+          "bytes": 42327,
+          "sha256": "391b93d31239ef1310c595a3e09fbe5dc76dd7e604e080d3e088032a20dacc50"
+        },
+        {
+          "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+          "bytes": 3512805,
+          "sha256": "717d04c733463b112d31316c30239410c888e44512b6bce9b7fc500fda46dc95"
+        },
+        {
+          "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+          "bytes": 7273686,
+          "sha256": "ddfb095d38b6bd429855dd6da22e95c752a1fcb3854f417a88e738c88f0a2361"
+        },
+        {
+          "path": "assets/favicon-32.png",
+          "bytes": 2726,
+          "sha256": "0f97d9cf13cd2e3790427743a7969e33ee53a69baaaa10342b60fa4280f48255"
+        },
+        {
+          "path": "assets/fonts/inter-latin-wght-normal.woff2",
+          "bytes": 48368,
+          "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90"
+        },
+        {
+          "path": "assets/fonts/jetbrains-mono-latin-wght-normal.woff2",
+          "bytes": 40404,
+          "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+        },
+        {
+          "path": "assets/icon-180.png",
+          "bytes": 28455,
+          "sha256": "c7ff573e12e7d8a0f168b295e577bc28ac08c5c51787124222f28492bf7b35fe"
+        },
+        {
+          "path": "assets/icon-192.png",
+          "bytes": 32137,
+          "sha256": "5df8e7b10a6e31ea40c1834292ff84d32d194037877b16daec5e13c59c602ff5"
+        },
+        {
+          "path": "assets/img/aedi-edge-node-poster.webp",
+          "bytes": 29502,
+          "sha256": "44f18008507e87a6000e78a9298fea9925cfaa5238a2cdd9741d00a51805c4c4"
+        },
+        {
+          "path": "assets/img/ionity-anim.webp",
+          "bytes": 221600,
+          "sha256": "fea9db2bcf549f249aef60e8aef7b755a1a6e83093076092261fb42cca00412a"
+        },
+        {
+          "path": "assets/img/wordmark.png",
+          "bytes": 130805,
+          "sha256": "06aab1a2da57dd0196733b1eac0251686e23afab5d7df963ed5d558ea5f127cc"
+        },
+        {
+          "path": "assets/ionity-fusion-word.png",
+          "bytes": 120511,
+          "sha256": "8ec34bfa25a9d6ea11a18c4da2b43e2b1cdcfff91b60e8ce1f7d2b675ea5ebd3"
+        },
+        {
+          "path": "assets/ionity-wordmark-blue.png",
+          "bytes": 20950,
+          "sha256": "689a379600cd571dfb22b0221258071e14e1bc20106429216aacb8c5ba086206"
+        },
+        {
+          "path": "assets/ionity-wordmark-white.png",
+          "bytes": 11386,
+          "sha256": "e561c47307f9c314f3f20dced7c26b45f6a60eba2107a7732901eda214d7a85a"
+        },
+        {
+          "path": "assets/ionity-wordmark.png",
+          "bytes": 297426,
+          "sha256": "c6c634e78fc8ce9250c731b745ffa380be1d3d0e8e101fae5ce67bde6551140b"
+        },
+        {
+          "path": "assets/official/ionity-node-mark-transparent.svg",
+          "bytes": 1186,
+          "sha256": "5f38f0e9956a9112eb5fbb9145a123a969415beb6cca1f747f2cb42827866722"
+        },
+        {
+          "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+          "bytes": 10796,
+          "sha256": "8f9b0f11ddc7e0d0051c781addb210ec42b494f659e4abb01033f2c62f531a18"
+        },
+        {
+          "path": "assets/official/ionity-wordmark-transparent-light.svg",
+          "bytes": 10788,
+          "sha256": "add84cd5c4722b412bccba9ced4bd42d79609b800f487d48fa40e1375c611452"
+        },
+        {
+          "path": "assets/og-cover.png",
+          "bytes": 69972,
+          "sha256": "7d8697b8126a6c0b7b8cb53f06d156f237f6a7a984d9a53fa63292ff87e7cfde"
+        },
+        {
+          "path": "assets/seopilot-hero-1200x630.png",
+          "bytes": 634858,
+          "sha256": "f06e2d32e8644b8cddff6da409992c63835f63a57f3846bab347be6d1faec065"
+        },
+        {
+          "path": "assets/site-app.js",
+          "bytes": 31782,
+          "sha256": "beb8fb0895fe631d6472d6c9d7bc5d2bcd21fbc16fa073831e746dc3d6a24a4a"
+        },
+        {
+          "path": "assets/video/aedi-edge-node-x870m.mp4",
+          "bytes": 498697,
+          "sha256": "0a19093a68e61e9c28d15a9b43dc6732fb902e860ab2c60b5b42ee69a5494a7b"
+        },
+        {
+          "path": "assets/video/aedi-edge-node-x870m.webm",
+          "bytes": 340816,
+          "sha256": "d18db2ad16db8c21613d1c4e9ffb3a900e39d34e2c4be9a3253c17522f82c869"
+        },
+        {
+          "path": "codex-memoria/book.pdf",
+          "bytes": 9005726,
+          "sha256": "cacb4dbfd3e27eeba77bc18e4acacbfb6fc004259a5834e85b633490c10a6534"
+        },
+        {
+          "path": "files/codex-memoria/cover-codex-ionity.jpg",
+          "bytes": 784077,
+          "sha256": "d2b98d57ec05686edbec6842c1a54126d758eaffc728074e9918e71a756b3064"
+        },
+        {
+          "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+          "bytes": 650642,
+          "sha256": "111467f706b39f4fd898d9e89c82c992abdfe41732e32a4a593452a269bdba43"
+        },
+        {
+          "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+          "bytes": 212827,
+          "sha256": "f8cf9e83fad9b5ff53b53512f2b6bfa5ed5a0135d6b196635bbcf5f7550a59b4"
+        },
+        {
+          "path": "index.html",
+          "bytes": 49342,
+          "sha256": "d09440a64e2013e54bf28a1f00f32c1aa4051636b3169d8f9138f357b0c24ea6"
+        },
+        {
+          "path": "llms-full.txt",
+          "bytes": 86574,
+          "sha256": "48b7ffa908cd9c9723f4dbea8256090683c18c0a16dce33c96b6f51681f244ac"
+        },
+        {
+          "path": "llms.txt",
+          "bytes": 44751,
+          "sha256": "2315e3a5b317aafd9e5adce8e434012c272cc4281ed27a041a06797bf6ea1d93"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 1181,
+          "sha256": "3a7a9dc2e26bacd7b3c5d2aa47f4a1f614fa0926383a1d6b8c7c95caf573e456"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 1383,
+          "sha256": "0d3c857b4de4a46536810fdb4ca425969a7c3e0070cea5e6bb2140fe97c9eebe"
+        },
+        {
+          "path": "opensearch.xml",
+          "bytes": 580,
+          "sha256": "a728c7315f03615b0943cb79d18b6d41efc8952144f120089d9b7e97f1d0a705"
+        },
+        {
+          "path": "references.pdf",
+          "bytes": 19572503,
+          "sha256": "71c213143dd6ab5e249179a48af204271f37bd03249d244f2cd12782138a2dc1"
+        },
+        {
+          "path": "sitemap.xml",
+          "bytes": 6617,
+          "sha256": "fcd07803c4c319f4165a3e779d6ddf099bd22bdd4324118eb3df88210e5f5ae6"
+        }
+      ]
+    },
+    "format": {
+      "files": 8,
+      "bytes": 306007,
+      "items": [
+        {
+          "path": "assets/favicon.png",
+          "bytes": 1838,
+          "sha256": "6d59740bc1d433d564de70a555a10a550edb6880924bfab1cdb1c9ca6bca6485"
+        },
+        {
+          "path": "assets/icon-192.png",
+          "bytes": 24284,
+          "sha256": "99f90b211d86658834451a463033c67fb58ad3b40ae8852c053cc9b433f17518"
+        },
+        {
+          "path": "assets/icon-512.png",
+          "bytes": 26372,
+          "sha256": "71c31afb418cfe43ab378f7c4caa64b1838b3b3dd6f01f968782cdb0b4687aaf"
+        },
+        {
+          "path": "index.html",
+          "bytes": 16350,
+          "sha256": "89b7d405a09b099e1a017bd1489ec6568f1f0db227558b8ef7a568c571a88217"
+        },
+        {
+          "path": "llms-full.txt",
+          "bytes": 181540,
+          "sha256": "f6ef6b3fc52b989cea9758f2b36212c33febaeddea0afc7b8c11ac0565484845"
+        },
+        {
+          "path": "llms.txt",
+          "bytes": 43804,
+          "sha256": "f1bdc3eb86e80c531024fe8980b1477a466219c08947f664c9b02dd6fbacefa9"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 468,
+          "sha256": "56973985f67f3a51418deb00a92b15a54fb6c6a0fe8edf3eb3ec2c40847984f1"
+        },
+        {
+          "path": "styles.css",
+          "bytes": 11351,
+          "sha256": "7309e1de1931b41da515dc618f36feb99fa9b17c63a9a9a7e734d12d35d0e2d7"
+        }
+      ]
+    },
+    "frontier": {
+      "files": 4,
+      "bytes": 128672,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 32168,
+          "sha256": "74715122c94bf7c9f0271dd2ad20b5b5014b9bae4c40f7ab643497741c957a8a"
+        },
+        {
+          "path": "public-hub/assets/official/ionity-node-mark-transparent.svg",
+          "bytes": 32168,
+          "sha256": "8cd7b6b864cbf7078e35d6f087a4995efc86c355a9b5b786d0a7476f871ce924"
+        },
+        {
+          "path": "public-hub/assets/official/ionity-wordmark-transparent-light.svg",
+          "bytes": 32168,
+          "sha256": "0820c84c3303b5c0872b781c831bc45f914c963cde1549a54d5d5116dd076acb"
+        },
+        {
+          "path": "public-hub/hub.css",
+          "bytes": 32168,
+          "sha256": "00d93224f5dbcda5dae95924bcb20174c1ccb9a9d86dcd8256f0ec05811c89d5"
+        }
+      ]
+    },
+    "iam": {
+      "files": 0,
+      "bytes": 0,
+      "items": []
+    },
+    "index": {
+      "files": 1,
+      "bytes": 1739651,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 1739651,
+          "sha256": "d26e3e9503c8b74a66d179ff67e90d1d2da1108123b9d733e451aa875c22d05a"
+        }
+      ]
+    },
+    "key-scan": {
+      "files": 5,
+      "bytes": 139028,
+      "items": [
+        {
+          "path": "assets/branding/apple-touch-icon.png",
+          "bytes": 26390,
+          "sha256": "dcdc09728c01a45e657d651d0b174f1a9aa2ebd6947e76e835f955d17c106dc2"
+        },
+        {
+          "path": "favicon.ico",
+          "bytes": 89252,
+          "sha256": "5b680cc39db44e8472c5ae7d17b7af6cff6427ebdba5faf4f5163b35e8d0e14e"
+        },
+        {
+          "path": "favicon.svg",
+          "bytes": 2163,
+          "sha256": "825ea4eb10035bd923c697d460530b9cc242deb994d88e94e09bdd06a64efd91"
+        },
+        {
+          "path": "index.html",
+          "bytes": 20391,
+          "sha256": "3e0a268973e819a440916f4edd7209b64f520d5eb79291a85820062ef768eef8"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 832,
+          "sha256": "409606d4f74902253855cd86b0d3f1ac0a42bcb0a10d71223b4ea5c4154404f1"
+        }
+      ]
+    },
+    "key-view": {
+      "files": 1,
+      "bytes": 20391,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 20391,
+          "sha256": "869ebbdffeeaa85d1f4347f7f28733875f2c1b0a2201a628644ef5935f61a69d"
+        }
+      ]
+    },
+    "mcp": {
+      "files": 1,
+      "bytes": 1563,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 1563,
+          "sha256": "a0ef1428d8035b488360921199d734084377d4e146fe20f905016884fab05fef"
+        }
+      ]
+    },
+    "nft": {
+      "files": 4,
+      "bytes": 224922,
+      "items": [
+        {
+          "path": "api/meta.json",
+          "bytes": 1217,
+          "sha256": "21c03906e7169fdf5f60ed42793b2d7575210c8332c3c1221d2720634eeb6021"
+        },
+        {
+          "path": "assets/ionity/ionity-favicon.svg",
+          "bytes": 1527,
+          "sha256": "f747ffafca3657109ae60816d423c580de34213816de44fece34dc86f4b06955"
+        },
+        {
+          "path": "assets/ionity/social-card.png",
+          "bytes": 119561,
+          "sha256": "e95ab328a74e438d28ede40188c8021c9b193c5d2ddee99e22849d874661d11c"
+        },
+        {
+          "path": "index.html",
+          "bytes": 102617,
+          "sha256": "3c2dcbb21be572bef19829de9e82c5172e11cf1698f44d53566a1fdbdbc00e62"
+        }
+      ]
+    },
+    "notify": {
+      "files": 8,
+      "bytes": 346301,
+      "items": [
+        {
+          "path": "assets/index-D2ZJFe9A.css",
+          "bytes": 34625,
+          "sha256": "585a25d09f1665339f6c8f0751823e533b66dc5612c238fe84810a1801ba154e"
+        },
+        {
+          "path": "assets/index-hQ4T0kR_.js",
+          "bytes": 116494,
+          "sha256": "9654ab0ac353cca15d50ac764c392d4cb996def99ca43b1817357f024285610d"
+        },
+        {
+          "path": "brand/apple-touch-icon.png",
+          "bytes": 15370,
+          "sha256": "56f2af28987dfe098666d80935b48525be334e928626c3c32dc7e48a0d19eee9"
+        },
+        {
+          "path": "brand/notify-mark.svg",
+          "bytes": 1431,
+          "sha256": "c1bc670c48180cacddfe2d3acb3e13b58f148221eab8eda6f3a1a71b40af4bf3"
+        },
+        {
+          "path": "brand/notify-og-banner.png",
+          "bytes": 121679,
+          "sha256": "0dec41dacc4e6d283074980466c7b21565953412d266314fb9c5d7dd9b308fc7"
+        },
+        {
+          "path": "favicon.ico",
+          "bytes": 51374,
+          "sha256": "ccedb5caf07ba39a7b1dad9a7dcc80608d3f22476114ee124f580a7b9bb7272f"
+        },
+        {
+          "path": "index.html",
+          "bytes": 4630,
+          "sha256": "971e89b962f724abb9d3b2849cf08568800ae4d7a3a8c848f7983a6b51039e5b"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 698,
+          "sha256": "f9cc5e6b5c3aa717d5239a29cc1cc19fb06a7426448a6c2f9523149d6e728685"
+        }
+      ]
+    },
+    "office": {
+      "files": 0,
+      "bytes": 0,
+      "items": []
+    },
+    "pdf": {
+      "files": 11,
+      "bytes": 220581,
+      "items": [
+        {
+          "path": ".well-known/agent-card.json",
+          "bytes": 3545,
+          "sha256": "70aa10c061e04482b52dbb9dd49ac3a2dcdc418282cb252729685a3036dfe4e7"
+        },
+        {
+          "path": ".well-known/ard.json",
+          "bytes": 811,
+          "sha256": "3f1731487cf1fb425041682b77cb1168f7e61d0b0d356d26f40ee96274a8df6c"
+        },
+        {
+          "path": ".well-known/mcp.json",
+          "bytes": 5663,
+          "sha256": "90f1ec014826995455e3ea25e92639b63c0637573a3b48d36f2f3bba9209d62a"
+        },
+        {
+          "path": "assets/apple-touch-icon.png",
+          "bytes": 23994,
+          "sha256": "13de0b9ed2d1d575e61aafeda137b678ab50495ad7b43bf156a40e16094c9625"
+        },
+        {
+          "path": "assets/favicon-32.png",
+          "bytes": 2230,
+          "sha256": "7384f21f28dae567e2b42c9e573dada520f068810be1c80e1017725d7b58553f"
+        },
+        {
+          "path": "assets/favicon.png",
+          "bytes": 6005,
+          "sha256": "59ead917991ff089033b4abb933ea95c51b22065fe7df84412aaa8c79f38f6fc"
+        },
+        {
+          "path": "assets/og.png",
+          "bytes": 128868,
+          "sha256": "b4e64ff315d8bc702413c717cbe4ca18d02067d907c1317973dfc2305c98d892"
+        },
+        {
+          "path": "index.html",
+          "bytes": 33585,
+          "sha256": "4070982d8e4868cd33dbc7a2b8222dea838f0c0f22bd8429f3bc614d4bcadf0b"
+        },
+        {
+          "path": "llms-full.txt",
+          "bytes": 8470,
+          "sha256": "b9bccb0e6540f6aba8cb9c09a09930bcdd215760f0cf1a3787ec560c42fcce90"
+        },
+        {
+          "path": "llms.txt",
+          "bytes": 6231,
+          "sha256": "4408f26fe6da5fc97b6d5be6ef8eeaba413430bb02298c0514d36bf0593dfcce"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 1179,
+          "sha256": "ae7e409e564cdad80826a435438897704948a424838a38ca26b9f4caae187cf5"
+        }
+      ]
+    },
+    "prep": {
+      "files": 11,
+      "bytes": 964968,
+      "items": [
+        {
+          "path": "assets/css/app.css",
+          "bytes": 102532,
+          "sha256": "75423c2fe48eb4c9c43f2283504a1496a749b70e59ce6a7fd34e0b0584228029"
+        },
+        {
+          "path": "assets/img/apple-touch-icon.png",
+          "bytes": 9836,
+          "sha256": "0b449776cce56fb696ae7b46d8180145f5a64d8fe42f417439e0abad0f94c62d"
+        },
+        {
+          "path": "assets/img/confetti.svg",
+          "bytes": 1613,
+          "sha256": "c29409923e66f8c8b379d494025c904a4a55c59368cb1bb13faa1455840db20f"
+        },
+        {
+          "path": "assets/img/favicon-32.png",
+          "bytes": 1407,
+          "sha256": "730b0a18558cd13fef9a8b702776883bb03ba75672f3577e12d2d2c7759a56d4"
+        },
+        {
+          "path": "assets/img/favicon.svg",
+          "bytes": 875,
+          "sha256": "df48e76c4253b6f9ae430d9f99072520ba5568ce91eaf3b7e7a0b487880295d0"
+        },
+        {
+          "path": "assets/img/og-image.png",
+          "bytes": 83785,
+          "sha256": "ff4990158811a476bd93b52f2707c6ebf78152cf5e9ec3bcea028d2dac88bba9"
+        },
+        {
+          "path": "assets/img/prep-mark.svg",
+          "bytes": 836,
+          "sha256": "1b99e7c7156c7971c79f1a38e3252d2dcd339327e278cf9c212d00db3e832513"
+        },
+        {
+          "path": "assets/js/app.js",
+          "bytes": 279480,
+          "sha256": "66cf8d23648aa28333cbc1a38fdbac701edad524e8fc211048a8157fe85d5f33"
+        },
+        {
+          "path": "assets/vendor/mammoth.browser.min.js",
+          "bytes": 405200,
+          "sha256": "766d130ab1feed41391ca340ac880f04452688d435d696859b9e2f5c8bbbc10e"
+        },
+        {
+          "path": "index.html",
+          "bytes": 78690,
+          "sha256": "06767649e2fbf3b5406cd4b9fb9352aaaaf4d371c267836e314e03832d8e5db9"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 714,
+          "sha256": "e4ba0301bd3822e8269ff3ee707ef01dfb757ac38cbb6046e7f40f277c753331"
+        }
+      ]
+    },
+    "sally": {
+      "files": 4,
+      "bytes": 2630889,
+      "items": [
+        {
+          "path": "assets/index-C8K959cp.css",
+          "bytes": 151544,
+          "sha256": "e2aa6d8bc073d1aade35a4481688fad79a241c058175ea1ea8bf31f2ef302ca4"
+        },
+        {
+          "path": "assets/index-DwG40zkT.js",
+          "bytes": 2118262,
+          "sha256": "192dc13ecfa9918e90de4c85170cdc0b92dc4c5a82b45ba1a6b62895f37924bb"
+        },
+        {
+          "path": "brand/official/sally-logo-official-trimmed.png",
+          "bytes": 352478,
+          "sha256": "1e1e7cbbedf88ff5b331b81524bd2be30479a0887f0d1835fa9f7d761073f6dc"
+        },
+        {
+          "path": "index.html",
+          "bytes": 8605,
+          "sha256": "bbd36c288176ebd1368338e6ed32c39748b16893aaf7608c9f14009d03ac426c"
+        }
+      ]
+    },
+    "sally-app": {
+      "files": 1,
+      "bytes": 8609,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 8609,
+          "sha256": "f07f9b6be1aab3704427c402855db0ee095e47c6d243d56bb44656b6b90acf8c"
+        }
+      ]
+    },
+    "scope": {
+      "files": 9,
+      "bytes": 3327052,
+      "items": [
+        {
+          "path": "assets/codemirror-DUSENTC6.js",
+          "bytes": 840569,
+          "sha256": "44f03b2d2bebd87ee2fa3630facae9ee50ebdc96df5d4a9de71b1f381ff16cec"
+        },
+        {
+          "path": "assets/firebase-_lfdovNW.js",
+          "bytes": 585624,
+          "sha256": "a8d79ef06d1406da484bbc6dd7f376fa620ebb02a0e2f1440ab0577d671339af"
+        },
+        {
+          "path": "assets/index-CJUY7ux7.js",
+          "bytes": 924509,
+          "sha256": "93650b13dc43ceca3a6afc64c0c37f7a0958d3bbc9bbc713052f0d4ed556fac3"
+        },
+        {
+          "path": "assets/index-DFdlA_81.css",
+          "bytes": 86935,
+          "sha256": "a1238faf9807c4be28ad12317f86812328f308a5414068609953ccee9dd3effe"
+        },
+        {
+          "path": "assets/scope-mark.svg",
+          "bytes": 1498,
+          "sha256": "24c2000b803991246d7853e1e6fcdf50fd29493261c03e1b4f9953afed886483"
+        },
+        {
+          "path": "assets/tfjs-DqUdTD2X.js",
+          "bytes": 881121,
+          "sha256": "6e933a2ae1da31286180157c6f6c255cf695759e1a28f6d2b50efd016a1b5cbf"
+        },
+        {
+          "path": "index.html",
+          "bytes": 4291,
+          "sha256": "4e9e48b22ac0a4d7cbdffbd6ed69505b977dc9bbbef65d6f72554a081f093ca3"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 573,
+          "sha256": "1ada0e107549965ea2ecdc6e00d2ba55640968753a16f09986c87947ac7cb1d8"
+        },
+        {
+          "path": "og-image.svg",
+          "bytes": 1932,
+          "sha256": "957c5d03d57c96bff366693563b0bddafe83a6afffd2b068273815ffad43506c"
+        }
+      ]
+    },
+    "scraper": {
+      "files": 2,
+      "bytes": 17898,
+      "items": [
+        {
+          "path": "assets/scraper-hook-ring.svg",
+          "bytes": 2491,
+          "sha256": "30f3cbf28caee1f265834d3b6158f0ef042acf1c6aeb07e6190873c8b18e1b73"
+        },
+        {
+          "path": "index.html",
+          "bytes": 15407,
+          "sha256": "6e14653f9b13d8df48f7f200b8f988b20aebecf253b9e6ab9555171d5c76ecf3"
+        }
+      ]
+    },
+    "seo": {
+      "files": 4,
+      "bytes": 72944,
+      "items": [
+        {
+          "path": ".well-known/mcp.json",
+          "bytes": 9913,
+          "sha256": "bc5ead893dda4195d10b7a1510a18821fe4ea2fc4ea3959b98b9853493658d2d"
+        },
+        {
+          "path": "index.html",
+          "bytes": 47699,
+          "sha256": "08cf9b08906ac0234bc32d2fb45fc7985b293f5d754b08a1089971caf590493d"
+        },
+        {
+          "path": "inject.js",
+          "bytes": 1652,
+          "sha256": "92786829174439f76952ba6fa959353c569f4b9f47cda3c1aa84f7d517c61681"
+        },
+        {
+          "path": "llms.txt",
+          "bytes": 13680,
+          "sha256": "df633925479ec3b4ae5387faa1e33076628d06cc4d2340b31cc6a4daabb03a86"
+        }
+      ]
+    },
+    "sky": {
+      "files": 1,
+      "bytes": 151,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 151,
+          "sha256": "61b9a356f90a8b1bdf9db48898fecf3c1b3cb896e6f2287efb40fef488509df7"
+        }
+      ]
+    },
+    "sso": {
+      "files": 5,
+      "bytes": 111382,
+      "items": [
+        {
+          "path": "favicon.ico",
+          "bytes": 9326,
+          "sha256": "f8659b72811f84d7c152e3101a020644269a669904c22a4720eb4cbbc787f566"
+        },
+        {
+          "path": "icons/apple-touch-icon.png",
+          "bytes": 5558,
+          "sha256": "59214ac8f8878af9dec63dd03b4e41cbb4fa246b6941a1326b4558be621edced"
+        },
+        {
+          "path": "index.html",
+          "bytes": 70541,
+          "sha256": "16dd5fe9b2d84997ce5eac3e6c17ee2c0e729378661adbed96ccc2a83c9f3e3a"
+        },
+        {
+          "path": "ionity-logo.png",
+          "bytes": 24093,
+          "sha256": "8ddc0b62d8be37149ff3291bec40c80d13ee79ae0ed16dac00ac4826e7f3fbb9"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 1864,
+          "sha256": "6007aba42a36d2d67103d38a76d4b621c097fc956bd74524be2fdf56a3602871"
+        }
+      ]
+    },
+    "survey": {
+      "files": 4,
+      "bytes": 87567,
+      "items": [
+        {
+          "path": "index.html",
+          "bytes": 32168,
+          "sha256": "1c54d8300cebb3b635282de79a78251f88422a3e3a7752a7ea117755b34e5d99"
+        },
+        {
+          "path": "public-hub/assets/official/ionity-node-mark-transparent.svg",
+          "bytes": 1208,
+          "sha256": "5cec232a0284b45da314594a60443f6b27ba3594b3aab86bdd627e316ef7b300"
+        },
+        {
+          "path": "public-hub/assets/official/ionity-wordmark-transparent-light.svg",
+          "bytes": 10798,
+          "sha256": "9bf7a6c1a99e6f67774f9e01565c5fcdc6d0daba08f248860647e1ba42c78e2c"
+        },
+        {
+          "path": "public-hub/hub.css",
+          "bytes": 43393,
+          "sha256": "b2b4f95aaf99070a3efffee6e0769ee0c6aff61e25bd6c5d2ab01357d2c00531"
+        }
+      ]
+    },
+    "text": {
+      "files": 20,
+      "bytes": 198121,
+      "items": [
+        {
+          "path": ".well-known/mcp.json",
+          "bytes": 544,
+          "sha256": "0fdedb8195f2f921837b5ade82828934c835413bd8720076c4bb497be1ca72c6"
+        },
+        {
+          "path": "SPLITZ-v0.5.ttf",
+          "bytes": 17432,
+          "sha256": "82cae8a55cd36fad1c135806d0d096022e4384a7ba21e43ce43c576159a35fff"
+        },
+        {
+          "path": "index.html",
+          "bytes": 27437,
+          "sha256": "ced0b880fd84ef4aae91ea39ecf5fcdd3d99183366fceb11a87181754d662770"
+        },
+        {
+          "path": "ionity-api.js",
+          "bytes": 5402,
+          "sha256": "64a63494086e34c8423f863c5d646c2b5b1435a2262a4c20407c3e37e063d7fc"
+        },
+        {
+          "path": "ionity-static.js",
+          "bytes": 1610,
+          "sha256": "d9adf23264f59e6f818fcebc99ce3d83335071fb57fc9fde855a482228c3a3bf"
+        },
+        {
+          "path": "ionity.mcp.json",
+          "bytes": 7730,
+          "sha256": "c2169cf310314cfc34728a25c8f10c4ec9b478c389efbc9475cefcfbf27cb0ce"
+        },
+        {
+          "path": "ionity.schema.json",
+          "bytes": 5799,
+          "sha256": "34c93bdc0b3dbd7118c3c36983ea86567ef23f3f1c18f6eeec5ed9d1c08f3ca5"
+        },
+        {
+          "path": "packs/SPLITZ-v0.5-specimen.png",
+          "bytes": 112245,
+          "sha256": "256c85127b53095ce59a24483a5d6a233d787a8c779bde0eba3283bbae6ede91"
+        },
+        {
+          "path": "splitz.css",
+          "bytes": 208,
+          "sha256": "89f22dfa2326bdc16a14c79a3b88bee5bdf4e11ae2be9625ef1b2a42f9301fe6"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-logo-primary-clean.svg",
+          "bytes": 550,
+          "sha256": "419a28a3892b09e37a347b8da6b844f5567bd0ef329db1f7db6a2271fd5765ff"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-orbit-logo.svg",
+          "bytes": 1984,
+          "sha256": "0fc4ec4932bc4e16a415c0fc8be3cb2d57a13676081f4bcb990f8c961dbfa456"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-code.svg",
+          "bytes": 1114,
+          "sha256": "66429e3f4eb56c923a4095f20600209e942567418546a3ab2fa76d24e31a7f6c"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-icon-128.png",
+          "bytes": 1080,
+          "sha256": "80819869ce16e9b4fc30dec722369b4c41334414040854f188506513c33cf491"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-icon-192.png",
+          "bytes": 1595,
+          "sha256": "ce17419984e2535a5afb7fffe6468f491403af1fb4311a8028ee637d5bd3efce"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-icon-512.png",
+          "bytes": 5250,
+          "sha256": "3dd999cb87d070664fe8c404ae5a00eff04e4acb625a023c67f5a715cb08be6b"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-icon-dark.svg",
+          "bytes": 1403,
+          "sha256": "4c04fb3dbc1830aa730741bf6ec4e8497e3390eed0f837bcffcb965e8aef85a1"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-icon.svg",
+          "bytes": 1403,
+          "sha256": "9c4103e873d0958132383b883042abbf87ce99e78067e1a2028b40c550f7444f"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-maskable-512.png",
+          "bytes": 4224,
+          "sha256": "71a1a6740c31a7fab1441557adb8e066a0087b9bc0d26c76edd4c92b729474e5"
+        },
+        {
+          "path": "unified-icon-pack/icons/ionity-splitz-phase.svg",
+          "bytes": 904,
+          "sha256": "dcff6d5573901b733f54a17b95df23ad8b1857b485e636ca3ccc64a1daf8ae7c"
+        },
+        {
+          "path": "wiki/splitz.css",
+          "bytes": 207,
+          "sha256": "b7edbc42e77c95388b97e5b85a94b4391b3462cfe66c92f59846ced2b08fe2a7"
+        }
+      ]
+    },
+    "vm-za.sally": {
+      "files": 0,
+      "bytes": 0,
+      "items": []
+    },
+    "www": {
+      "files": 18,
+      "bytes": 56800705,
+      "items": [
+        {
+          "path": "assets/img/iam/google-play-badge.png",
+          "bytes": 4904,
+          "sha256": "f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849"
+        },
+        {
+          "path": "assets/img/iam/iam-feature.png",
+          "bytes": 113346,
+          "sha256": "07ed85d3928ea54df336837713c9797e70b8a0f00b71b0b17a87a5795d9c6e7b"
+        },
+        {
+          "path": "assets/img/sally/sally-hero-1200x630.png",
+          "bytes": 525800,
+          "sha256": "022b10b7e998d0d43e9cf3d11ae64546c73d1c4cf8ec6f9fc2222180ee761f15"
+        },
+        {
+          "path": "assets/img/sally/sally-logo-mark.png",
+          "bytes": 509610,
+          "sha256": "145483eb1c2b40353df863de067cd40c5cb1ed23381949d1fe80a6a3fb3c6ab6"
+        },
+        {
+          "path": "assets/img/sally/sally-logo-sparkle.gif",
+          "bytes": 1877301,
+          "sha256": "967f317310885b96da8ae3f561e1f2beed8985e09351ab8890c9e0121970979d"
+        },
+        {
+          "path": "assets/img/software/fanzi-hero.webp",
+          "bytes": 74622,
+          "sha256": "22231a2a9a66c8d2fc9b69440bf98d06b566de8e8e9b3c27b063ccf438f66c00"
+        },
+        {
+          "path": "assets/img/software/microsoft-store-badge-dark.svg",
+          "bytes": 26424,
+          "sha256": "e7e6f8b2df6b51d5343f86000b387b176145efb0ab82e2ef1954cc04f922e21e"
+        },
+        {
+          "path": "assets/img/software/notify-hero-1200x630.png",
+          "bytes": 897392,
+          "sha256": "e06618f3a2e7b41d917bc0b702a6f5c2389246913e4a9f843a312492b6e7709e"
+        },
+        {
+          "path": "assets/img/software/programerly-hero.webp",
+          "bytes": 35290,
+          "sha256": "0b1261dc5a582861837a7677b7fd3142ad854aa328e357082a2b8bdec09a0d3e"
+        },
+        {
+          "path": "assets/js/contact-mailer.js",
+          "bytes": 3067,
+          "sha256": "f8b71b474893ed74eeaf2d9e2deab7c02f738288e8aaa396c0512ace8fb7ef41"
+        },
+        {
+          "path": "deck/card-assets/card.jpg",
+          "bytes": 183969,
+          "sha256": "967afaa050a2ef27dba0fddf67f681d26ae79a3ac171276fb5b1bc4bd8ef0432"
+        },
+        {
+          "path": "deck/card-assets/icon.png",
+          "bytes": 4709,
+          "sha256": "a54e1c16b1511c906e6107c806996c33a6896bdef12c1300e6312bd3d8a192d0"
+        },
+        {
+          "path": "deck/files/founder-johan-wilhelm-van-antwerp.pdf",
+          "bytes": 7050122,
+          "sha256": "8f4e2947cdadab55a89bf2095f175e9e713f2cf76edfbaf5e77b7f4b40d50490"
+        },
+        {
+          "path": "deck/files/ionity-global-portfolio.pdf",
+          "bytes": 3483195,
+          "sha256": "09b85bc333a2b3eaa332ffbf3ca7889c0eaf62142e84848eab6c8a87afc8f71a"
+        },
+        {
+          "path": "deck/files/ionity-short-deck.pdf",
+          "bytes": 41935129,
+          "sha256": "d7c2f54cc5ec07a6db5d4cc7535bba1731fe360b4e1ea4139bd8fdf16bd351f8"
+        },
+        {
+          "path": "index.html",
+          "bytes": 59756,
+          "sha256": "af9f44319ac2987bf2d9243687b54da0a24fe8bb1bda01c864b879122c647393"
+        },
+        {
+          "path": "seo/canonical-entity.json",
+          "bytes": 4764,
+          "sha256": "a82e60e5e77e33bd64f5b5682672902b7b0971a21a8eb926d338742061a81172"
+        },
+        {
+          "path": "seo/directories-54-manifest.json",
+          "bytes": 11305,
+          "sha256": "7f4ab8e517bc53980d32f8d6df63a04071f895fab2f9d1062c809bb9615b9880"
+        }
+      ]
+    }
+  }
+}

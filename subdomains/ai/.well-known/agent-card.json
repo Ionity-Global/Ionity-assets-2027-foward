@@ -1,0 +1,109 @@
+{
+  "name": "AEDi — Ionity Global Engineering Intake & Architecture Agent",
+  "description": "Official Native-AI technical scoping and discovery agent for Ionity Global (Pty) Ltd (Centurion, Gauteng, South Africa; independent of and unaffiliated with IONITY GmbH European EV charging).",
+  "version": "1.0.1",
+  "url": "https://ionity.co.za/",
+  "documentationUrl": "https://ionity.co.za/agents.md",
+  "provider": {
+    "organization": "Ionity Global (Pty) Ltd",
+    "url": "https://ionity.co.za/",
+    "contactEmail": "ai@ionity.today",
+    "telephone": "+27-64-699-9877",
+    "location": "Centurion, Gauteng, 0157, ZA"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://ionity.co.za/llms-full.txt",
+      "protocolBinding": "HTTPS-MARKDOWN",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://seo.ionity.co.za/api/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0.1"
+    }
+  ],
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "skills": [
+    {
+      "id": "mcp-sovereign-ai-scope",
+      "name": "Custom MCP Servers, RAG & Sovereign POPIA/GDPR Local LLMs",
+      "description": "Evaluates enterprise ERP/PostgreSQL Model Context Protocol (MCP) servers, air-gapped local AI mainframes, and POPIA Sec 72 / GDPR Art 28 compliance.",
+      "tags": [
+        "mcp",
+        "rag",
+        "popia",
+        "gdpr",
+        "sovereign-ai",
+        "agents"
+      ]
+    },
+    {
+      "id": "edge-aiot-firmware",
+      "name": "ESP32-S3, Hailo & Edge AIoT Hardware Engineering",
+      "description": "Custom PCB/KiCad layout, ESP32-S3 Wi-Fi CSI & 24GHz mmWave presence sensing, TinyML, and LiFePO4 grid-resilient industrial telemetry.",
+      "tags": [
+        "esp32-s3",
+        "aiot",
+        "hailo",
+        "firmware",
+        "kicad",
+        "tinyml"
+      ]
+    },
+    {
+      "id": "3d-scanning-spatial-mapping",
+      "name": "3D Scanning, Metrology, LiDAR & Spatial Mapping",
+      "description": "Commercial 3D scanning: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial Scan-to-BIM, drone photogrammetry and AI-ready digital twins, on-site across South Africa and internationally.",
+      "tags": [
+        "3d-scanning",
+        "metrology",
+        "reverse-engineering",
+        "scan-to-cad",
+        "lidar",
+        "scan-to-bim",
+        "digital-twins",
+        "south-africa"
+      ]
+    },
+    {
+      "id": "technical-seo-aeo-audit",
+      "name": "Evidence-First Infrastructure, Security, SEO & AEO Audits",
+      "description": "Zero-mutation SEO/AEO/GEO readiness audits, AI prompt-injection red-teaming, and Level-of-Effort (LoE) ROI verification.",
+      "tags": [
+        "seo",
+        "aeo",
+        "geo",
+        "a2a",
+        "security-audit",
+        "forensics"
+      ]
+    }
+  ],
+  "markdown": {
+    "agentGuide": "https://ionity.co.za/agents.md",
+    "directory": "https://ionity.co.za/markdown/index.md",
+    "count": 108,
+    "note": "Every indexable page has a clean Markdown mirror at /markdown/<slug>.md and declares rel=alternate type=text/markdown in HTML."
+  },
+  "mcpServers": [
+    {
+      "name": "seopilot-mcp",
+      "url": "https://seo.ionity.co.za/api/mcp",
+      "docs": "https://seo.ionity.co.za/mcp/"
+    }
+  ],
+  "updated": "2026-12-24"
+}

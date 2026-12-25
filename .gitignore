@@ -4,3 +4,12 @@ _to_delete/
 .DS_Store
 Thumbs.db
 rag/embeddings/
+
+# Local working data (crawl snapshots, terraform binary, provider schema)
+_work/
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/crash.log
+terraform/.terraform.lock.hcl.bak

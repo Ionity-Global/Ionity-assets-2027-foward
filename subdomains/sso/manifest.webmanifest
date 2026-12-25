@@ -1,0 +1,63 @@
+{
+  "id": "/",
+  "name": "Ionity SSO",
+  "short_name": "Ionity SSO",
+  "description": "Ionity Global Single Sign-On, Passkeys & Biometric Identity Gateway.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#05060b",
+  "theme_color": "#05060b",
+  "categories": ["security", "business", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan Desktop QR",
+      "short_name": "Scan QR",
+      "description": "Approve a desktop sign-in by scanning its QR code",
+      "url": "/auth/scan?source=pwa-shortcut",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Biometric Face Check",
+      "short_name": "Face Check",
+      "description": "Verify or enroll your biometric face profile",
+      "url": "/auth/face-check?source=pwa-shortcut",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Connected SSO Apps",
+      "short_name": "SSO Apps",
+      "description": "Open your connected Ionity applications",
+      "url": "/?tab=apps&source=pwa-shortcut",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

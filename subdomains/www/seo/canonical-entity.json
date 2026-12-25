@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "2026.12",
+  "legalName": "Ionity Global (Pty) Ltd",
+  "brandName": "Ionity Global",
+  "formerName": "Antwerp Designs (est. 2018)",
+  "foundingYear": 2018,
+  "founder": {
+    "name": "Johan Wilhelm van Antwerp",
+    "title": "Director & Lead Ecosystems Architect",
+    "orcid": "https://orcid.org/0009-0005-7181-0347"
+  },
+  "canonicalUrl": "https://ionity.co.za/",
+  "companionPortal": "https://www.ionity.today/",
+  "telephoneE164": "+27646999877",
+  "telephoneDisplay": "+27 64 699 9877",
+  "email": "ai@ionity.today",
+  "headquarters": {
+    "locality": "Centurion",
+    "region": "Gauteng",
+    "postalCode": "0157",
+    "countryCode": "ZA",
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg (UTC+2)",
+    "latitude": -25.8603,
+    "longitude": 28.1894
+  },
+  "disambiguation": {
+    "notAffiliatedWith": [
+      {
+        "name": "IONITY GmbH",
+        "domains": [
+          "ionity.eu",
+          "ionity.com"
+        ],
+        "industry": "European Electric Vehicle Charging"
+      }
+    ],
+    "statement": "Ionity Global (Pty) Ltd is an independent South African and international Native-AI, Edge AIoT hardware, and custom B2B software engineering company, wholly unaffiliated with IONITY GmbH."
+  },
+  "bios": {
+    "short45Words": "Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).",
+    "full105Words": "Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH."
+  },
+  "googleReviewUrl": "https://g.page/r/CaXosZijrycxEBE/review",
+  "googlePlayDeveloperUrl": "https://play.google.com/store/apps/dev?id=5533935049198668445",
+  "primaryCategories": [
+    "Artificial Intelligence Consultant",
+    "Custom Software Developer",
+    "Industrial IoT & Embedded Hardware Engineering",
+    "Cybersecurity & AI Red-Teaming",
+    "Technical SEO & Answer Engine Optimization"
+  ],
+  "spokeUrls": {
+    "mcpAndAgents": "https://ionity.co.za/services/native-ai-mcp-integration/",
+    "sovereignOfflineAi": "https://ionity.co.za/services/sovereign-offline-ai/",
+    "aiotEdgeHardware": "https://ionity.co.za/services/aiot-edge-hardware-firmware/",
+    "whatsappOnboarding": "https://ionity.co.za/services/whatsapp-ai-onboarding-automation/",
+    "customB2bCloud": "https://ionity.co.za/services/custom-b2b-software-cloud/",
+    "aiSecurityRedTeaming": "https://ionity.co.za/services/ai-security-red-teaming/",
+    "technicalSeoAeoAudits": "https://ionity.co.za/services/technical-seo-aeo-forensic-audits/",
+    "europeUkHub": "https://ionity.co.za/regions/europe-uk/",
+    "unitedStatesHub": "https://ionity.co.za/regions/united-states/",
+    "southAfricaHub": "https://ionity.co.za/regions/south-africa-africa/",
+    "softwareSuite": "https://ionity.co.za/software/",
+    "softwareComparisons": "https://ionity.co.za/software/comparisons/",
+    "aboutAndLineage": "https://ionity.co.za/about/",
+    "entityFactSheet": "https://ionity.co.za/press/"
+  },
+  "sameAs": [
+    "https://ionity.co.za/",
+    "https://www.ionity.today/",
+    "https://seo.ionity.co.za/",
+    "https://sally.ionity.co.za/",
+    "https://sso.ionity.co.za/",
+    "https://taxpilot.co.za/",
+    "https://ionity.digital/",
+    "https://ionity.fun/",
+    "https://g.page/r/CaXosZijrycxEBE/review",
+    "https://play.google.com/store/apps/dev?id=5533935049198668445",
+    "https://orcid.org/0009-0005-7181-0347",
+    "https://www.linkedin.com/in/ionity",
+    "https://www.linkedin.com/in/johanvanantwerp",
+    "https://github.com/Ionity-Global",
+    "https://github.com/Ionity-Global-Pty-Ltd",
+    "https://github.com/Antwerp-Ecosystem-Designs-Ionity",
+    "https://github.com/AntwerpDesignsIonity",
+    "https://www.youtube.com/@Ionityglobal",
+    "https://www.youtube.com/channel/UCQz2VHGFGhtdRVJU1CWGPMA",
+    "https://gravatar.com/ionity"
+  ]
+}

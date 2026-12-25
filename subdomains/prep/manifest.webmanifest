@@ -1,0 +1,15 @@
+{
+  "name": "Prep — Citation-verified legal AI by Ionity",
+  "short_name": "Prep",
+  "description": "Citation-locked South African legal research, prepared matter briefs, an encrypted Vault, drafting studio, filing guide and Self-Help document packs.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5746e3",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

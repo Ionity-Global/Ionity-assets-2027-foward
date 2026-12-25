@@ -1,0 +1,848 @@
+[
+  {
+    "subdomain": "format",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "format",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "format",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "format",
+    "path": "codex-memoria/book.pdf",
+    "same_as": "ai/codex-memoria/book.pdf",
+    "bytes": 9005726
+  },
+  {
+    "subdomain": "format",
+    "path": "files/codex-memoria/cover-codex-ionity.jpg",
+    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
+    "bytes": 784077
+  },
+  {
+    "subdomain": "format",
+    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "bytes": 650642
+  },
+  {
+    "subdomain": "format",
+    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "bytes": 212827
+  },
+  {
+    "subdomain": "format",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "format",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "index",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "index",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "index",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "index",
+    "path": "codex-memoria/book.pdf",
+    "same_as": "ai/codex-memoria/book.pdf",
+    "bytes": 9005726
+  },
+  {
+    "subdomain": "index",
+    "path": "files/codex-memoria/cover-codex-ionity.jpg",
+    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
+    "bytes": 784077
+  },
+  {
+    "subdomain": "index",
+    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "bytes": 650642
+  },
+  {
+    "subdomain": "index",
+    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "bytes": 212827
+  },
+  {
+    "subdomain": "index",
+    "path": "llms-full.txt",
+    "same_as": "format/llms-full.txt",
+    "bytes": 181540
+  },
+  {
+    "subdomain": "index",
+    "path": "llms.txt",
+    "same_as": "format/llms.txt",
+    "bytes": 43804
+  },
+  {
+    "subdomain": "key-scan",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "key-scan",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/aedi-avatar.png",
+    "same_as": "ai/assets/aedi-avatar.png",
+    "bytes": 88987
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ionity-wordmark-blue.png",
+    "same_as": "ai/assets/ionity-wordmark-blue.png",
+    "bytes": 20950
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/ionity-wordmark-white.png",
+    "same_as": "ai/assets/ionity-wordmark-white.png",
+    "bytes": 11386
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "llms-full.txt",
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "llms.txt",
+    "same_as": "ai/llms.txt",
+    "bytes": 44751
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "key-scan",
+    "path": "sitemap.xml",
+    "same_as": "ai/sitemap.xml",
+    "bytes": 6617
+  },
+  {
+    "subdomain": "key-view",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "key-view",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/aedi-avatar.png",
+    "same_as": "ai/assets/aedi-avatar.png",
+    "bytes": 88987
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/branding/apple-touch-icon.png",
+    "same_as": "key-scan/assets/branding/apple-touch-icon.png",
+    "bytes": 26390
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ionity-wordmark-blue.png",
+    "same_as": "ai/assets/ionity-wordmark-blue.png",
+    "bytes": 20950
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/ionity-wordmark-white.png",
+    "same_as": "ai/assets/ionity-wordmark-white.png",
+    "bytes": 11386
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "key-view",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "key-view",
+    "path": "favicon.ico",
+    "same_as": "key-scan/favicon.ico",
+    "bytes": 89252
+  },
+  {
+    "subdomain": "key-view",
+    "path": "favicon.svg",
+    "same_as": "key-scan/favicon.svg",
+    "bytes": 2163
+  },
+  {
+    "subdomain": "key-view",
+    "path": "llms-full.txt",
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
+  },
+  {
+    "subdomain": "key-view",
+    "path": "llms.txt",
+    "same_as": "ai/llms.txt",
+    "bytes": 44751
+  },
+  {
+    "subdomain": "key-view",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "key-view",
+    "path": "manifest.webmanifest",
+    "same_as": "key-scan/manifest.webmanifest",
+    "bytes": 832
+  },
+  {
+    "subdomain": "key-view",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  },
+  {
+    "subdomain": "key-view",
+    "path": "sitemap.xml",
+    "same_as": "ai/sitemap.xml",
+    "bytes": 6617
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/ionity/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "nft",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "nft",
+    "path": "codex-memoria/book.pdf",
+    "same_as": "ai/codex-memoria/book.pdf",
+    "bytes": 9005726
+  },
+  {
+    "subdomain": "nft",
+    "path": "files/codex-memoria/cover-codex-ionity.jpg",
+    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
+    "bytes": 784077
+  },
+  {
+    "subdomain": "nft",
+    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "bytes": 650642
+  },
+  {
+    "subdomain": "nft",
+    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "bytes": 212827
+  },
+  {
+    "subdomain": "nft",
+    "path": "llms-full.txt",
+    "same_as": "format/llms-full.txt",
+    "bytes": 181540
+  },
+  {
+    "subdomain": "nft",
+    "path": "llms.txt",
+    "same_as": "format/llms.txt",
+    "bytes": 43804
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/aedi-avatar.png",
+    "same_as": "ai/assets/aedi-avatar.png",
+    "bytes": 88987
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/img/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ionity-wordmark-blue.png",
+    "same_as": "ai/assets/ionity-wordmark-blue.png",
+    "bytes": 20950
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/ionity-wordmark-white.png",
+    "same_as": "ai/assets/ionity-wordmark-white.png",
+    "bytes": 11386
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "pdf",
+    "path": "assets/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "pdf",
+    "path": "codex-memoria/book.pdf",
+    "same_as": "ai/codex-memoria/book.pdf",
+    "bytes": 9005726
+  },
+  {
+    "subdomain": "pdf",
+    "path": "files/codex-memoria/cover-codex-ionity.jpg",
+    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
+    "bytes": 784077
+  },
+  {
+    "subdomain": "pdf",
+    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "bytes": 650642
+  },
+  {
+    "subdomain": "pdf",
+    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "bytes": 212827
+  },
+  {
+    "subdomain": "pdf",
+    "path": "sitemap.xml",
+    "same_as": "ai/sitemap.xml",
+    "bytes": 6617
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/ionity-wordmark-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "prep",
+    "path": "assets/img/ionity-wordmark-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "assets/index-C8K959cp.css",
+    "same_as": "sally/assets/index-C8K959cp.css",
+    "bytes": 151544
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "assets/index-DwG40zkT.js",
+    "same_as": "sally/assets/index-DwG40zkT.js",
+    "bytes": 2118262
+  },
+  {
+    "subdomain": "sally-app",
+    "path": "brand/official/sally-logo-official-trimmed.png",
+    "same_as": "sally/brand/official/sally-logo-official-trimmed.png",
+    "bytes": 352478
+  },
+  {
+    "subdomain": "scope",
+    "path": "favicon.svg",
+    "same_as": "scope/assets/scope-mark.svg",
+    "bytes": 1498
+  },
+  {
+    "subdomain": "scraper",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "scraper",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/aedi-avatar.png",
+    "same_as": "ai/assets/aedi-avatar.png",
+    "bytes": 88987
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ionity-wordmark-blue.png",
+    "same_as": "ai/assets/ionity-wordmark-blue.png",
+    "bytes": 20950
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/ionity-wordmark-white.png",
+    "same_as": "ai/assets/ionity-wordmark-white.png",
+    "bytes": 11386
+  },
+  {
+    "subdomain": "seo",
+    "path": "assets/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "seo",
+    "path": "sitemap.xml",
+    "same_as": "ai/sitemap.xml",
+    "bytes": 6617
+  },
+  {
+    "subdomain": "sso",
+    "path": "favicon.svg",
+    "same_as": "nft/assets/ionity/ionity-favicon.svg",
+    "bytes": 1527
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/official/ionity-favicon.svg",
+    "same_as": "nft/assets/ionity/ionity-favicon.svg",
+    "bytes": 1527
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/official/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/official/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "text",
+    "path": "assets/official/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "text",
+    "path": "codex-memoria/book.pdf",
+    "same_as": "ai/codex-memoria/book.pdf",
+    "bytes": 9005726
+  },
+  {
+    "subdomain": "text",
+    "path": "files/codex-memoria/cover-codex-ionity.jpg",
+    "same_as": "ai/files/codex-memoria/cover-codex-ionity.jpg",
+    "bytes": 784077
+  },
+  {
+    "subdomain": "text",
+    "path": "files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "same_as": "ai/files/codex-memoria/plate-04-ionity-fusion.jpg",
+    "bytes": 650642
+  },
+  {
+    "subdomain": "text",
+    "path": "files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "same_as": "ai/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+    "bytes": 212827
+  },
+  {
+    "subdomain": "text",
+    "path": "llms-full.txt",
+    "same_as": "format/llms-full.txt",
+    "bytes": 181540
+  },
+  {
+    "subdomain": "text",
+    "path": "llms.txt",
+    "same_as": "format/llms.txt",
+    "bytes": 43804
+  },
+  {
+    "subdomain": "text",
+    "path": "packs/SPLITZ-v0.5.ttf",
+    "same_as": "text/SPLITZ-v0.5.ttf",
+    "bytes": 17432
+  },
+  {
+    "subdomain": "text",
+    "path": "unified-icon-pack/icons/ionity-favicon.svg",
+    "same_as": "nft/assets/ionity/ionity-favicon.svg",
+    "bytes": 1527
+  },
+  {
+    "subdomain": "text",
+    "path": "unified-icon-pack/icons/ionity-node-mark-transparent.svg",
+    "same_as": "ai/assets/official/ionity-node-mark-transparent.svg",
+    "bytes": 1186
+  },
+  {
+    "subdomain": "text",
+    "path": "unified-icon-pack/icons/ionity-wordmark-transparent-dark.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-dark.svg",
+    "bytes": 10796
+  },
+  {
+    "subdomain": "text",
+    "path": "unified-icon-pack/icons/ionity-wordmark-transparent-light.svg",
+    "same_as": "ai/assets/official/ionity-wordmark-transparent-light.svg",
+    "bytes": 10788
+  },
+  {
+    "subdomain": "www",
+    "path": ".well-known/agent-card.json",
+    "same_as": "ai/.well-known/agent-card.json",
+    "bytes": 3508
+  },
+  {
+    "subdomain": "www",
+    "path": ".well-known/mcp.json",
+    "same_as": "ai/.well-known/mcp.json",
+    "bytes": 1792
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/docs/ionity-global-portfolio-v7.pdf",
+    "same_as": "ai/assets/docs/ionity-global-portfolio-v7.pdf",
+    "bytes": 3512805
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "same_as": "ai/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf",
+    "bytes": 7273686
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/aedi-edge-node-poster.webp",
+    "same_as": "ai/assets/img/aedi-edge-node-poster.webp",
+    "bytes": 29502
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/ionity-anim.webp",
+    "same_as": "ai/assets/img/ionity-anim.webp",
+    "bytes": 221600
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/software/pdfpilot-hero-1200x630.png",
+    "same_as": "pdf/assets/og.png",
+    "bytes": 128868
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/software/seopilot-hero-1200x630.png",
+    "same_as": "ai/assets/seopilot-hero-1200x630.png",
+    "bytes": 634858
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/img/wordmark.png",
+    "same_as": "ai/assets/img/wordmark.png",
+    "bytes": 130805
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/index-C8K959cp.css",
+    "same_as": "sally/assets/index-C8K959cp.css",
+    "bytes": 151544
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/index-DwG40zkT.js",
+    "same_as": "sally/assets/index-DwG40zkT.js",
+    "bytes": 2118262
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/video/aedi-edge-node-x870m.mp4",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.mp4",
+    "bytes": 498697
+  },
+  {
+    "subdomain": "www",
+    "path": "assets/video/aedi-edge-node-x870m.webm",
+    "same_as": "ai/assets/video/aedi-edge-node-x870m.webm",
+    "bytes": 340816
+  },
+  {
+    "subdomain": "www",
+    "path": "brand/official/sally-logo-official-trimmed.png",
+    "same_as": "sally/brand/official/sally-logo-official-trimmed.png",
+    "bytes": 352478
+  },
+  {
+    "subdomain": "www",
+    "path": "llms-full.txt",
+    "same_as": "ai/llms-full.txt",
+    "bytes": 86574
+  },
+  {
+    "subdomain": "www",
+    "path": "llms.txt",
+    "same_as": "ai/llms.txt",
+    "bytes": 44751
+  },
+  {
+    "subdomain": "www",
+    "path": "manifest.json",
+    "same_as": "ai/manifest.json",
+    "bytes": 1181
+  },
+  {
+    "subdomain": "www",
+    "path": "opensearch.xml",
+    "same_as": "ai/opensearch.xml",
+    "bytes": 580
+  }
+]

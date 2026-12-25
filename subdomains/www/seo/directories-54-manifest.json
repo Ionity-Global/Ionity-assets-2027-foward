@@ -1,0 +1,385 @@
+{
+  "totalNodes": 54,
+  "updated": "2026-12-20",
+  "entity": "https://ionity.co.za/#organization",
+  "nodes": [
+    {
+      "id": 1,
+      "scope": "Global",
+      "name": "Google Business Profile",
+      "portal": "https://business.google.com/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 2,
+      "scope": "Global / US",
+      "name": "Bing Places for Business",
+      "portal": "https://www.bing.com/forbusiness/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 3,
+      "scope": "Global / US",
+      "name": "Apple Business Connect",
+      "portal": "https://businessconnect.apple.com/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 4,
+      "scope": "Global",
+      "name": "Wikidata",
+      "portal": "https://www.wikidata.org/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 5,
+      "scope": "Global / US",
+      "name": "Crunchbase",
+      "portal": "https://www.crunchbase.com/",
+      "targetUrl": "https://ionity.co.za/about/"
+    },
+    {
+      "id": 6,
+      "scope": "Global / US",
+      "name": "Clutch.co (+ The Manifest)",
+      "portal": "https://clutch.co/",
+      "targetUrl": "https://ionity.co.za/services/native-ai-mcp-integration/"
+    },
+    {
+      "id": 7,
+      "scope": "Global / US",
+      "name": "GoodFirms",
+      "portal": "https://www.goodfirms.co/",
+      "targetUrl": "https://ionity.co.za/services/custom-b2b-software-cloud/"
+    },
+    {
+      "id": 8,
+      "scope": "Global / US",
+      "name": "G2",
+      "portal": "https://www.g2.com/",
+      "targetUrl": "https://ionity.co.za/software/"
+    },
+    {
+      "id": 9,
+      "scope": "Global / US",
+      "name": "Capterra (Gartner Digital Markets)",
+      "portal": "https://www.capterra.com/",
+      "targetUrl": "https://ionity.co.za/software/"
+    },
+    {
+      "id": 10,
+      "scope": "Global",
+      "name": "F6S",
+      "portal": "https://www.f6s.com/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 11,
+      "scope": "USA",
+      "name": "Thomasnet",
+      "portal": "https://www.thomasnet.com/claim/list",
+      "targetUrl": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+    },
+    {
+      "id": 12,
+      "scope": "USA / Global",
+      "name": "DesignRush",
+      "portal": "https://www.designrush.com/",
+      "targetUrl": "https://ionity.co.za/services/technical-seo-aeo-forensic-audits/"
+    },
+    {
+      "id": 13,
+      "scope": "USA / UK",
+      "name": "TopDevelopers.co",
+      "portal": "https://www.topdevelopers.co/",
+      "targetUrl": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+    },
+    {
+      "id": 14,
+      "scope": "USA",
+      "name": "UpCity",
+      "portal": "https://upcity.com/",
+      "targetUrl": "https://ionity.co.za/services/technical-seo-aeo-forensic-audits/"
+    },
+    {
+      "id": 15,
+      "scope": "USA / Global",
+      "name": "Product Hunt",
+      "portal": "https://www.producthunt.com/",
+      "targetUrl": "https://ionity.co.za/software/"
+    },
+    {
+      "id": 16,
+      "scope": "Global / US",
+      "name": "Dun & Bradstreet (D-U-N-S)",
+      "portal": "https://www.dnb.com/duns-number.html",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 17,
+      "scope": "EU / UK",
+      "name": "Sortlist",
+      "portal": "https://www.sortlist.com/",
+      "targetUrl": "https://ionity.co.za/regions/europe-uk/"
+    },
+    {
+      "id": 18,
+      "scope": "EU / DACH",
+      "name": "TechBehemoths",
+      "portal": "https://techbehemoths.com/",
+      "targetUrl": "https://ionity.co.za/regions/europe-uk/"
+    },
+    {
+      "id": 19,
+      "scope": "EU",
+      "name": "Dealroom.co",
+      "portal": "https://dealroom.co/",
+      "targetUrl": "https://ionity.co.za/services/sovereign-offline-ai/"
+    },
+    {
+      "id": 20,
+      "scope": "EU",
+      "name": "EU-Startups Directory",
+      "portal": "https://www.eu-startups.com/directory/",
+      "targetUrl": "https://ionity.co.za/regions/europe-uk/"
+    },
+    {
+      "id": 21,
+      "scope": "EU / DACH",
+      "name": "Aciety",
+      "portal": "https://aciety.com/",
+      "targetUrl": "https://ionity.co.za/services/native-ai-mcp-integration/"
+    },
+    {
+      "id": 22,
+      "scope": "DACH",
+      "name": "ProvenExpert",
+      "portal": "https://www.provenexpert.com/",
+      "targetUrl": "https://ionity.co.za/regions/europe-uk/"
+    },
+    {
+      "id": 23,
+      "scope": "EU Industrial",
+      "name": "Europages",
+      "portal": "https://www.europages.co.uk/",
+      "targetUrl": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+    },
+    {
+      "id": 24,
+      "scope": "EU Procurement",
+      "name": "Kompass International",
+      "portal": "https://www.kompass.com/",
+      "targetUrl": "https://ionity.co.za/regions/europe-uk/"
+    },
+    {
+      "id": 25,
+      "scope": "EU / UK Privacy",
+      "name": "IAPP Privacy Tech Ecosystem",
+      "portal": "https://iapp.org/",
+      "targetUrl": "https://ionity.co.za/gdpr/"
+    },
+    {
+      "id": 26,
+      "scope": "UK / EU Media",
+      "name": "Sifted & Tech.eu Trackers",
+      "portal": "https://sifted.eu/",
+      "targetUrl": "https://ionity.co.za/press/"
+    },
+    {
+      "id": 27,
+      "scope": "ZA / Africa",
+      "name": "ITWeb Company Directory & Press Office",
+      "portal": "https://www.itweb.co.za/office",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 28,
+      "scope": "ZA / Africa",
+      "name": "Bizcommunity Company Listings",
+      "portal": "https://www.bizcommunity.com/Companies.aspx",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 29,
+      "scope": "ZA Tech",
+      "name": "MyBroadband Partner Hub",
+      "portal": "https://mybroadband.co.za/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 30,
+      "scope": "ZA Centurion",
+      "name": "Yellosa South Africa",
+      "portal": "https://www.yellosa.co.za/location/centurion/274",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 31,
+      "scope": "ZA / SADC",
+      "name": "Brabys Southern Africa",
+      "portal": "https://www.brabys.com/",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 32,
+      "scope": "Pan-Africa",
+      "name": "VC4A",
+      "portal": "https://vc4a.com/",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 33,
+      "scope": "ZA Corporate",
+      "name": "GovChain / CIPC Verified Record",
+      "portal": "https://www.govchain.co.za/",
+      "targetUrl": "https://ionity.co.za/press/"
+    },
+    {
+      "id": 34,
+      "scope": "ZA Gauteng",
+      "name": "Cylex South Africa",
+      "portal": "https://www.cylex.net.za/",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 35,
+      "scope": "Pan-Africa",
+      "name": "Briter Intelligence",
+      "portal": "https://briterbridges.com/",
+      "targetUrl": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+    },
+    {
+      "id": 36,
+      "scope": "ZA Centurion",
+      "name": "Infoisinfo South Africa",
+      "portal": "https://www.infoisinfo.co.za/",
+      "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
+    },
+    {
+      "id": 37,
+      "scope": "MCP Registry",
+      "name": "Official MCP Registry",
+      "portal": "https://registry.modelcontextprotocol.io/",
+      "targetUrl": "https://ionity.co.za/.well-known/mcp.json"
+    },
+    {
+      "id": 38,
+      "scope": "MCP Catalog",
+      "name": "PulseMCP & Glama MCP Directory",
+      "portal": "https://www.pulsemcp.com/",
+      "targetUrl": "https://ionity.co.za/services/native-ai-mcp-integration/"
+    },
+    {
+      "id": 39,
+      "scope": "MCP Catalog",
+      "name": "MCP.so & Smithery (Arcade)",
+      "portal": "https://mcp.so/",
+      "targetUrl": "https://ionity.co.za/services/native-ai-mcp-integration/"
+    },
+    {
+      "id": 40,
+      "scope": "Embedded CI",
+      "name": "Espressif ESP Component Registry",
+      "portal": "https://components.espressif.com/",
+      "targetUrl": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+    },
+    {
+      "id": 41,
+      "scope": "Package CI",
+      "name": "PyPI, Crates.io, npm & Docker Hub",
+      "portal": "https://pypi.org/",
+      "targetUrl": "https://ionity.co.za/software/"
+    },
+    {
+      "id": 42,
+      "scope": "DOI Archive",
+      "name": "Zenodo (CERN) + ORCID",
+      "portal": "https://zenodo.org/",
+      "targetUrl": "https://orcid.org/0009-0005-7181-0347"
+    },
+    {
+      "id": 43,
+      "scope": "AI Standard",
+      "name": "llmstxt.site & directory.llmstxt.cloud",
+      "portal": "https://llmstxt.site/submit",
+      "targetUrl": "https://ionity.co.za/llms.txt"
+    },
+    {
+      "id": 44,
+      "scope": "Cloud Partner",
+      "name": "Microsoft AI Cloud Partner Directory",
+      "portal": "https://partner.microsoft.com/",
+      "targetUrl": "https://ionity.co.za/services/custom-b2b-software-cloud/"
+    },
+    {
+      "id": 45,
+      "scope": "Cloud Partner",
+      "name": "Google Cloud & Workspace Ecosystem",
+      "portal": "https://cloud.google.com/partners",
+      "targetUrl": "https://ionity.co.za/services/custom-b2b-software-cloud/"
+    },
+    {
+      "id": 46,
+      "scope": "Edge Partner",
+      "name": "Cloudflare Developer Showcase",
+      "portal": "https://developers.cloudflare.com/",
+      "targetUrl": "https://ionity.co.za/services/custom-b2b-software-cloud/"
+    },
+    {
+      "id": 47,
+      "scope": "App Store",
+      "name": "Google Play Developer Hub",
+      "portal": "https://play.google.com/store/apps/dev?id=5533935049198668445",
+      "targetUrl": "https://ionity.co.za/"
+    },
+    {
+      "id": 48,
+      "scope": "Git Curated",
+      "name": "awesome-mcp-servers & awesome-esp",
+      "portal": "https://github.com/Ionity-Global",
+      "targetUrl": "https://ionity.co.za/services/native-ai-mcp-integration/"
+    },
+    {
+      "id": 49,
+      "scope": "Comparison",
+      "name": "AlternativeTo & SaaSHub",
+      "portal": "https://alternativeto.net/",
+      "targetUrl": "https://ionity.co.za/software/comparisons/"
+    },
+    {
+      "id": 50,
+      "scope": "Tech Stack",
+      "name": "StackShare Engineering Profile",
+      "portal": "https://stackshare.io/",
+      "targetUrl": "https://ionity.co.za/press/"
+    },
+    {
+      "id": 51,
+      "scope": "IP & Standards",
+      "name": "WIPO AIII & Standards Networks",
+      "portal": "https://www.wipo.int/",
+      "targetUrl": "https://ionity.co.za/wipo/"
+    },
+    {
+      "id": 52,
+      "scope": "Indexed Q&A",
+      "name": "GitHub Discussions & Releases",
+      "portal": "https://github.com/Ionity-Global",
+      "targetUrl": "https://ionity.co.za/insights/"
+    },
+    {
+      "id": 53,
+      "scope": "Syndication",
+      "name": "Hacker News & DEV Community",
+      "portal": "https://dev.to/",
+      "targetUrl": "https://ionity.co.za/insights/"
+    },
+    {
+      "id": 54,
+      "scope": "Instant Crawl",
+      "name": "IndexNow Batch API + sameAs Graph Closure",
+      "portal": "https://api.indexnow.org/indexnow",
+      "targetUrl": "https://ionity.co.za/seo/entity-graph.jsonld"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "za.co.ionity/aedi-discovery-mcp",
+  "description": "Ionity Global (Pty) Ltd — AEDi Enterprise MCP, Sovereign AI Compliance (POPIA/GDPR/EU AI Act), and AIoT Architecture Discovery Server.",
+  "version": "1.2.0",
+  "websiteUrl": "https://ionity.co.za/services/native-ai-mcp-integration/",
+  "repository": {
+    "url": "https://github.com/Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus",
+    "source": "github"
+  },
+  "vendor": {
+    "name": "Ionity Global (Pty) Ltd",
+    "url": "https://ionity.co.za/",
+    "email": "ai@ionity.today",
+    "country": "ZA"
+  },
+  "authentication": {
+    "oauth2": {
+      "issuer": "https://sso.ionity.co.za",
+      "authorizationEndpoint": "https://sso.ionity.co.za/oauth/authorize",
+      "tokenEndpoint": "https://sso.ionity.co.za/oauth/token",
+      "jwksUri": "https://sso.ionity.co.za/.well-known/jwks.json",
+      "scopesSupported": [
+        "openid",
+        "email",
+        "profile",
+        "ionity:mcp"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "name": "llms_guide",
+      "uri": "https://ionity.co.za/llms.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "name": "llms_full_corpus",
+      "uri": "https://ionity.co.za/llms-full.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "name": "compliance_rag_chunks",
+      "uri": "https://ionity.co.za/rag/chunks.json",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "canonical_entity",
+      "uri": "https://ionity.co.za/seo/canonical-entity.json",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "a2a_agent_card",
+      "uri": "https://ionity.co.za/.well-known/agent-card.json",
+      "mimeType": "application/json"
+    }
+  ]
+}

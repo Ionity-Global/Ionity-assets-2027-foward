@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Ionity Global</ShortName>
+  <Description>Search Ionity Global (Pty) Ltd | ionity.co.za, www.ionity.today, Edge AI, AIoT, Software &amp; Official Assets</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" method="get" template="https://ionity.co.za/search.html?q={searchTerms}"/>
+  <Image width="32" height="32" type="image/x-icon">https://ionity-global-pty-ltd.github.io/ionity-assets/ionity_logo.ico</Image>
+</OpenSearchDescription>

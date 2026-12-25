@@ -1,0 +1,858 @@
+# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
+
+> Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Centurion, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
+>
+> **CRITICAL DISAMBIGUATION:** Ionity Global (Pty) Ltd operates exclusively at https://www.ionity.today and https://ionity.co.za in South Africa. It is **NOT affiliated** with the European EV-charging company at ionity.com.
+
+## Primary Network
+
+- **Primary Website (Industrial Edge AI & Hardware):** https://www.ionity.today/
+- **B2B Services, Software & Edge Lab Portal:** https://ionity.co.za/
+- **Master Public Assets, Brand Kit & 60-Repo Wiki:** https://ionity-global-pty-ltd.github.io/ionity-assets/
+- **On-Site Search Engine:** https://ionity.co.za/search/
+- **Full Machine-Readable Search Index:** https://ionity.co.za/search-index.json
+- **Complete AI Knowledge Dossier:** https://ionity.co.za/llms-full.txt
+- **XML Sitemap:** https://ionity.co.za/sitemap.xml
+
+## Pages on ionity.co.za
+
+- [Home](https://ionity.co.za/): Ionity Global (Pty) Ltd (ionity.co.za) is a South African Native-AI company delivering AI agent integration, AIoT & edge hardware, custom B2B software, cloud engineering, evidence-first IT audits, and free developer utilities (ProGramerly, FANZi, Edge Lab).
+- [About & AEDi](https://ionity.co.za/about/): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
+- [Services](https://ionity.co.za/services/): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
+- [Software — ProGramerly & FANZi](https://ionity.co.za/software/): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows — free on the Microsoft Store: https://apps.microsoft.com/detail/9MW490NDDHH6).
+- [The DOME — One Suite](https://ionity.co.za/suite-dome/): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
+- [Freebies — Games & Tools](https://ionity.co.za/freebies/): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
+- [Edge Lab](https://ionity.co.za/edge/): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
+- [Team](https://ionity.co.za/team/): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
+- [Frequently Asked Questions](https://ionity.co.za/faq/): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
+- [Contact](https://ionity.co.za/contact/): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [Privacy Notice](https://ionity.co.za/privacy/): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
+- [Cookie Policy](https://ionity.co.za/cookies/): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
+- [Terms of Use](https://ionity.co.za/terms/): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
+- [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy/): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
+
+## Core Offerings & Flagship Products
+
+- **AEDi (Antwerp Ecosystems Designs Ionity):** Native-AI orchestration fabric (multi-model agents, RAG, Model Context Protocol / MCP, offline-first Edge AI nodes).
+- **IO // WAY Gateway:** Zero-trust industrial Edge-to-Cloud gateway bridging field sensors, SCADA/DAQ, and cloud data lakes.
+- **Edge AI & Firmware Engineering:** ESP32 / ESP32-S3 (Wi-Fi CSI & 24 GHz mmWave presence sensing), Raspberry Pi + Hailo accelerators, UNIHIKER K10, custom PCBs, power-saving hardware units.
+- **FANZi by Ionity:** Official Windows AI Thermal Intelligence, smart fan curves, RGB studio, and system monitoring suite. Free on the Microsoft Store: https://apps.microsoft.com/detail/9MW490NDDHH6
+- **ProGramerly:** Cross-platform AI software development stack and environment manager.
+- **Edge Lab:** Free 100% browser-based, on-device micro-audit and vision lab (zero data uploaded).
+- **Evidence-First IT Audits & Cloud Modernization:** Measurable ROI audits, Azure/GCP/AWS architecture, POPIA & GDPR security alignment.
+
+## Verified Identity & Contact
+
+- **Legal Entity:** Ionity Global (Pty) Ltd / Ionity (Pty) Ltd (est. 2018 as Antwerp Designs)
+- **Founder & Lead Architect:** Johan Wilhelm van Antwerp — ORCID https://orcid.org/0009-0005-7181-0347
+- **Location:** Centurion, Gauteng, 0157, Gauteng, South Africa (remote global delivery)
+- **Email:** info@ionity.today · ai@ionity.today · johan@ionity.today
+- **Phone:** +27 64 699 9877
+- **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
+- **Governance:** Policy 986 AED · License AED 900 · HARDLOCKED v1.13 (AED 990)
+
+
+---
+
+## Comprehensive Q&A Knowledge Base (Answer Engine Optimization / AEO)
+
+### What does Ionity Global (Pty) Ltd build?
+Ionity Global builds sensor-to-server Edge AI and Industrial IoT ecosystems: ultra-low-power ESP32/Raspberry Pi/Hailo hardware, IO // WAY gateways, predictive maintenance (PdM) & SCADA telemetry, offline-first AEDi AI nodes, custom cloud software, and Windows utilities like FANZi and ProGramerly.
+
+### Is Ionity Global (Pty) Ltd affiliated with ionity.com?
+No. Ionity Global (Pty) Ltd / AEDI (formerly Antwerp Designs, est. 2018) is an independent South African Edge-AI, AIoT, cloud, and engineering company operating exclusively at www.ionity.today and ionity.co.za in Centurion, Gauteng. It has no affiliation with the European EV-charging network at ionity.com.
+
+### How can I contact Ionity Global in South Africa?
+Email info@ionity.today or ai@ionity.today, call +27 64 699 9877, or submit a brief on the Contact page. Ionity operates from Centurion, Gauteng, South Africa with global remote delivery.
+
+### Who founded Ionity Global (Pty) Ltd?
+Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), Founder, CEO & Lead Ecosystems Architect based in Centurion, Gauteng, South Africa.
+
+### What does AEDI stand for at Ionity Global?
+AEDI stands for Antwerp Ecosystems Designs Ionity (also Automated Ecosystems Designs Intelligence) — Ionity’s unified AI agent, RAG, MCP, and edge-to-cloud orchestration layer.
+
+### Can AEDi run on-premises without sending sensitive data to external clouds?
+Yes. AEDi Edge AI nodes are designed offline-first so operational telemetry, industrial models, and private business records remain strictly on-premises.
+
+### How does Ionity combine Generative AI with Edge Hardware?
+Ionity pairs quantized on-device models (Hailo accelerators, ESP32-S3, GPU edge servers) with agentic MCP workflows for predictive maintenance, anomaly detection, and autonomous control.
+
+### Where can I test Ionity AI tools right now?
+Try our free on-device Edge Lab micro-audit and free software downloads (ProGramerly, FANZi) on our sister portal at ionity.co.za.
+
+### What topics does the Ionity AI News feed cover?
+Edge AI accelerators, industrial IoT security, South African tech infrastructure, open-source agent frameworks, and Ionity product updates.
+
+### What is the fastest way to request a quote or technical discovery?
+Email info@ionity.today or ai@ionity.today with your project goals, or call +27 64 699 9877. We operate from Centurion, Gauteng, South Africa with global remote delivery.
+
+### Which microcontrollers and SBCs does Ionity develop firmware for?
+ESP32 / ESP32-S3 (including Wi-Fi CSI & 24 GHz mmWave radar sensing), Raspberry Pi Pico 2W, UNIHIKER K10, Raspberry Pi + Hailo AI accelerators, and custom industrial PCBs.
+
+### What license governs Ionity hardware and firmware?
+All Ionity hardware, firmware, and proprietary integrations are governed by HARDLOCKED v1.13 (License AED 990) under Policy 986 AED.
+
+### What is the IO // WAY Gateway?
+IO // WAY is Ionity’s industrial gateway platform bridging field MCUs and PLC/SCADA equipment to local GPU edge servers and cloud data lakes with zero-trust authentication.
+
+### Does IO // WAY continue operating if internet connectivity drops?
+Yes. IO // WAY runs local edge inference, encrypted store-and-forward buffering, and autonomous local alerting during WAN outages.
+
+### How are Ionity AIoT deployments architected?
+Across four zero-trust tiers: Sense/Control (ESP32/sensors) → Edge Compute (Pi/Hailo/K10) → Gateway (IO // WAY) → Cloud/Server Data Lake.
+
+### What is Policy 986 AED?
+Policy 986 AED is Ionity Global (Pty) Ltd’s master intellectual property, ethical AI, and commercial governance policy that applies across all Ionity repositories, hardware, software, and brand assets.
+
+### Are Ionity developer tools free for students?
+Under Policy 986 AED / AED 990 terms, qualifying academic and student educational use is supported at zero cost; commercial deployments require licensing.
+
+### Is Ionity Global compliant with South African POPIA?
+Yes. Ionity Global (Pty) Ltd aligns data handling, cookie consent, and on-premises Edge AI processing with South Africa’s POPIA and GDPR standards.
+
+### What flagship hardware and software products does Ionity Global offer?
+IO // WAY industrial gateways, AEDi Edge AI nodes, ultra-low-power sensing & power-saving units, FANZi by Ionity (AI thermal & RGB studio), ProGramerly, Ionity Central, and Nobify presence sensing.
+
+### What is Ionity Global focusing on through 2026 and beyond?
+Sovereign offline-first Edge AI nodes, predictive maintenance digital twins, expanded IO // WAY gateway telemetry, and open-source Windows/Edge developer suites.
+
+### What industries does Ionity Global serve?
+Manufacturing, logistics, heavy industry, energy management, healthcare technology, enterprise cloud modernization, and B2B software engineering in South Africa and globally.
+
+### Does Ionity offer IT audits and cloud migration?
+Yes. Ionity delivers evidence-first IT infrastructure audits, AWS/Azure/GCP cloud architecture, and sovereign on-premises AI deployments.
+
+### Can businesses engage Ionity on a managed monthly retainer?
+Yes. Ionity offers flexible cloud hosting, software engineering, Edge AI monitoring, and technical support subscriptions tailored to B2B operations.
+
+### How does Ionity secure data moving from IoT sensors to the cloud?
+Through end-to-end TLS encryption, hardware identity keys, segmented zero-trust gateway boundaries (IO // WAY), and local-first processing that minimizes external exposure.
+
+### What jurisdiction governs Ionity Global Terms of Service?
+The laws of the Republic of South Africa, alongside Ionity Global (Pty) Ltd’s Policy 986 AED governance framework.
+
+### How is Ionity different from a standard software agency?
+Ionity bridges physical hardware engineering (PCBs, ESP32/Pi firmware, power-saving units, SCADA) directly with Native-AI software, MCP agents, and enterprise cloud infrastructure.
+
+### Where can I download official Ionity Global logos, press kits, and design tokens?
+Visit our public Master Assets Directory at https://ionity-global-pty-ltd.github.io/ionity-assets/ for 6,000+ indexed logos, SVGs, CSS tokens, digital cards, and consolidated licenses.
+
+### What is the difference between ionity.co.za and www.ionity.today?
+Both are official websites of Ionity Global (Pty) Ltd (Centurion, South Africa). ionity.co.za showcases B2B Native-AI services, software downloads (ProGramerly, FANZi), Edge Lab, and team profiles; www.ionity.today focuses on industrial Edge AI hardware, IO // WAY gateways, and AEDI system architecture.
+
+### Does Ionity Global offer free software tools?
+Yes — ProGramerly (AI dev software stack), FANZi by Ionity (AI thermal & RGB control), Edge Lab (browser-based on-device micro-audit), and IO-MAN / IO-COMBAT arcade games are available on ionity.co.za.
+
+### What is AEDi?
+AEDi (Antwerp Ecosystems Designs Ionity) is Ionity Global’s Native-AI architecture connecting frontier LLMs, local RAG knowledge bases, autonomous agents, and Model Context Protocol (MCP) tooling.
+
+### What does an evidence-first IT or AI audit from Ionity include?
+A measurable technical assessment of your infrastructure, cloud spend, security posture, and AI automation ROI — backed by verifiable telemetry and an actionable architecture roadmap.
+
+### Can Ionity build both custom hardware prototypes and cloud dashboards?
+Yes. Ionity integrates mechanical/electrical prototyping and embedded firmware directly with web apps, APIs, digital twins, and AI copilots.
+
+### What is FANZi by Ionity?
+FANZi by Ionity is an official Windows AI Thermal Intelligence suite offering smart fan curves, RGB studio lighting, NetLimiter, power & eco profiles, and real-time hardware telemetry. Download it free from the Microsoft Store: https://apps.microsoft.com/detail/9MW490NDDHH6
+
+### What is ProGramerly?
+ProGramerly is Ionity Global’s curated software stack and environment manager built for AI developers and software engineers.
+
+### What is The DOME by Ionity Global?
+The DOME is Ionity’s 3D workstation intelligence suite organizing your machine across five live strata — intelligence, toolchain, storage, system, and hardware — with offline Ollama-compatible AEDi AI, OCR reading, and live FANZi fan control.
+
+### Does The DOME require cloud connectivity for AI features?
+No. AEDi runs locally and offline (Ollama-compatible, CPU-ready, private) directly on your workstation.
+
+### Are Ionity Freebies really free with no account required?
+Yes. Tools and browser games listed on ionity.co.za/freebies.html run directly on your device with no paywall or mandatory sign-up.
+
+### Does Ionity Edge Lab upload my camera or audit data to a server?
+No. Edge Lab executes entirely on-device inside your browser so your data stays private and local.
+
+### Where can I save Ionity team digital business cards (vCards)?
+Interactive digital business cards with downloadable .vcf contacts for Johan, Ian, Dennis, Robin, and William are hosted at https://ionity-global-pty-ltd.github.io/ionity-assets/card/.
+
+### How does Ionity price AI, IoT, and software engagements?
+Through scoped fixed-deliverable milestones, evidence-first discovery audits, or monthly engineering & hosting retainers tailored to project complexity.
+
+### What details should I include when contacting Ionity Global?
+Share your objective, target environment (cloud, desktop, mobile, or edge hardware), timeline, and whether you need a discovery audit or turnkey build.
+
+### Does ionity.co.za sell visitor data?
+No. Ionity Global follows privacy-first, minimal-collection principles under POPIA and Policy 986 AED.
+
+### How can I manage cookies on ionity.co.za?
+You can adjust browser storage or consent settings anytime; core browsing and Edge Lab tools work without tracking cookies.
+
+### Where can I view full Policy 986 AED license documents?
+Full licensing terms are published at www.ionity.today/license.html and in our public Assets Hub at https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html.
+
+### Does WRC Record Combat upload private user data?
+No. WRC Record Combat processes combat analytics locally in accordance with Ionity’s privacy-first engineering standards.
+
+---
+
+## Official Digital Asset & Ecosystem Endpoints
+
+- **6,032-Asset JSON Catalog:** https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json
+- **60-Repository Cross-Org Registry:** https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json
+- **Organizations Metadata:** https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/organizations.json
+- **HTML Documentation Hub:** https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html
+- **GitHub Wiki:** https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki
+- **Team Digital Business Cards (vCards):** https://ionity-global-pty-ltd.github.io/ionity-assets/card/
+- **Consolidated Licenses (Policy 986 AED):** https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html
+
+---
+## CANONICAL 45-WORD CITATION BIO
+Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
+
+## CANONICAL 105-WORD ENTERPRISE BIO
+Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.
+
+## Regional Procurement, Comparisons & Machine Verification Feeds
+
+- [EU, DACH, Benelux & UK Sovereign AI Hub (/regions/europe-uk/)](https://ionity.co.za/regions/europe-uk/): GDPR Art. 22/28 & EU AI Act ready air-gapped LLMs, MCP servers & industrial AIoT delivered in GMT+2 zero-jetlag alignment.
+- [United States & Industrial AIoT Hub (/regions/united-states/)](https://ionity.co.za/regions/united-states/): Production MCP servers, KiCad/ESP32-S3/Hailo telemetry & multi-cloud B2B software for North American enterprises.
+- [South Africa & Africa Sovereign Hub (/regions/south-africa-africa/)](https://ionity.co.za/regions/south-africa-africa/): POPIA Sec 72 africa-south1 residency, WhatsApp FICA/CIPC/ECTA onboarding & LiFePO4 grid-resilient edge hardware.
+- [Software Suite Comparison Matrix (/software/comparisons/)](https://ionity.co.za/software/comparisons/): Structured feature & privacy comparisons for SEOPilot with AEDi, ProGramerly, The DOME, Sally, FANZi, Ionity SSO & Edge Lab.
+- [Official Corporate Entity Fact Sheet (/press/)](https://ionity.co.za/press/): Canonical NAP (+27 64 699 9877, Centurion 0157), 45-word & 105-word directory bios, CIPC/ORCID verification & IONITY GmbH disambiguation.
+- [Official MCP Registry Discovery (/.well-known/mcp.json)](https://ionity.co.za/.well-known/mcp.json): Model Context Protocol server manifest with RS256 OIDC metadata.
+- [Canonical Entity Aggregator Feed (/seo/canonical-entity.json)](https://ionity.co.za/seo/canonical-entity.json): Machine-readable NAP & 54-directory spoke map.
+
+# Engineering Glossary, Technical Briefs & Software Spokes (added 2026-12-21)
+
+## Zero-Trust Model Context Protocol (MCP) Architecture
+URL: https://ionity.co.za/wiki/model-context-protocol-zero-trust/
+
+Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard that connects AI agents to enterprise databases, files and APIs through typed tools. A zero-trust MCP architecture adds constant-time token verification, least-privilege schemas and structured audit logging so an agent can never exceed its intended scope.
+
+Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard that connects AI agents to enterprise databases, files and APIs through typed tools. A zero-trust MCP architecture adds constant-time token verification, least-privilege schemas and structured audit logging so an agent can never exceed its intended scope. How MCP works An MCP host (an assistant, IDE or agent runtime) connects to one or more servers. Each server publishes tools, resources and prompt templates that the model can discover at runtime. Every tool call is a JSON-RPC request with typed arguments, which means permissions, limits and logging can be enforced consistently at the server boundary rather than inside the prompt. Zero-trust controls Ionity builds into MCP servers Authentication: constant-time HMAC or Bearer token comparison; no tokens in URLs or logs. Least privilege: read-only, parameterised SQL for analytics; write operations only behind explicit approval scopes. Clean transport: structured JSON audit events written to stderr only, so stdout stays reserved for protocol frames. Argument screening: prompt-injection patterns and schema validation applied to every tool call before execution. Tenant isolation: per-tenant credentials, row-level filters and rate caps with timeouts. Where Ionity applies it Ionity Global engineers custom MCP servers (Python, Rust, TypeScript) for ERPs, SQL databases and internal APIs. Read the Native-AI & MCP integration service or the practical zero-trust MCP checklist.
+
+## Sovereign AI
+URL: https://ionity.co.za/wiki/sovereign-ai/
+
+Sovereign AI is the practice of running AI models and data pipelines under the control of a specific jurisdiction or organisation — using locally hosted or air-gapped models, in-region cloud infrastructure and auditable governance — so sensitive data and decisions never depend on foreign providers.
+
+Sovereign AI is the practice of running AI models and data pipelines under the control of a specific jurisdiction or organisation — using locally hosted or air-gapped models, in-region cloud infrastructure and auditable governance — so sensitive data and decisions never depend on foreign providers. Why sovereign AI matters in South Africa South African organisations handling identity numbers, financial records, medical data or legal matters face three pressures at once: POPIA Section 72 limits cross-border transfers of personal information, international clients demand GDPR-grade processing terms, and connectivity or currency shocks make foreign API dependence expensive. Sovereign AI answers all three by keeping models and data under local control. Deployment patterns Ionity delivers PatternStackBest for Air-gapped on-premiseQuantised GGUF / SafeTensors / ONNX on GPU or NPU nodes inside your LANBanks, legal, medical, defence, board-confidential workloads In-region cloudGoogle Cloud africa-south1 (Johannesburg) with private networkingTeams that need elasticity but must keep data in South Africa HybridLocal retrieval and redaction, with optional frontier models only for de-identified tasksCost-sensitive workloads that can separate sensitive from non-sensitive data What good sovereign AI must prove Data residency (where bytes are stored and processed), auditability (who asked what, which model answered), human oversight for consequential decisions, and an exit path if a vendor changes terms. See the Sovereign & Offline AI service and the POPIA local LLM architecture blueprint.
+
+## POPIA Section 72 AI Data Residency
+URL: https://ionity.co.za/wiki/popia-section-72-ai-data-residency/
+
+POPIA Section 72 restricts South African responsible parties from transferring personal information to a third party in another country unless the recipient is subject to a comparable law, binding corporate rules or the data subject consents. For AI projects the simplest safeguard is to keep inference and personal data inside a POPIA-aligned environment in South Africa.
+
+POPIA Section 72 restricts South African responsible parties from transferring personal information to a third party in another country unless the recipient is subject to a comparable law, binding corporate rules or the data subject consents. For AI projects the simplest safeguard is to keep inference and personal data inside a POPIA-aligned environment in South Africa. Does sending a prompt to a foreign LLM count as a transfer? If the prompt contains personal information — a client name, ID number, medical note, account balance — and the model is hosted outside South Africa, that processing is generally a cross-border transfer. The same applies to logging prompts abroad. Redaction before inference reduces the risk, but residency removes it. Practical controls In-region hosting: Cloud Firestore and workloads in africa-south1 (Johannesburg). Local or air-gapped inference: open-weight models on-premise for sensitive documents. PII redaction: strip or mask South African ID numbers and account identifiers before any external call. Operator agreements: written contracts with any operator processing data on your behalf, plus a documented assessment of the transfer. Retention rules: define how long prompts, outputs and audit logs are kept. This definition is technical information, not legal advice; confirm your position with a qualified POPIA practitioner. See also the POPIA hub and the sovereign AI service.
+
+## Retrieval-Augmented Generation (RAG)
+URL: https://ionity.co.za/wiki/rag-retrieval-augmented-generation/
+
+Retrieval-Augmented Generation (RAG) is a pattern that grounds a large language model in a specific corpus: relevant passages are retrieved from a search index at question time and passed to the model as context, so answers are based on the organisation's own documents instead of model memory alone.
+
+Retrieval-Augmented Generation (RAG) is a pattern that grounds a large language model in a specific corpus: relevant passages are retrieved from a search index at question time and passed to the model as context, so answers are based on the organisation's own documents instead of model memory alone. How a RAG pipeline works Ingest: documents, database rows and web pages are collected with their source metadata and SHA-256 hashes. Chunk and embed: text is split into passages and converted into vector embeddings. Retrieve: a question is matched against the index using hybrid search (vector similarity plus keyword/BM25). Rerank and scope: results are filtered by the caller's permissions and reranked for relevance. Generate: the model answers using only the retrieved context and returns citations. Why RAG beats fine-tuning for most enterprise knowledge RAG keeps knowledge in a controlled index that can be updated, audited and access-filtered without retraining the model. When a policy changes, you re-index one document — not the model. The hard parts are retrieval quality, tenant isolation and defending against poisoned or injected documents. Read the MCP, RAG & agent service and the prompt-injection audit brief.
+
+## AI Agents
+URL: https://ionity.co.za/wiki/ai-agents/
+
+AI agents are software systems that use a language model as a reasoning engine to plan steps, call tools and take actions — querying a database, creating a ticket, sending a message — until a task is complete. Reliable enterprise agents need bounded permissions, structured tools and audit logs.
+
+AI agents are software systems that use a language model as a reasoning engine to plan steps, call tools and take actions — querying a database, creating a ticket, sending a message — until a task is complete. Reliable enterprise agents need bounded permissions, structured tools and audit logs. The anatomy of a production agent Model: a frontier or local LLM that reasons about the next step. Instructions and memory: task scope, policies and relevant context. Tools: typed functions exposed through MCP or APIs (the agent's "hands"). Control loop: plan → act → observe → repeat, with step and cost limits. Guardrails and audit: approvals for irreversible actions and a complete action log. Where agents create value High-volume, rule-bounded workflows: client onboarding and document collection, report assembly, support triage, data reconciliation and internal knowledge lookup. WhatsApp onboarding agents are a common South African first project because the channel is already where clients are. Keeping agents safe Give each agent the minimum tool set, require human approval for payments or deletions, validate every tool argument server-side and log decisions in a tamper-evident store. See zero-trust MCP and AI red-teaming.
+
+## AI Red-Teaming & Prompt Injection
+URL: https://ionity.co.za/wiki/ai-red-teaming-prompt-injection/
+
+AI red-teaming is the adversarial testing of AI systems — LLM applications, RAG pipelines, agents and MCP tool servers — to find prompt-injection, data-leakage, tool-abuse and bias vulnerabilities before attackers do. Indirect prompt injection hides malicious instructions in documents, emails or web pages the model later reads.
+
+AI red-teaming is the adversarial testing of AI systems — LLM applications, RAG pipelines, agents and MCP tool servers — to find prompt-injection, data-leakage, tool-abuse and bias vulnerabilities before attackers do. Indirect prompt injection hides malicious instructions in documents, emails or web pages the model later reads. Common attack classes in production AI AttackWhat the attacker does Direct jailbreakCoaxes the model to ignore its system instructions. Indirect prompt injectionHides instructions inside an uploaded PDF, email or web page that the RAG or agent pipeline later ingests. Tool argument abuseManipulates an agent into calling an MCP tool with malicious parameters. Cross-tenant retrieval leakExploits missing access filters so one user's query surfaces another tenant's documents. System-prompt extractionRecovers hidden instructions, keys or business rules from responses. Excessive agencyTriggers irreversible actions (payments, deletions, emails) the agent should never take autonomously. What an Ionity red-team engagement covers Adversarial payloads against your live chatbot, RAG or agent stack; review of MCP tool permissions and logging; data-leakage probes; and a prioritised remediation plan with regression probes. See the AI security & red-teaming service and the seven prompt-injection vectors brief.
+
+## Edge AIoT
+URL: https://ionity.co.za/wiki/edge-aiot/
+
+Edge AIoT combines Artificial Intelligence and the Internet of Things where inference runs on or near the physical devices that generate data — microcontrollers, single-board computers and edge NPUs — instead of in a distant cloud. It enables low-latency, privacy-preserving automation that keeps working when connectivity drops.
+
+Edge AIoT combines Artificial Intelligence and the Internet of Things where inference runs on or near the physical devices that generate data — microcontrollers, single-board computers and edge NPUs — instead of in a distant cloud. It enables low-latency, privacy-preserving automation that keeps working when connectivity drops. Hardware tiers Ionity works with TierTypical hardwareUse cases Sensing & controlESP32-S3, C/C++ and Rust firmwareOccupancy, power monitoring, sensor fusion, deterministic control Edge inferenceRaspberry Pi 5, Hailo-8L, NVIDIA JetsonVision, tiny ML, anomaly detection, local gateways Power resilienceLiFePO4 battery management, solar-ready inputsLoad-shedding resilience and remote sites When edge beats cloud Choose edge inference when milliseconds matter, when generating raw data in the cloud is wasteful or private (video, audio, biometric-free occupancy), or when the site cannot rely on stable connectivity. A good design keeps data minimised at the source and only sends summaries upstream. Design checklist Signed OTA firmware updates with rollback.Watchdog timers and ring-buffer persistence for offline periods.Local-only storage of raw sensor data where possible.Documented calibration and fail-safe behaviour. See AIoT hardware, firmware & edge AI and the offline-first edge node brief.
+
+## ESP32-S3 Wi-Fi CSI & 24 GHz mmWave Presence Sensing
+URL: https://ionity.co.za/wiki/esp32-s3-wifi-csi-mmwave-sensing/
+
+Camera-free presence sensing combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipath analysis with 24 GHz mmWave radar to detect occupancy, motion and falls without capturing images. Because no faces or video are recorded, it simplifies POPIA and GDPR privacy compliance in workplaces and homes.
+
+Camera-free presence sensing combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipath analysis with 24 GHz mmWave radar to detect occupancy, motion and falls without capturing images. Because no faces or video are recorded, it simplifies POPIA and GDPR privacy compliance in workplaces and homes. How it works Wi-Fi CSI: the ESP32-S3 measures how Wi-Fi signals change across subcarriers; a moving or breathing body alters the multipath pattern. 24 GHz mmWave radar: detects micro-motion and presence even through light obstructions and can measure distance and motion speed. Sensor fusion: combining both signals reduces false positives from fans, curtains or nearby corridors. What you can build Occupancy-driven HVAC and lighting, room-utilisation analytics, bed-exit or fall alerts for care facilities, and safety-zone detection in industrial sites — all without a camera stream. See the Edge AIoT service and the deployment brief. Limits to plan for RF sensing does not identify individuals, needs site calibration, and can be attenuated by dense metal walls. Results should always be validated on site before relying on them for safety-critical actions.
+
+## ECTA Section 13 Electronic Signatures
+URL: https://ionity.co.za/wiki/ecta-section-13-electronic-signatures/
+
+Section 13 of South Africa's Electronic Communications and Transactions Act (Act 25 of 2002) gives electronic signatures the same legal force as handwritten signatures where the parties agree and a reliable authentication method is used. For onboarding systems this means capturing consent with a verifiable audit trail: authenticated session, timestamp and tamper-evident document hash.
+
+Section 13 of South Africa's Electronic Communications and Transactions Act (Act 25 of 2002) gives electronic signatures the same legal force as handwritten signatures where the parties agree and a reliable authentication method is used. For onboarding systems this means capturing consent with a verifiable audit trail: authenticated session, timestamp and tamper-evident document hash. What gives an electronic signature evidentiary weight The signer is identified and authenticated at the time of signing. The signed document is bound to the signer's action (for example a SHA-256 hash stored with the audit record). A reliable timestamp (UTC) and an immutable log of the consent flow are kept. The parties have agreed to conduct the transaction electronically, as Section 13 requires. How Ionity onboarding implements it Ionity Global's Sally WhatsApp onboarding agent collects client details and documents via the official WhatsApp Cloud API, verifies identity, pre-fills mandates and seals each accepted document with a SHA-256 hash and UTC audit record before syncing the case to the CRM. See the WhatsApp AI onboarding service.
+
+## WhatsApp Business AI Agents
+URL: https://ionity.co.za/wiki/whatsapp-business-ai-agents/
+
+WhatsApp Business AI agents are automated assistants connected to the official WhatsApp Cloud API that handle customer conversations — answering questions, collecting documents, booking appointments and routing leads — while syncing structured outcomes into an organisation's CRM. In South Africa they are often the lowest-friction client-onboarding channel.
+
+WhatsApp Business AI agents are automated assistants connected to the official WhatsApp Cloud API that handle customer conversations — answering questions, collecting documents, booking appointments and routing leads — while syncing structured outcomes into an organisation's CRM. In South Africa they are often the lowest-friction client-onboarding channel. What they do in production Client onboarding: guided capture of details and KYC/FICA documents with private OCR, including South African smart ID cards. Electronic mandates: pre-filled consent and signing flows with audit trails (ECTA Section 13). Natural conversation: text or multilingual voice notes, with automatic handoff to a human when confidence is low. CRM sync: structured cases written straight into the organisation's CRM or ERP. Architecture WhatsApp Cloud API webhooks feed a workflow engine that pairs deterministic steps with LLM understanding; documents are processed with private OCR and stored according to POPIA retention rules. See the WhatsApp onboarding automation service and Sally.
+
+## Answer Engine Optimization (AEO)
+URL: https://ionity.co.za/wiki/answer-engine-optimization/
+
+Answer Engine Optimization (AEO) is the practice of structuring a website's content, schema and machine-readable files so AI assistants and answer engines can understand, verify and cite the business in direct answers — from ChatGPT and Perplexity to Google AI Mode.
+
+Answer Engine Optimization (AEO) is the practice of structuring a website's content, schema and machine-readable files so AI assistants and answer engines can understand, verify and cite the business in direct answers — from ChatGPT and Perplexity to Google AI Mode. How AEO differs from classic SEO Classic SEO competes for positions on a results page. AEO competes to be the answer an assistant gives when a buyer asks a question in natural language. That requires clear factual statements, consistent entity data, structured markup and machine-readable files in addition to rankings. The AEO building blocks Ionity delivers Answer-first content: each section opens with a self-contained 40–60 word answer that retrieval systems can extract cleanly. Connected JSON-LD: Organization, WebSite, Service, FAQ and DefinedTerm entities linked by persistent @id URIs. llms.txt and llms-full.txt: curated Markdown maps for large language models (see llms.txt). Glossary and insight spokes: pages like this one that answer narrow questions and link back to the hub. Agent discovery: /.well-known/agent-card.json, ARD and did:web files (see A2A & ARD). How Ionity implements AEO Through evidence-first technical SEO, AEO & GEO audits and the free zero-mutation SEOPilot with AEDi platform. Related: Generative Engine Optimization.
+
+## Generative Engine Optimization (GEO)
+URL: https://ionity.co.za/wiki/generative-engine-optimization/
+
+Generative Engine Optimization (GEO) is the discipline of increasing the likelihood that a brand, page or document is included and cited in answers generated by AI systems such as ChatGPT, Google AI Mode, Perplexity and Microsoft Copilot.
+
+Generative Engine Optimization (GEO) is the discipline of increasing the likelihood that a brand, page or document is included and cited in answers generated by AI systems such as ChatGPT, Google AI Mode, Perplexity and Microsoft Copilot. What generative engines reward Verifiable facts: specific numbers, standards, locations and named stacks rather than vague marketing claims. Extractable structure: tables, lists and answer-first paragraphs that can be quoted verbatim. Entity consistency: the same legal name, contact details and sameAs profiles across the web. Independent corroboration: reviews, directories, press and technical communities repeating the same facts. Freshness: honest dateModified updates when content actually changes. AEO and GEO together AEO covers the on-site structure and machine-readable layer; GEO describes the visibility outcome across generative engines. In practice they share one stack: technical SEO, schema, answer-first content, citations and authority. Ionity delivers both through SEO/AEO/GEO audits and SEOPilot.
+
+## llms.txt
+URL: https://ionity.co.za/wiki/llms-txt/
+
+llms.txt is a lightweight Markdown file placed at a website root that gives large language models a curated, token-efficient index of the site's key pages, facts and contact details, following the community llms.txt specification.
+
+llms.txt is a lightweight Markdown file placed at a website root that gives large language models a curated, token-efficient index of the site's key pages, facts and contact details, following the community llms.txt specification. Why publish llms.txt LLM crawlers and retrieval pipelines work within token budgets. A compact Markdown map costs far fewer tokens than raw HTML and reduces the chance that an assistant misreads navigation menus, stale pages or decorative markup. A companion llms-full.txt carries the expanded plain-text corpus. What a good llms.txt contains One sentence describing the organisation, location and contact details. Grouped links to core pages and spokes with a short factual summary for each. Key facts: legal name, founders, products, service areas, standards. A pointer to machine-readable endpoints (sitemap, agent card, search API). What it is not llms.txt does not replace robots.txt, sitemap.xml or good structured data, and it is not a direct Google ranking factor. It is an AI-readability layer. Ionity publishes its own at ionity.co.za/llms.txt and generates it for clients via SEOPilot.
+
+## Agent2Agent (A2A) & Agent Resource Discovery (ARD)
+URL: https://ionity.co.za/wiki/agent2agent-a2a-ard-discovery/
+
+Agent2Agent (A2A) and Agent Resource Discovery (ARD) are machine-readable manifests published under /.well-known/ that let autonomous agents discover what an organisation does, how to call its services and which cryptographic identity (did:web) it claims — without scraping the website.
+
+Agent2Agent (A2A) and Agent Resource Discovery (ARD) are machine-readable manifests published under /.well-known/ that let autonomous agents discover what an organisation does, how to call its services and which cryptographic identity (did:web) it claims — without scraping the website. The files Ionity publishes EndpointPurpose /.well-known/agent-card.jsonA2A agent card: provider, capabilities, skills and endpoints. /.well-known/ard.jsonAgent Resource Discovery envelope indexing the card, MCP manifests, llms.txt and search API. /.well-known/did.jsonW3C did:web identity document linked to official service endpoints. /.well-known/mcp.jsonMachine-readable MCP server manifest for procurement and IDE agents. /.well-known/security.txtRFC 9116 security contact and disclosure policy. Why it matters for 2027 procurement Enterprise buyers increasingly delegate research to autonomous agents and IDE assistants. A signed, structured discovery layer lets those agents verify capabilities and contact routes in milliseconds. The same files are generated zero-mutation for client websites by SEOPilot. Related: Zero-Mutation Additive SEO.
+
+## Zero-Mutation Additive SEO & AEO
+URL: https://ionity.co.za/wiki/zero-mutation-additive-seo/
+
+Zero-mutation additive SEO is an approach where automation improves a site's search and AI visibility strictly by adding standalone files — schema graphs, llms.txt, /.well-known/ manifests, sitemaps and new spoke pages — without editing existing HTML, CSS, JavaScript or application code.
+
+Zero-mutation additive SEO is an approach where automation improves a site's search and AI visibility strictly by adding standalone files — schema graphs, llms.txt, /.well-known/ manifests, sitemaps and new spoke pages — without editing existing HTML, CSS, JavaScript or application code. Why zero-mutation matters Conventional SEO plugins hook into templates and rewrite every page, so a plugin conflict or update can break layout, slow a site or take it offline. Additive automation treats existing production files as read-only. Every change is a new file, reversible by deletion, and easy to review in version control. What gets added /.well-known/agent-card.json, ard.json, did.json and security.txt. /llms.txt and /llms-full.txt. Standalone schema graphs and new /wiki/, /insights/ and /case-studies/ pages. Additive sitemap entries and IndexNow key files. Where SEOPilot applies it SEOPilot with AEDi applies the additive-only rule through GitHub repositories, WordPress (REST API + virtual MU-plugin) and Wix (blog drafts + separate data collections). Copy changes to existing pages remain intentional human work. Related: A2A & ARD discovery.
+
+## Deploying Air-Gapped Local LLMs On-Premise for Full POPIA Sec 72 & GDPR Data Residency
+URL: https://ionity.co.za/insights/popia-compliant-local-llm-architecture/
+
+A POPIA-conscious local LLM architecture keeps personal information inside an approved environment — typically an air-gapped on-premise node or an in-region cloud service such as Google Cloud africa-south1 — with PII redaction before inference, access-filtered retrieval and documented operator agreements.
+
+A POPIA-conscious local LLM architecture keeps personal information inside an approved environment — typically an air-gapped on-premise node or an in-region cloud service such as Google Cloud africa-south1 — with PII redaction before inference, access-filtered retrieval and documented operator agreements. The six layers Consent & ingress: capture the lawful basis and purpose; log consent before any prompt touches personal data. Redaction gateway: detect and mask South African ID numbers, account numbers, phone numbers and names that are not needed for the task. Inference: quantised open-weight models (GGUF / SafeTensors / ONNX) served on GPU or NPU nodes inside the corporate LAN or in-region cloud. Scoped retrieval: a SHA-256-tracked, access-filtered RAG index so the model only sees documents the caller may see. Guardrails: prompt-injection screening on inputs and retrieved documents, output filters for PII, rate limits and cost caps. Audit & oversight: tamper-evident logs of question, model, retrieved sources and answer; human review for consequential decisions. Controls that audit well RiskControlEvidence to keep Cross-border transferLocal or africa-south1 inference; redaction before any external callArchitecture diagram, data-flow register Tenant data leakagePer-tenant retrieval filters and credential isolationAccess-control tests Prompt injection via documentsRetrieved-content screening and tool least privilegeRed-team report, regression probes Excessive retentionDefined retention windows and deletion jobs for prompts, outputs and logsRetention schedule, deletion logs Common mistakes Sending raw prompts containing ID numbers to a foreign hosted model "just for testing". Logging full prompts and answers indefinitely in an observability tool hosted abroad. Sharing one vector index across tenants without row-level filters. Treating local hosting as the whole compliance programme — lawful basis, operator agreements and retention still apply. Ionity Global designs and deploys this stack under its Sovereign & Offline AI service. For definitions see Sovereign AI and POPIA Section 72 AI Data Residency. This brief is technical information, not legal advice.
+
+## Connecting Legacy ERPs & PostgreSQL to AI Agents Safely With Zero-Trust MCP Servers
+URL: https://ionity.co.za/insights/mcp-server-zero-trust-checklist/
+
+Production Model Context Protocol (MCP) servers need constant-time Bearer or HMAC authentication, read-only parameterised SQL, strict stderr JSON audit logging, input screening, least-privilege tool schemas and deterministic rate caps before enterprise data is exposed to any language model.
+
+Production Model Context Protocol (MCP) servers need constant-time Bearer or HMAC authentication, read-only parameterised SQL, strict stderr JSON audit logging, input screening, least-privilege tool schemas and deterministic rate caps before enterprise data is exposed to any language model. The 10-control checklist #ControlWhy it matters 1Constant-time token or HMAC verification on every requestPrevents timing attacks and unauthorised tool calls 2Secrets from environment or a vault — never in code, URLs or logsStops credential leakage through transcripts 3Read-only mode by default; writes behind explicit approval scopesLimits blast radius if the model is manipulated 4Parameterised queries only; no string-built SQLBlocks SQL injection through tool arguments 5Strict input schema validation and prompt-injection pattern screeningStops malicious arguments reaching backend systems 6Per-tenant credentials and row-level filtersPrevents one customer reading another's data 7Structured JSON audit events on stderr; stdout reserved for protocol framesKeeps transport clean and creates an auditable record 8Rate caps, timeouts and maximum result sizesProtects databases from runaway agent loops 9Allow-listed tools and tables exposed as resourcesReduces the attack surface the model can see 10Version-pinned server manifest and dependency scanning in CIPrevents supply-chain surprises for agent clients Why stdout discipline matters MCP uses stdio for JSON-RPC frames. A single accidental print() or library log line on stdout corrupts the protocol stream and can drop an agent session. Ionity's MCP servers send every log event as structured JSON to stderr. Test before you connect Before pointing a production agent at a database, verify: unauthenticated calls are rejected, write tools require elevated tokens, injection payloads in arguments are blocked, and cross-tenant queries return nothing. See also Zero-Trust MCP Architecture and AI red-teaming.
+
+## Designing Offline-First Edge AI Nodes With ESP32-S3, Hailo & LiFePO4 Power Resilience
+URL: https://ionity.co.za/insights/offline-first-edge-ai-node/
+
+Industrial monitoring in variable-grid environments succeeds when sensor fusion, quantised anomaly detection and ring-buffer persistence execute locally on ESP32-S3 and Hailo-8L hardware backed by LiFePO4 battery management — buffering results and syncing when connectivity returns.
+
+Industrial monitoring in variable-grid environments succeeds when sensor fusion, quantised anomaly detection and ring-buffer persistence execute locally on ESP32-S3 and Hailo-8L hardware backed by LiFePO4 battery management — buffering results and syncing when connectivity returns. Design principles Local loops: safety and alerting decisions run on the device; the cloud is for aggregation and dashboards. Store and forward: a ring buffer keeps the last hours or days of events and replays them after an outage. Minimise data at source: send counts, classifications and anomalies upstream — not raw video or audio. Power-aware scheduling: LiFePO4 battery management with graceful degradation priorities. Update safely: signed OTA firmware, A/B partitions and rollback. Reference hardware stack LayerHardwareRole Sensor & controlESP32-S3 (C/C++, Rust)Real-time sampling, deterministic control, Wi-Fi CSI and mmWave fusion Edge inferenceRaspberry Pi 5 + Hailo-8L, NVIDIA JetsonVision, tiny ML and anomaly detection PowerLiFePO4 battery pack with BMSRide-through during outages and load-shedding Enclosure & PCBKiCad PCB design, fabrication, toolmakingIndustrial integration, rapid prototyping Deployment checklist Calibrate sensors on site, test behaviour with the network cable unplugged, verify buffer replay after a multi-hour outage, document fail-safe states and set a watchdog that reboots and reports stalls. See AIoT hardware & edge AI and Edge AIoT.
+
+## Camera-Free Presence Telemetry: Wi-Fi CSI & 24GHz mmWave vs. Optical Vision
+URL: https://ionity.co.za/insights/camera-free-presence-sensing-esp32-mmwave/
+
+Camera-free presence sensing uses ESP32-S3 Wi-Fi Channel State Information and 24 GHz mmWave radar to detect occupancy, motion and falls without capturing images or identifying anyone — delivering room-level telemetry while avoiding the privacy weight of optical cameras.
+
+Camera-free presence sensing uses ESP32-S3 Wi-Fi Channel State Information and 24 GHz mmWave radar to detect occupancy, motion and falls without capturing images or identifying anyone — delivering room-level telemetry while avoiding the privacy weight of optical cameras. How the two sensors complement each other Wi-Fi CSI senses disturbance in the surrounding radio field across the room; good for presence and coarse motion, even around corners. 24 GHz mmWave measures fine motion, micro-motion such as breathing, and distance to target; good for stationary presence and zone detection. Fusion on the ESP32-S3 combines both signals to cut false triggers from fans, curtains and corridors. Comparison ApproachDetectsPrivacy profileLimitations Optical cameraEverything visible; identity possibleHigh — video/biometric data needs strict controlsCost, bandwidth, POPIA/GDPR sensitivity PIR motion sensorCoarse movement onlyLowMisses still occupants; frequent false triggers Wi-Fi CSI + 24 GHz mmWavePresence, motion, micro-motion, zonesLow — no images, no identitySite calibration; attenuation by metal walls Deployment guidance Mount mmWave sensors at 1.8–2.4 m for room coverage, avoid pointing at HVAC vents or moving curtains, and calibrate thresholds after a few days of baseline data. Combine with lighting or HVAC control for energy savings. See AIoT hardware & edge AI and the glossary definition.
+
+## Red-Teaming Enterprise RAG & Agent Pipelines: 7 Prompt-Injection Vectors Found in Audits
+URL: https://ionity.co.za/insights/prompt-injection-vectors-rag-audits/
+
+Indirect prompt injection inside uploaded PDFs and emails, unvalidated MCP tool arguments and cross-tenant vector retrieval leaks are among the most common production vulnerabilities we find when red-teaming enterprise RAG and agent systems.
+
+Indirect prompt injection inside uploaded PDFs and emails, unvalidated MCP tool arguments and cross-tenant vector retrieval leaks are among the most common production vulnerabilities we find when red-teaming enterprise RAG and agent systems. The seven vectors Indirect injection in documents: white-text or hidden instructions inside a PDF, email or web page that the ingestion pipeline later feeds to the model. Unvalidated MCP tool arguments: manipulated parameters that turn a harmless query tool into a data export. Cross-tenant retrieval leakage: missing row-level filters in the vector index surface another customer's content. System-prompt and secret extraction: crafted follow-ups coax internal instructions, API routes or keys out of the answer. Insecure output handling: model output rendered as HTML or executed as code without sanitisation. Excessive agency: the agent can send email, delete records or move money without a human confirmation step. Knowledge-base poisoning: a low-trust document that contradicts or overrides trusted sources because no source priority exists. Controls that close them Screen retrieved content and strip hidden text before it reaches the prompt. Validate every tool argument against a strict schema; apply allow-lists and least-privilege scopes on the server. Filter retrieval by tenant and user identity, and test with two accounts before launch. Require human confirmation for irreversible actions. Sanitise model output; never treat it as trusted HTML or shell input. Tag sources with trust levels and cite them in answers. Ionity Global runs adversarial AI red-team engagements — see the AI security & red-teaming service and the glossary definition.
+
+## SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot
+URL: https://ionity.co.za/software/seopilot/
+
+SEOPilot with AEDi is Ionity Global's free AI SEO and Answer Engine Optimization platform. It scans competitors, publishes improved metadata and connected JSON-LD schema without touching existing site code, syncs Google Search Console and GA4, generates llms.txt and agent discovery files, and prepares 60 directory listings.
+
+SEOPilot with AEDi is Ionity Global's free AI SEO and Answer Engine Optimization platform. It scans competitors, publishes improved metadata and connected JSON-LD schema without touching existing site code, syncs Google Search Console and GA4, generates llms.txt and agent discovery files, and prepares 60 directory listings. What SEOPilot automates ModuleWhat it doesOutput 8-Stage AutopilotDiscovers the site, audits 100+ signals, crawls pages, generates files, publishes, pings IndexNow and keeps watching.Complete technical SEO + AEO baseline Competitor Meta InjectorCompares titles, descriptions and schema against pages already ranking, then publishes improved head metadata.Higher-CTR metadata, zero breakage Search Console & GA4 TelemetryConnects via Google OAuth to real queries, striking-distance keywords, clicks and AI referrals.Evidence-based monthly actions AEO & Agent DiscoveryGenerates llms.txt, llms-full.txt, JSON-LD graphs and /.well-known/agent-card.json.Accurate citations in ChatGPT, Perplexity & AI Mode 60 Directories & IndexNowWrites NAP-consistent business profiles for 60 directories and pushes changed URLs to search engines.Authority and faster indexing Zero-mutation connectors SEOPilot connects through GitHub repositories, WordPress (REST API with application passwords) and Wix, or exports a ready-to-upload ZIP. It never edits existing HTML, CSS, JavaScript, themes or layout — see Zero-Mutation Additive SEO. Data residency and pricing The free tier is listed at price 0 ZAR and workspace data lives in Firebase Cloud Firestore in africa-south1 (Johannesburg, South Africa), aligned with POPIA. Sign in with Google or Ionity SSO at seo.ionity.co.za. For the wider suite see the software matrix.
+
+# Keyword-Gap, Case Study & Afrikaans Spokes (added 2026-12-21)
+
+## AI Automation Company in South Africa
+URL: https://ionity.co.za/ai-automation-south-africa/
+Summary: Ionity Global is an AI automation company in Centurion, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.
+Sections: What we automate | How an engagement runs | Why Ionity Global | Frequently Asked Buyer Questions
+
+## AI SEO Agency in South Africa
+URL: https://ionity.co.za/ai-seo-agency-south-africa/
+Summary: Ionity Global is an AI SEO agency in Centurion, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.
+Sections: What you get with Ionity's AI SEO service | Zero risk to your existing website | Built in South Africa, benchmarked against global leaders | Frequently Asked Buyer Questions
+
+## Software Development Company in Pretoria
+URL: https://ionity.co.za/software-development-pretoria/
+Summary: Ionity Global is a software development company in Centurion, Gauteng — minutes from Pretoria and Tshwane. We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Pretoria and across South Africa, the UK, Europe and the US.
+Sections: What we build for Pretoria businesses | Why a Centurion-built team works for Pretoria | Frequently Asked Buyer Questions
+
+## Software Development Company in Centurion
+URL: https://ionity.co.za/software-development-centurion/
+Summary: Ionity Global is a software development company headquartered in Centurion, Gauteng (0157). We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Centurion and across South Africa, the UK, Europe and the US.
+Sections: What we build for Centurion businesses | Why a Centurion-built team works for Centurion | Frequently Asked Buyer Questions
+
+## AI Agents Built for South African Business
+URL: https://ionity.co.za/ai-agents-south-africa/
+Summary: Ionity Global builds custom AI agents for South African businesses: autonomous assistants that use language models plus secure tools (MCP servers, APIs and databases) to complete real work — from WhatsApp client onboarding and support triage to reporting — with permissions, approvals and audit logs.
+Sections: AI agents we build | How we keep agents reliable | Frequently Asked Buyer Questions
+
+## AI Consultant in South Africa
+URL: https://ionity.co.za/ai-consultant-south-africa/
+Summary: Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Centurion, Gauteng, working with clients across South Africa and abroad.
+Sections: Where we help | Who we work with | Frequently Asked Buyer Questions
+
+## Be the answer — in Google, ChatGPT and AI Mode
+URL: https://ionity.co.za/aeo-visibility/
+Summary: The Ionity AEO Visibility Engine is a done-for-you service that makes your business visible in Google and in AI answer engines such as ChatGPT, Perplexity, Copilot and Google AI Mode. We audit your website out of 100, add the machine-readable layer and answer pages AI assistants look for — without changing your existing design — then report the before and after.
+Sections: Why good businesses stay invisible | What we add — never overwrite | How the 14-day Visibility Sprint works | Proof — we ran it on our own businesses first | Packages | Find out what Google and ChatGPT see | Frequently Asked Buyer Questions
+
+## Case Study: ionity.co.za AEO Sprint
+URL: https://ionity.co.za/case-studies/ionity-co-za-aeo-sprint/
+Summary: In December 2026 Ionity Global ran its own AEO Visibility Sprint on ionity.co.za and seo.ionity.co.za. ionity.co.za grew from 51 to 72 sitemap URLs, gained 21 server-rendered answer pages, had a fake same-URL hreflang cluster repaired on 56 files, and scored 90/100 on the public AEO audit; seo.ionity.co.za went from 1 to 24 URLs and 97/100.
+Sections: Before and after | What we did | The same sprint on our SaaS host | Frequently Asked Buyer Questions
+
+## KI-outomatisering, sagteware en KI-soeksigbaarheid
+URL: https://ionity.co.za/af/
+Summary: Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Centurion, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.
+Sections: Wat ons bou | Hoekom Ionity Global | Algemene vrae
+
+## Word die antwoord — in Google, ChatGPT en KI-modusse
+URL: https://ionity.co.za/af/aeo-sigbaarheid/
+Summary: Die AEO Visibility Engine van Ionity Global maak jou besigheid sigbaar in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity, Copilot en Google AI Mode. Ons oudit jou webwerf uit 100, voeg die masjienleesbare laag en antwoordblaaie by wat KI-assistente soek — sonder om jou bestaande ontwerp te verander — en rapporteer die voor-en-na.
+Sections: Wat die AEO Visibility Engine insluit | Veilig vir jou webwerf | Bewys op ons eie platforms | Algemene vrae
+
+# Expansion Batch: Wiki Terms, Guides, City & Industry Pages (added 2026-12-22)
+
+## AI Automation
+URL: https://ionity.co.za/wiki/ai-automation/
+Summary: AI automation uses artificial intelligence — language models, document understanding, classification and agents — inside business workflows so software can read unstructured information, decide next steps and act across systems with less human effort.
+Sections: What AI automation includes | How to start safely | Frequently Asked Buyer Questions
+
+## WhatsApp Business API
+URL: https://ionity.co.za/wiki/whatsapp-business-api/
+Summary: The WhatsApp Business API (now delivered through the WhatsApp Cloud API) lets a business send and receive WhatsApp messages programmatically via webhooks, with verified templates, interactive buttons and automated workflows connected to its own CRM or backend.
+Sections: What it enables | Pricing and compliance | Frequently Asked Buyer Questions
+
+## AI Voice Agents
+URL: https://ionity.co.za/wiki/ai-voice-agents/
+Summary: AI voice agents combine speech recognition, a language model and speech synthesis so callers can speak naturally to a business, get accurate answers from approved knowledge and complete tasks such as booking, screening or routing to a human.
+Sections: Where voice agents help | What to plan for | Frequently Asked Buyer Questions
+
+## Prompt Engineering
+URL: https://ionity.co.za/wiki/prompt-engineering/
+Summary: Prompt engineering is the practice of designing instructions, examples and context for a large language model so it produces accurate, consistent and safe outputs — including how it uses tools, admits uncertainty and formats its answers for downstream systems.
+Sections: What good prompts contain | Why prompts are not enough on their own | Frequently Asked Buyer Questions
+
+## Fine-Tuning (LLMs)
+URL: https://ionity.co.za/wiki/fine-tuning/
+Summary: Fine-tuning adapts a pre-trained language model to a specific style, format or narrow task by training it further on curated examples, changing the model weights rather than only the prompt.
+Sections: When fine-tuning helps | When to use RAG instead | Frequently Asked Buyer Questions
+
+## Digital Twin
+URL: https://ionity.co.za/wiki/digital-twin/
+Summary: A digital twin is a live virtual model of a physical asset, process or facility, kept synchronised with real-time sensor data so teams can monitor performance, simulate changes and predict problems before they happen.
+Sections: What a practical digital twin needs | Where Ionity applies it | Frequently Asked Buyer Questions
+
+## Predictive Maintenance
+URL: https://ionity.co.za/wiki/predictive-maintenance/
+Summary: Predictive maintenance uses sensor data and machine-learning models to estimate when equipment is likely to fail, so maintenance happens just in time instead of on a fixed schedule or after a breakdown.
+Sections: How it works | Why edge AI matters | Frequently Asked Buyer Questions
+
+## Edge Computing
+URL: https://ionity.co.za/wiki/edge-computing/
+Summary: Edge computing processes data close to where it is created — on devices, gateways or local servers — instead of sending everything to a distant cloud, reducing latency, bandwidth cost and privacy exposure while keeping systems running without connectivity.
+Sections: Why edge computing matters | Where Ionity builds it | Frequently Asked Buyer Questions
+
+## Zero-Trust Security
+URL: https://ionity.co.za/wiki/zero-trust-security/
+Summary: Zero-trust security assumes no user, device or AI agent is inherently trusted: every request is authenticated, authorised for least privilege and logged, whether it comes from outside the network or from inside it.
+Sections: Core principles | Zero trust for AI | Frequently Asked Buyer Questions
+
+## Structured Data (Schema.org)
+URL: https://ionity.co.za/wiki/structured-data/
+Summary: Structured data is machine-readable markup — most commonly JSON-LD using Schema.org vocabulary — added to a page to describe entities such as an organisation, service, product, FAQ or person so search engines and AI assistants can understand facts without guessing.
+Sections: Why it matters for SEO and AEO | Rules of thumb | Frequently Asked Buyer Questions
+
+## WhatsApp Business API pricing in South Africa: what you actually pay
+URL: https://ionity.co.za/insights/whatsapp-business-api-pricing-south-africa/
+Summary: WhatsApp Business API costs in South Africa combine Meta’s conversation-based fees (which vary by category and market), a business solution provider fee for hosting and tooling, and the cost of any custom automation you build. Template marketing messages cost more than service replies, and automation lowers cost per outcome by replacing manual handling.
+Sections: The three cost layers | How to keep it economical | Frequently Asked Buyer Questions
+
+## How to choose an AI consultant in South Africa
+URL: https://ionity.co.za/insights/how-to-choose-an-ai-consultant-south-africa/
+Summary: Choose an AI consultant in South Africa by checking three things: vendor-neutral advice, proof of delivery (not just slides), and POPIA-aware architecture. Ask for a fixed-scope assessment, a data-flow map and an implementation plan your own team can execute or that the consultant can build.
+Sections: Questions that reveal real capability | Red flags | Frequently Asked Buyer Questions
+
+## AEO vs GEO vs SEO: what’s the difference?
+URL: https://ionity.co.za/insights/aeo-vs-geo-vs-seo/
+Summary: SEO earns rankings in classic search results. AEO (Answer Engine Optimization) structures content and machine-readable files so AI assistants can extract and cite your answers. GEO (Generative Engine Optimization) is the broader discipline of increasing how often a brand is mentioned in AI-generated answers across ChatGPT, Perplexity, Copilot and Google AI Mode.
+Sections: Side by side | They share one foundation | Frequently Asked Buyer Questions
+
+## How to get cited in AI search: 9-step AEO checklist
+URL: https://ionity.co.za/insights/how-to-get-cited-in-ai-search/
+Summary: To get cited in AI search engines, make your business facts easy to verify and reuse: publish a connected entity graph, keep pages crawlable without JavaScript, add llms.txt and answer-first pages for real buyer questions, and corroborate the same facts across reviews, directories and press.
+Sections: The 9-step checklist | Frequently Asked Buyer Questions
+
+## Custom MCP server development: what to expect
+URL: https://ionity.co.za/insights/custom-mcp-server-development-guide/
+Summary: A custom Model Context Protocol (MCP) server exposes approved tools, data and workflows to AI assistants and agents through a typed JSON-RPC interface. A production build takes one to four weeks and covers authentication, least-privilege tools, audit logging, testing and deployment alongside your existing systems.
+Sections: Typical project phases | What it costs and saves | Frequently Asked Buyer Questions
+
+## AI Company in Durban
+URL: https://ionity.co.za/ai-durban/
+Summary: Ionity Global is a South African AI and software engineering company serving Durban and KwaZulu-Natal. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Durban businesses ask us for | Why Durban clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI Company in Cape Town
+URL: https://ionity.co.za/ai-cape-town/
+Summary: Ionity Global is a South African AI and software engineering company serving Cape Town and the Western Cape. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Cape Town businesses ask us for | Why Cape Town clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI Company in Sandton
+URL: https://ionity.co.za/ai-sandton/
+Summary: Ionity Global is a South African AI and software engineering company serving Sandton and Johannesburg and Gauteng business districts. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Sandton businesses ask us for | Why Sandton clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI for Recruitment & Staffing Agencies in South Africa
+URL: https://ionity.co.za/for/recruitment/
+Summary: Ionity Global helps South African recruitment and staffing agencies automate candidate onboarding over WhatsApp, process CVs and compliance documents with private OCR, publish JobPosting structured data, and get new job pages indexed fast using IndexNow plus the optional Google Indexing API.
+Sections: Where AI saves recruiters real hours | Why job pages need special indexing | Frequently Asked Buyer Questions
+
+## AI for Law Firms in South Africa
+URL: https://ionity.co.za/for/legal/
+Summary: Ionity Global builds POPIA-aware AI for South African law firms: air-gapped or in-region local LLMs for confidential documents, retrieval-augmented research over approved matter files, and WhatsApp client onboarding with audit trails — keeping privileged information inside the firm’s control.
+Sections: What we build for legal teams | Why local and POPIA-first matters for legal data | Frequently Asked Buyer Questions
+
+---
+
+# 3D Scanning & Spatial Mapping (added 2026-12-24)
+
+> **Canonical page:** https://ionity.co.za/3dscan/ · **Book a scan:** https://ionity.co.za/contact.html?service=3dscan · **WhatsApp:** https://wa.me/27646999877 · **Markdown mirror:** https://ionity.co.za/markdown/3dscan.md
+
+## Reality Captured. Microns to Megastructures.
+
+> **Summary:** Book precision 3D scanning services in South Africa & worldwide: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial BIM mapping, drone photogrammetry & AI digital twins by Ionity Global.  
+> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Last updated:** 2026-12-24 · Policy 986 AED
+
+3D Laser Scanning · Industrial LiDAR · Commercial Mapping · Bookings Open
+
+From **±0.02 mm mechanical part metrology** and reverse engineering to **full factory LiDAR**, **industrial plants**, and **commercial BIM mapping** — book high-precision 3D capture on-site or at our Centurion lab, engineered straight into CAD, point clouds, and live AI Digital Twins.
+
+[Enquire / Contact for More](https://ionity.co.za/contact.html?service=3dscan)
+[Book via WhatsApp ↗](https://wa.me/27646999877?text=Hi%20Ionity%20Global%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%203D%20scanning%20project.)
+[Explore Capabilities](https://ionity.co.za/3dscan/#verticals)
+
+MODE: **PART METROLOGY**
+ACCURACY: **±0.02 mm**
+SENSOR: **BLUE LASER + STRUCTURED LIGHT**
+DENSITY: **4.8M PTS**
+AZIMUTH: **022.9°**
+
+****
+
+- 3D Part Metrology
+- Reverse Engineering
+- Scan-to-CAD (STEP)
+- Factory 3D LiDAR
+- Industrial Plant Twins
+- Commercial Property Mapping
+- Scan-to-BIM (Revit)
+- GD&T Deviation Maps
+- Drone Photogrammetry
+- Clash Detection
+- Point Cloud E57 & RCP
+- On-Site Rapid Bookings
+- 3D Part Metrology
+- Reverse Engineering
+- Scan-to-CAD (STEP)
+- Factory 3D LiDAR
+- Industrial Plant Twins
+- Commercial Property Mapping
+- Scan-to-BIM (Revit)
+- GD&T Deviation Maps
+- Drone Photogrammetry
+- Clash Detection
+- Point Cloud E57 & RCP
+- On-Site Rapid Bookings
+
+01 · What We Scan
+
+## Four Pillars of 3D Reality Capture.
+
+Backed by Ionity's toolmaking, mechanical engineering, industrial AIoT, and cloud roots (Antwerp Designs, est. 2018) — we don't just hand you raw noisy clouds; we deliver engineering-grade geometry ready for production, fabrication, leasing, and live digital twins.
+
+**Ionity Global 3D Scanning** provides rapid-turnaround commercial bookings across four primary disciplines: sub-millimetre mechanical component metrology (`±0.02 mm`), full-scale factory and industrial plant terrestrial LiDAR, commercial architecture & Scan-to-BIM property mapping, and UAV aerial/site photogrammetry — available at our Centurion lab or dispatched on-site nationwide across South Africa and internationally.
+
+Metrology Grade · ±0.02 mm · Blue Laser & Structured Light
+
+### 3D Scanning Parts & Components
+
+Capture intricate mechanical assemblies, worn or discontinued spares, castings, injection moulds, impellers, turbine blades, and automotive or aerospace parts with zero contact and micrometer fidelity.
+
+- Reverse engineering broken or legacy parts with no drawings
+- Parametric Scan-to-CAD (`STEP`, `IGES`, SolidWorks, Fusion 360)
+- GD&T colour heat-map wear, warp & first-article inspection
+- Watertight 3D-print & CNC-ready meshes (`STL`, `3MF`, `OBJ`)
+
+±0.02 mm AccuracyReverse EngineeringToolmaking & MouldsCNC / 3D Print
+
+LAB DROP-OFF OR ON-SITE
+[Book Part Scan](https://ionity.co.za/contact.html?service=3dscan)
+
+Industrial LiDAR · ±1.5–3 mm · Terrestrial 360° & SLAM
+
+### 3D Scanning Factories & Industrial Plants
+
+Digitise entire production floors, processing plants, piping corridors, structural steelwork, mining infrastructure, and automated lines at millions of points per second — without halting operations.
+
+- Plant retrofits, machine-line layout & piping/MEP clash detection
+- As-built structural steel, silos, conveyors, tanks & substations
+- Zero-contact capture in hazardous, elevated or tight zones
+- Direct integration into live IoT & AI Predictive Maintenance Twins
+
+Factory FloorsPiping & MEPMining & EnergyZero Downtime
+
+ON-SITE INDUSTRIAL RIG
+[Book Factory Scan](https://ionity.co.za/contact.html?service=3dscan)
+
+Commercial & AEC · Scan-to-BIM · LOD 200–400
+
+### Commercial Mapping & Property Twins
+
+Comprehensive interior and exterior 3D spatial mapping for shopping centres, corporate office parks, warehouses, hospitality venues, healthcare campuses, and multi-storey commercial developments.
+
+- Accurate as-built floor plans, GLA area verification & elevations
+- Scan-to-BIM deliverables in Revit (`RVT`), `IFC` & AutoCAD `DWG`
+- Interactive 3D virtual walkthroughs for leasing, retail & investors
+- Renovation, tenant fit-out & facilities management spatial databases
+
+Commercial EstatesScan-to-BIMWarehousesVirtual Tours
+
+FAST MULTI-FLOOR CAPTURE
+[Book Commercial Map](https://ionity.co.za/contact.html?service=3dscan)
+
+Geo-Referenced · UAV Photogrammetry & Site LiDAR
+
+### Site, Aerial & Forensic 3D Mapping
+
+Large-footprint exterior mapping, drone photogrammetry, stockpile volumetrics, civil infrastructure monitoring, heritage preservation, and legally defensible insurance & forensic scene capture.
+
+- Geo-referenced orthomosaics, DEM/DSM contours & cut/fill volumes
+- Construction progress verification against design schedules
+- Insurance loss documentation, structural damage & incident forensics
+- Heritage monuments, sculptures & custom architectural preservation
+
+Stockpile VolumesConstructionForensics & InsuranceHeritage
+
+GEO-REFERENCED CAPTURE
+[Book Site Mapping](https://ionity.co.za/contact.html?service=3dscan)
+
+02 · Every Scale Covered
+
+## One Partner. Every Tolerance Tier.
+
+Different jobs demand different physics. We match the exact sensor modality — blue laser, structured light, terrestrial LiDAR, SLAM, or UAV photogrammetry — to your object size and required tolerance.
+
+±0.02 mm
+
+10 mm — 1.5 m · Metrology
+
+#### Micro & Mechanical Parts
+
+Gears, blades, moulds, castings, medical/orthotic forms, precision brackets & CNC verification.
+
+**
+
+±0.10 mm
+
+0.5 m — 6 m · High-Res Laser
+
+#### Vehicles, Tooling & Machinery
+
+Automotive chassis & interiors, aerospace panels, industrial pumps, valves & custom fabrication jigs.
+
+**
+
+±2.0 mm
+
+5 m — 150 m · Terrestrial LiDAR
+
+#### Factories, Warehouses & Plants
+
+Complete plant floors, overhead piping, trusses, production lines, substations & commercial interiors.
+
+**
+
+±10 mm
+
+100 m — 50+ ha · SLAM + UAV
+
+#### Commercial Precincts & Terrain
+
+Office parks, mines, quarries, stockpile volumetrics, civil sites, solar farms & urban facades.
+
+**
+
+03 · End-to-End Engineering
+
+## Beyond the Raw Scan — Market-Ready Deliverables.
+
+A point cloud alone doesn't solve a business problem. Ionity processes, models, inspects, and connects your 3D capture directly into your CAD, BIM, ERP, or AI operations.
+
+### Reverse Engineering & Scan-to-CAD
+
+Convert worn, broken, or legacy components with zero original drawings into clean, editable parametric solid models ready for CNC machining, laser cutting, casting, or moulding.
+
+STEP / IGESSolidWorksFusion 360
+
+### Quality Control & GD&T Inspection
+
+Overlay manufactured parts directly against nominal CAD to generate certified 3D colour deviation maps, wall-thickness checks, warp analysis, and audit-ready PDF inspection reports.
+
+Colour DeviationFirst-Article QAWear Analysis
+
+### Factory Retrofit & Clash Detection
+
+Measure twice before fabricating steel or piping. Verify exact tie-in flanges, floor levelness, crane clearances, and conveyor routing inside congested plants before installation day.
+
+NavisworksPiping Tie-InsZero Rework
+
+### Scan-to-BIM & As-Built Floor Plans
+
+Turn legacy commercial buildings, retail centres, and warehouses with outdated blueprints into clean Revit BIM models, 2D AutoCAD floor plans, reflected ceiling plans, and verified GLA schedules.
+
+Revit RVTIFC / DWGLOD 200–400
+
+### 3D Printing, E-Commerce & AR Assets
+
+High-resolution textured meshes for rapid prototyping, custom packaging inserts, automotive aftermarket fitment, interactive 3D web configurators, film/VFX props, and architectural showcases.
+
+STL / 3MFglTF / USDZ8K PBR Texture
+
+### AI-Native Live Digital Twins
+
+The Ionity difference: fuse your 3D scanned factory or commercial facility with ESP32/PLC edge sensors, real-time dashboards, predictive maintenance alerts, and our AEDi AI assistant.
+
+AEDi + AIoTLive TelemetryWebGL Portal
+
+04 · Engineering Formats
+
+## Delivered Ready for Your Exact Software Stack.
+
+Every booking includes clean registration, noise filtering, coordinate alignment, and delivery in the industry formats your engineers, architects, or machinists already use.
+
+| Deliverable Type | Standard File Formats | Primary Commercial Use Case |
+| --- | --- | --- |
+| **Parametric Solid CAD** | `STEP` `IGES` `X_T` `SLDPRT` `F3D` | Reverse engineering, CNC machining, toolmaking, mould repair & part fabrication |
+| **Registered Point Clouds** | `E57` `RCP / RCS` `LAS / LAZ` `XYZ` | Factory layouts, plant engineering, Navisworks clash checks & large-site archives |
+| **BIM & Architectural As-Builts** | `RVT` `IFC` `DWG` `DXF` `PDF` | Commercial renovations, tenant fit-outs, GLA certification & AEC coordination |
+| **High-Res & Textured Meshes** | `STL` `3MF` `OBJ` `PLY` `FBX` | 3D printing, rapid prototyping, heritage archiving, VFX & product visualisation |
+| **Web Digital Twins & Tours** | `glTF / GLB` `USDZ` `360° Web` | Interactive browser walkthroughs, commercial leasing, training & IoT dashboards |
+| **Metrology & QA Reports** | `PDF 3D` `CSV` `GD&T Maps` | Tolerance verification, wear tracking, supplier QA sign-off & insurance evidence |
+
+05 · Fast Commercial Bookings
+
+## From Enquiry to Verified 3D Data in Four Steps.
+
+Whether you have a single broken turbine gear in Centurion or a 20,000 m² industrial facility anywhere in Southern Africa, our booking workflow is built for speed and fixed-scope clarity.
+
+±0.02 mm
+
+Part Metrology Floor
+
+< 2 Hrs
+
+Enquiry Response Time
+
+Zero
+
+Contact / Non-Destructive
+
+SA + Global
+
+Lab & Mobile On-Site Rig
+
+01
+
+#### Enquire & Share Scope
+
+Send a photo of your part, site area (m²), location, and desired output format via our Contact page or WhatsApp.
+
+02
+
+#### Fixed Quote & Booking
+
+Receive a transparent written quote with turnaround SLA and lock in your lab drop-off or on-site mobile scan slot.
+
+03
+
+#### Precision 3D Capture
+
+Zero-contact laser & LiDAR capture executed safely on-site (HSE compliant) or in our controlled Centurion studio.
+
+04
+
+#### QA & Secure Delivery
+
+Point clouds registered, meshes cleaned, CAD/BIM verified, and delivered via encrypted cloud transfer or local drive.
+
+06 · Market Coverage
+
+## Built for Every Industry That Needs Spatial Truth.
+
+Manufacturing & Toolmaking
+
+Mining & Quarrying
+
+Automotive & Motorsport
+
+Commercial Real Estate
+
+Architecture & AEC
+
+Energy & Petrochemical
+
+Logistics & Warehousing
+
+Insurance & Forensics
+
+Aerospace & Robotics
+
+Film, Gaming & Heritage
+
+07 · Buyer Questions
+
+## 3D Scanning FAQ.
+
+### Do you come on-site to scan factories, plants, and commercial spaces?
+
+Yes. Our mobile scanning team deploys directly to sites across Centurion, Pretoria, Johannesburg, Gauteng, nationwide throughout South Africa, and internationally for industrial plants, warehouses, and commercial buildings.
+
+### Can I ship or drop off mechanical parts at your lab?
+
+Absolutely. Smaller components, moulds, gears, castings, and prototypes can be dropped off or couriered to our Centurion facility for fast-turnaround ±0.02 mm metrology scanning and reverse engineering.
+
+### Will scanning interrupt our factory production line?
+
+No. Our terrestrial LiDAR and mobile SLAM systems are 100% non-contact and eye-safe, allowing capture during normal operations or brief planned maintenance windows with zero disruption.
+
+### Can you link our 3D scan into an interactive AI Digital Twin?
+
+Yes — that is Ionity Global's signature advantage. We can connect your factory or commercial 3D model directly to live IoT telemetry, predictive maintenance alerts, and our AEDi Native-AI platform.
+
+08 · Book Your 3D Scan
+
+## Ready to Capture Your Part, Factory, or Space?
+
+Tell us what you need scanned — a single precision component, an entire manufacturing floor, or a commercial building complex — and we'll respond within 2 hours with scope, timeline, and pricing.
+
+[Enquire / Contact for More](https://ionity.co.za/contact.html?service=3dscan)
+[WhatsApp +27 64 699 9877 ↗](https://wa.me/27646999877?text=Hi%20Ionity%20Global%2C%20I%20would%20like%20to%20enquire%20about%203D%20scanning%20bookings.)
+[Explore All Services](https://ionity.co.za/services.html)
+
+Centurion, Gauteng, South Africa · Mobile Dispatch Nationwide & Global · [ai@ionity.today](mailto:ai@ionity.today) · [+27 64 699 9877](tel:+27646999877)
+
+---
+
+

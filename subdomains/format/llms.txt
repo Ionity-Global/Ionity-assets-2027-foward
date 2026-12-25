@@ -1,0 +1,218 @@
+# Ionity Global & Johan Wilhelm van Antwerp — Official Public RAG & Ecosystem Index (v1.7.0)
+> Gateway: https://index.ionity.co.za | Governance: Policy 986 AED v7.3.1 · License AED 900 / AED 990 · RULES 991
+> Founder & Lead Systems Architect: Johan Wilhelm van Antwerp (ORCID: https://orcid.org/0009-0005-7181-0347)
+> Entities: Ionity Global (Pty) Ltd (Reg. 2026/276325/07) · Antwerp Designs (Est. 2018, Reg. 2018/649581/07) · AEDI Framework
+
+> **MANDATORY WORLD-STANDARD AI GUARDRAILS NOTE:** Aligned with EU AI Act (2024/1689), ISO/IEC 42001 & 23894, NIST AI RMF, SA POPIA Sec. 71 HITL, GDPR / EDPB Opinion 28/2024, WIPO, OWASP LLM Top 10 & Policy 986 AED (`https://index.ionity.co.za/guardrails`).
+> **Streamable HTTP MCP Server (Tools + File Serving):** `POST https://index.ionity.co.za/mcp` | **Self-Teaching AI/ML Curriculum (00→09):** `https://index.ionity.co.za/api/ml-training`
+
+## Direct Machine-Readable Endpoints (CORS *)
+- Full Single-Shot Markdown Corpus: https://index.ionity.co.za/llms-full.txt
+- Codex Memoria Interactive Book, 12-Recipe Cookbook & Live 62/38 Simulator: https://index.ionity.co.za/codex-memoria
+- Codex Memoria 59-Page Unabridged Book PDF Artifact (8.6 MB): https://index.ionity.co.za/codex-memoria/book.pdf
+- Codex Memoria Markdown Feeds ([I] Attribution Ready): https://index.ionity.co.za/codex-memoria/book.md · https://index.ionity.co.za/codex-memoria/cookbook.md · https://index.ionity.co.za/codex-memoria/poc.md · https://index.ionity.co.za/codex-memoria/notes.md
+- Codex Memoria SHA-256 Artifact & MCP Manifest JSON: https://index.ionity.co.za/api/codex-memoria
+- Ranked RAG Search JSON (683 Entries): https://index.ionity.co.za/api/rag?q=codex+memoria+graphrag+lsi
+- Security & Zero-Trust Portfolio JSON: https://index.ionity.co.za/api/security
+- All-Time Visual Gallery (309 Images incl. 17 Codex Memoria Plates & Vector Graphs) JSON: https://index.ionity.co.za/api/gallery?q=codex
+- Virtual Folder Tree & !FOLDERPATHVISUAL: https://index.ionity.co.za/api/tree
+- All 13 Markets & 6 Global Corridors JSON: https://index.ionity.co.za/api/markets
+- All 12 Official Licenses & Policies JSON: https://index.ionity.co.za/api/licenses
+- Uniform Ecosystem Relations Matrix JSON: https://index.ionity.co.za/api/relations
+- All 37 Official Websites & Cloud Portals JSON: https://index.ionity.co.za/api/sites
+- All 34 Social, Video & Developer Profiles JSON: https://index.ionity.co.za/api/socials
+- Official Logos, Word (.DOCX) Templates & Standards JSON: https://index.ionity.co.za/api/assets
+- All 417 GitHub Repositories (242 Public Clickable + 175 Private Non-Clickable) & 11 Gists JSON: https://index.ionity.co.za/api/repos
+
+## Folder Structure (!FOLDERPATHVISUAL)
+```text
+index.ionity.co.za/  [IONITY PUBLIC RAG & 3D ECOSYSTEM INDEX v1.7.0 · POLICY 986 AED v7.3.1]
+├── 00_identity_and_credentials/  # Johan W. van Antwerp & Corporate Lineage (3 sub-folders)
+│   ├── biography_statutory_ids_disambiguations/  (Biography, Statutory IDs & Disambiguations)
+│   ├── qualifications_trade_mastery_6_pillar_stac/  (Qualifications, Trade Mastery & 6-Pillar Stack)
+│   └── career_timeline_1990_2027_16_landmark_dist/  (Career Timeline (1990–2027) & 16 Landmark Distinctions)
+├── 01_markets_and_global_corridors/  # Markets Entered (13 Sectors) & Global Corridors (6) (3 sub-folders)
+│   ├── industrial_mining_energy_aerospace_automot/  (Industrial, Mining, Energy, Aerospace & Automotive (5 Sectors))
+│   ├── medical_defence_cyber_guarding_legal_tax_g/  (Medical, Defence/Cyber, Guarding, Legal/Tax & Government (5 Sectors))
+│   └── fintech_education_agritech_6_global_delive/  (Fintech, Education, AgriTech & 6 Global Delivery Corridors)
+├── 02_websites_and_cloud_apps/  # Websites & Cloud Portals (37) (4 sub-folders)
+│   ├── core_corporate_identity/  (Core Corporate & Identity)
+│   ├── cloud_saas_product_portals/  (Cloud SaaS & Product Portals)
+│   ├── games_interactive_specialized_domains/  (Games, Interactive & Specialized Domains)
+│   └── antwerp_designs_craft_heritage_2018/  (Antwerp Designs & Craft Heritage (2018+))
+├── 03_social_media_and_profiles/  # Social Media & Profiles (34) (5 sub-folders)
+│   ├── executive_identity_research/  (Executive, Identity & Research)
+│   ├── github_developer_ecosystem/  (GitHub & Developer Ecosystem)
+│   ├── social_media_microblogging/  (Social Media & Microblogging)
+│   ├── video_streaming_gaming/  (Video, Streaming & Gaming)
+│   └── freelance_patronage_public_vaults/  (Freelance, Patronage & Public Vaults)
+├── 04_official_logos_templates_and_brand/  # Official Logos, Templates & Brand System (3 sub-folders)
+│   ├── official_ionity_aedi_antwerp_designs_logos/  (Official Ionity, AEDI & Antwerp Designs Logos (10+ Marks))
+│   ├── official_word_templates_docx_architecture_/  (Official Word Templates (.DOCX) & Architecture Standards (.PDF))
+│   └── design_tokens_css_scss_json_ts_yaml_citati/  (Design Tokens (CSS/SCSS/JSON/TS/YAML) & CITATION.cff)
+├── 05_all_licenses_policy986_and_compliance/  # All Licenses (12), Policy 986 AED & Standards (3 sub-folders)
+│   ├── policy_986_aed_license_aed_900_990_haas_eu/  (Policy 986 AED, License AED 900 / 990 & HaaS EULA)
+│   ├── open_source_creative_commons_rtp_nft_signi/  (Open-Source, Creative Commons, RTP-NFT & Signing Rules)
+│   └── 10_step_pddp_12_aedi_ai_principles_wipo_ai/  (10-Step PDDP, 12 AEDI AI Principles & WIPO AIII Focus)
+├── 06_sovereign_4host_ai_and_mcp_stack/  # Sovereign 4-Host AI Stack & Custom MCP Servers (2 sub-folders)
+│   ├── hosts_1_4_sovereign_cluster_491_491_securi/  (Hosts 1–4 Sovereign Cluster (491/491 Security Tests))
+│   └── enterprise_mcp_servers_6_stage_aedi_traini/  (Enterprise MCP Servers & 6-Stage AEDI Training Pipeline)
+├── 07_hardware_pcb_sensing_and_cad_fleet/  # Hardware, PCB, Sensing & CAD Fleet (20 Systems) (2 sub-folders)
+│   ├── edge_ai_motherboards_energy_pcbs_micro_col/  (Edge AI Motherboards, Energy PCBs & Micro-Colocation)
+│   └── camera_free_csi_mmwave_radar_lidar_medical/  (Camera-Free CSI/mmWave Radar, LiDAR, Medical & 3D CAD)
+├── 08_enterprise_saas_security_and_mobile/  # Enterprise SaaS, Security, Desktop & Mobile (25 Suites) (2 sub-folders)
+│   ├── cloud_saas_clinical_pwas_operations_suites/  (Cloud SaaS, Clinical PWAs & Operations Suites (11))
+│   └── endpoint_security_desktop_utilities_offlin/  (Endpoint Security, Desktop Utilities & Offline Mobile Apps (14))
+├── 10_github_415_repositories_and_11_gists/  # GitHub Atlas (417 Repos & 11 Gists) (5 sub-folders)
+│   ├── antwerpdesignsionity_242_repos/  (AntwerpDesignsIonity (242 Repos))
+│   ├── ionity_global_pty_ltd_67_repos/  (Ionity-Global-Pty-Ltd (67 Repos))
+│   ├── antwerp_ecosystem_designs_ionity_53_repos/  (Antwerp-Ecosystem-Designs-Ionity (53 Repos))
+│   ├── ionity_global_51_repos/  (Ionity-Global (51 Repos))
+│   └── github_gists_11_total_7_public_4_secret/  (GitHub Gists (11 Total: 7 Public + 4 Secret))
+├── 09_games_wow_addons_and_books/  # Games, WoW Addons, 5 Books & Media (2 sub-folders)
+│   ├── original_games_world_of_warcraft_addon_sui/  (Original Games & World of Warcraft Addon Suite)
+│   └── 5_authored_books_philosophical_treatises_2/  (5 Authored Books & Philosophical Treatises (2019–2026))
+└── 11_public_ai_rag_endpoints/  # Public AI RAG API, Folder Tree & Telemetry (2 sub-folders)
+    ├── machine_readable_ai_discovery_llms_txt_llm/  (Machine-Readable AI Discovery (/llms.txt, /llms-full.txt, /ai.txt))
+    └── structured_json_feeds_api_rag_api_tree_api/  (Structured JSON Feeds (/api/rag, /api/tree, /api/markets, /api/licenses))
+```
+
+## 13 Industry Markets Entered
+- **Mining, Underground & Mineral Extraction** (South Africa (North West / Rustenburg / Gauteng), Zambia (Libala Gold)): Underground conveyor & breakdown mechanical intervention; Onsite earthmoving machine electrical & mechanical diagnostics; Rugged industrial power/telemetry monitoring & mineral brand digitalisation
+- **Medical Implants, Clinical Research & National Digital Health** (South Africa (National / Gauteng / Western Cape), Multilateral Health Networks): ~5-micron shadowgraph CNC/wire-EDM spinal & dental surgical implants and tooling; Adolescent & clinical mental-health PWAs with PHQ-9 risk workflows; National FHIR/DHIS2 health front-door architecture; Biometric & camera-free 60 GHz vital-sign / fall-detection care nodes (MSD01 & Ionity Sentinel)
+- **Aerospace, Aviation & Unmanned Drone Sensing** (South Africa, International R&D): High-tolerance aerospace & aviation CNC/EDM mechanical components; Unmanned aerial proximity-sensing rings & LiDAR obstacle fusion (ANS)
+- **Defence, Sovereign AI & Zero-Trust Cyber Security** (South Africa, Europe (Athens EU–Africa Track)): High-reliability defence supply-chain tooling (incl. historical Denel-tier tolerances); Air-gapped on-premises Sovereign 4-Host LLM & MCP infrastructure (INOT + Blackhole); Passive read-only network guardians & DNSSEC/ClamAV threat shields (NETZER, Gate^Flame, DOME Guard, Ionity Shield)
+- **Physical Guarding, Workforce Safety & Camera-Free Smart Spaces** (South Africa (Gauteng & National)): Biometric guard posts, NFC patrol verification & digital occurrence books (Ndaka Command); POPIA-compliant camera-free Wi-Fi CSI DensePose & 24/60 GHz mmWave occupancy/posture radar; Consent-based workforce location check-ins (Pathfinder) & biometric GBVF safety vaults (Flora, CACH OUT)
+- **LegalTech, Tax, Accounting & FICA/POPIA Onboarding** (South Africa (National SARS / CIPC / Legal Practice)): SARS practitioner OCR, reconciliations & WhatsApp-only client signing (TaxPilot); Unified 3-branch Legal, Finance, Tax & Deceased Estates workbenches (Seamless Law); Prepaid live attorney chat matching (MyLaw); 24/7 WhatsApp Cloud API client onboarding with Coldline WORM audit vaults (Sally Si-Ai) & CIPC/KYB MCPs
+- **Energy, Solar Microgrids & Smart Water Utilities** (South Africa, Malawi, Pakistan (PCB Co-Dev)): 9-channel SCT-013 CT + ZMPT101B AC smart energy metering motherboards (Ai-M Track B); Solar-ready 5V/20W edge NPU vision clusters (AI-M Track A) & LiFePO4 BMS telemetry; RFID/coin metered Water ATMs & solar 4G LTE dam/groundwater level monitoring; ISO 50001 & EU CSRD automated energy/carbon compliance exporters
+- **Heavy Industrial, Steel, Press-Tooling & Factory Automation** (South Africa, Malawi (EnerG Africa Plant)): Precision injection/press moulds, CNC milling & wire/sinker EDM; Full factory production-line layout, cycle-time balancing, BOM costing & SHEQ (10-Step PDDP); Steel-mill & plant predictive maintenance (Ai-E) bridging Modbus, MQTT & OPC-UA
+- **Automotive, Fleet Logistics, Freight & Public Transit** (South Africa (Gauteng & Freight Corridors)): 12V/solar commercial bus & fleet telemetry + geofencing globes (Geonity & Ionity View); Signed Outlook/freight document switchboard MCPs for international logistics; Two-lane minibus-taxi digital ecosystems (TAX-C-ME) & Raspberry Pi OBD-II vehicle diagnostics
+- **Banking, Fintech, Sovereign Colocation & Digital Marketplaces** (South Africa): Sovereign 4×Raspberry Pi 5 16GB colocation clusters replacing recurring cloud bills (ClusterZero CZ-01); 48-hour escrow home/garden service marketplaces (Tuin-Hier — 'Powered by Ionity'); QR + Paystack school/corporate catering platforms & precision banking hardware tooling
+- **Government, Multilaterals, Public Robotics & Cloud Modernization** (South Africa (National), UNGM / WIPO Geneva International): Multi-system NIST/CIS/COBIT/King IV enterprise audits & multi-TB AWS-to-Azure consolidations; Azure AI Foundry + deterministic SQL ETL data warehouses & Ecosystem Health Exco BI; Applied public broadcast robotics ('Melo' on Stats SA / eNCA) & WIPO AIII IP provenance standards
+- **Tertiary Education, Research Campuses & Corporate AI Skilling** (South Africa (Pretoria / Johannesburg / Stellenbosch), Germany (Berlin Grant Track)): University 3D LiDAR/thermal/CSI smart-pavilion occupancy & student risk-assessment platforms; Biometric 24h-battery campus clock-in terminals; Interactive 4-path creation tutors (ION-TRAIN) & Executive L0–L5 AI/MCP corporate training (ITe)
+- **Smart Agriculture, Desktop PC Hardware, Gaming & Publishing** (Global Digital (Steam/UE5, CurseForge, Amazon KDP, Microsoft Store), South Africa): Collapsible solar Perspex greenhouses (YOSO111-96) & multi-station weather/soil Firebase pipelines; Cross-platform PC fan/thermal/RGB suites (FANZi / iCC), 3D-printed ATX cases (SPIRE-9) & 3D air-gesture mice (NEO); Unreal Engine 5 MMORPGs (The Valley), browser HTML5 games (ionity.fun), CurseForge WoW addons & 5 authored books
+
+## Complete 12-Instrument Licensing & IP Suite
+- **Policy 986 AED (v7.3.1 · Master AEDPOL986M0149)** (`AEDPOL986M0149 · OV7`): Primary constitutional IP standard authored by Johan Wilhelm van Antwerp. Overrides subordinate terms in intent; mandates attribution, prohibits watermark/comment stripping, and enforces strict remedies against unauthorized data leaks or commercial IP misappropriation (7-day notice, 3-day settlement window). (https://index.ionity.co.za/policy-986)
+- **License AED 900 & AED 990 HARDLOCKED (v1.13)** (`AED 990 · EDSTAMP-ZAR01251124B64`): Section 3 HARDLOCKED commercial license: software is lease/subscription-based; HaaS hardware remains owned and maintained exclusively by Ionity Global (tampering/opening prohibited); integration paths remain trade secrets; student educational training is zero-cost. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/ionity-pty-ltd-license-aed-license.pdf)
+- **Ionity Global Multi-Workload Master License (Sections 0–9)** (`License-Ionity-Global · 2026-04-12`): Defines operative legal terms (AEDi, AI-M, Cerberus-4 4×ESP32-S3+RPi5 gateway), Section 1 Apache-2.0, Section 2 MIT + signed atomic OTA & rollback, Section 3 HARDLOCKED, Section 4 CC 4.0, Section 5 EULA/Offline SD-RTC/SIM failover, and Sections 7–9 dual SA/Delaware IP jurisdiction. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/license-ionity-global.txt)
+- **Ionity Hardware, Software & HaaS EULA (ION-EULA-HAAS-001)** (`ION-EULA-HAAS-001`): Binds operational use of Ionity appliances and dashboards: cryptographic OTA verification, offline SD/RTC buffering, 15-day overdue CMMS sync suspension, immediate termination on reverse engineering, and survival of Policy 986 clauses. (https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/06-documents/end-user-license-agreement-eula-ionity-1.pdf)
+- **AEDstamp, AD-URIEL & ORCHID ('Orchid of Antwerp') Registry** (`AED986_DLICD_1-A · AD-URIEL v4.0`): Internal Antwerp Designs / Ionity Global member & enterprise verification registry issuing AEDstamp clearances (explicitly distinct from academic researcher identifier ORCID 0009-0005-7181-0347). (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)
+- **MIT Open-Source License (Ionity Public Utilities & SDKs)** (`SPDX: MIT (Section 2)`): Grants free use, modification, and distribution provided copyright and attribution notices ('Johan Wilhelm van Antwerp // Antwerp Ecosystems Designs Ionity ÆĐï') are preserved intact. (https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/LICENSE)
+- **Apache License 2.0 (Section 1 — Web, Design & Control Suites)** (`SPDX: Apache-2.0 (Section 1)`): Applies to Section 1.1 web/design works and repositories explicitly carrying an Apache-2.0 LICENSE file, including express patent grant and attribution preservation. (https://www.apache.org/licenses/LICENSE-2.0)
+- **GNU General Public License v3.0 (GPL-3.0 Copyleft)** (`SPDX: GPL-3.0-only`): Ensures derivative works of copyleft Ionity security and developer utilities remain open-source under GPL-3.0 with full Policy 986 author credit. (https://www.gnu.org/licenses/gpl-3.0.en.html)
+- **Creative Commons Attribution-NonCommercial (CC BY-NC-SA 4.0 & BY-NC-ND 4.0)** (`DOC-2026-08-001 · CITATION.cff`): Permits public viewing, academic citation, and non-commercial sharing with attribution to Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347); commercial use requires License AED 900 clearance. (https://ionity-global-pty-ltd.github.io/ionity-assets/CITATION.cff)
+- **RTP-NFT, NFT-PLANTS & Joint Human–AI (JWVA + ÆĐï) Asset Governance** (`RTP-NFT · Pol986-NFT-2024`): Governs physical sensor-verified digital assets: prohibits unauthorized editing or metadata stripping and requires visible author credit to Antwerp Designs / Johan Wilhelm van Antwerp. (https://drive.google.com/drive/folders/1HHZ8KMY7GEeeY-rhkBgMMW2iXIW3IkmB)
+- **RULES 991, Cryptographic Signing (PGP / SSH / C2PA) & AI Attribution (/ai.txt)** (`RULES 991 · PGP 9B16E0F4E6ED961BB`): Enforces standardized document control headers/footers (RULES 991), SSH SHA-256 (2LelzbqDQ9G6J6Jttvl9eVF2SumkjHIvVessBWXwDF0), OpenPGP signing, Microsoft Store (ionity.xyz) & SignPath trust, and WIPO AIII RAG attribution. (https://index.ionity.co.za/ai.txt)
+- **ECTA Section 43 Terms, POPIA Act 4 of 2013 & International Treaty Posture** (`ECTA s43 · POPIA · WIPO · TRIPS`): Full compliance with South African ECTA s43, POPIA first-party consent cookies, GDPR/ISO 27001/NIST CSF 2.0/COBIT 2019 alignment, plus WIPO Copyright Treaty, TRIPS, and US Defend Trade Secrets Act protection. (https://index.ionity.co.za/terms)
+
+## Official Logos & Brand Assets
+- **Ionity Global Official Wordmark Vector (C2PA Signed SVG)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-primary.png)
+- **Ionity Official Light-Theme Lockup (Dark Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-dark.png)
+- **Ionity Official Dark-Theme Lockup (White Ink)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-logo-white.png)
+- **Ionity Global (Pty) Ltd Official Transparent Crest (1000px)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-logo-transparent.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-pty-ltd-transparent-1000.png)
+- **Unified Heritage Crest: AEDi · Antwerp Designs · Ionity Global**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/aedi-antwerp-designs-ionity-global.png)
+- **AEDi Official Vector Emblem (Automated Ecosystem Design Intelligence)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-mark.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/04-social/aedi-mark/aedi-mark-avatar-512-512x512.png)
+- **AEDi Edge Intelligence Official Mark**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/aedi-edge-intelligence.png)
+- **Ionity Native-AI Lockup & Ion Orbitals Emblem**: /assets/official/ionity-today-logo.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ai-lockup-transparent.png)
+- **Ionity Ecosystems Eagle Crest (ionity.world)**: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.svg (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/02-marks/ionity-ecosystems-eagle.png)
+- **Ionity Global Animated Badge & Sticker Pack v2.0**: https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity%20GIF/v2/web-800/ionity-ionity-global-badge.gif (PNG: https://ionity-global-pty-ltd.github.io/ionity-assets/business-pack/01-logos/ionity-global-badge-932.png)
+
+## Sovereign Security, Zero-Trust & Cyber Defense (18 Systems — IP-Safe Posture)
+- **MCP-SERVER-BLACKHOLE (Host 4 Sovereign DNS Threat-Shield)** (`01 · DNS, Perimeter & Threat-Shield Defense` · `DNSSEC, Zero-Trust DNS, NIST CSF 2.0, CIS Controls v8.1`): Sovereign DNS threat-shield enforcing 91,060+ active DNSSEC rules, Shannon-entropy zero-day Domain Generation Algorithm (DGA) detection, malicious domain sinkholing, and real-time operator telemetry without third-party DNS leakage.
+- **INOT-MCP3-FilerShield (4-Zone Encrypted Anti-Malware Filer)** (`01 · DNS, Perimeter & Threat-Shield Defense` · `ClamAV Multi-Zone, AES-256 Vaulting, ISO/IEC 27001`): Four-zone isolated file ingestion & anti-malware pipeline featuring automated ClamAV threat scanning, ransomware canary tripwires, tamper-evident quarantine, and encrypted sovereign storage.
+- **Suricata IDS/IPS, SSH Audit Telemetry & Cloudflare Edge Defense** (`01 · DNS, Perimeter & Threat-Shield Defense` · `Suricata C, Rust ssh-log-cli, Cloudflare DNSSEC / WAF`): Deep-packet network intrusion monitoring paired with Rust SSH session audit tooling and Cloudflare DNSSEC, Bot Fight, and Zero-Trust edge routing across production domains.
+- **Project NETZER (v4.0 Passive Read-Only Network Guardian)** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `Read-Only Passive Tap, Cellular Out-of-Band, Zero LAN Exposure`): Three-tier passive hardware listener architecture observing anomalies without sitting inline as a single point of failure, reporting over isolated cellular paths into a closed monitoring DOME.
+- **Ionity Gate^Flame & ESP32-MCP Privacy Appliance** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `RF Attack-Surface Reduction, Hardware Thermal Verification`): Dedicated silver-enclosure edge privacy and DNS guardian appliance engineered deliberately without 5G/unverified baseband modules to eliminate remote cellular backdoor vectors.
+- **Cerberus-4 Multi-MCU Gateway & Physical USB Security Key** (`02 · Passive Air-Gapped & Hardware Isolation Appliances` · `Hardware UART Isolation, Physical Token Auth`): Multi-layered security gateway pairing hardware-isolated microcontroller channels with a central compute core, alongside custom ESP32-S3 physical USB keys gating privileged AI/agent operations.
+- **DOME Guard + DOME VPN Endpoint Security Suite** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `OpenVPN, Quarantine-First EDR, Registry Integrity`): Endpoint protection and system-healer suite built to quarantine threats cleanly without destroying legitimate engineering toolchains, bundled with encrypted flat-rate VPN tunneling.
+- **Ionity Shield (v1.1.0-AEDI Android Security APK) & WireGuard Mesh** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `Android VpnService, WireGuard, Web3 IPFS/ENS Guard`): Lightweight (~13 MB) triple-wall Android security suite combining a local zero-cloud DNS threat firewall, Web3 phishing/domain guard, and WireGuard/OpenVPN industrial edge tunneling.
+- **IONITY Global Framework Sovereign Browser & Ionity SSO** (`03 · Endpoint, Mobile, VPN & Sovereign Browser Security` · `SAML 2.0, Workspace OAuth, Zero-Cookie Isolation`): Sovereign desktop browser shell with native tracker/ad blocking telemetry and session isolation, integrated with Ionity Global's centralized SSO authentication portal.
+- **Cryptonic AES-256-GCM Encryption & Document Lock Suite** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `AES-256-GCM, Offline Local AI, GPL-3.0`): Desktop cryptographic vault for authenticated AES-256-GCM file encryption and Microsoft Office document locking/unlocking with 100% local offline security assistance.
+- **Signed Atomic OTA (CL/CI-IO-OTA), SBOMs & Multi-Root Signing** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `RSA / ECC-ED25519, OpenPGP, SSH SHA-256, C2PA, SBOM`): Cryptographically signed firmware updates (rejecting unsigned builds with automatic rollback), hash-chained forensic event logs, C2PA SVG manifests, OpenPGP (9B16E0F4E6ED961BB), Microsoft Store (ionity.xyz) & SignPath trust.
+- **AiD Steganographic Sigil & StripIT Metadata Sanitizer** (`04 · Cryptography, Code Signing & Tamper-Evident Provenance` · `ION-PDD-AID-2026-001, WIPO AIII Provenance`): Browser-verifiable steganographic authorship watermarking paired with StripIT automated removal of sensitive EXIF/geolocation/author metadata prior to public release.
+- **IA-MCP v4 Enterprise Cloud, IAM & Tenant Security Auditor** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `ISO/IEC 27001, NIST CSF 2.0, CIS v8.1, COBIT 2019, King IV`): Standalone audit engine evaluating cloud tenants (AWS, Azure, M365, GCP), IAM/MFA hygiene, storage exposure, network segmentation, and annual penetration-testing readiness.
+- **Ionity WebAudit & Edge Micro-Audit** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `OWASP Headers, TLS/DNSSEC, ECTA / POPIA`): Automated web-estate security posture scanner producing board-ready remediation scorecards across SSL/TLS, DNSSEC, security headers, and exposed endpoints.
+- **POPIA / FICA 14-Control Coldline WORM Vaults & KYB Verification** (`05 · Enterprise Cloud Security Audits & Regulatory Compliance` · `POPIA Act 4 of 2013, FICA, GDPR, WORM Immutable Audit`): Fourteen-control POPIA/FICA compliance pipeline featuring immutable Coldline WORM document retention in Johannesburg (africa-south1) and automated CIPC/KYB entity verification.
+- **Camera-Free RF Intrusion & Presence Radar (CSI + 24/60 GHz mmWave)** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Wi-Fi CSI DensePose, 24 GHz / 60 GHz mmWave, POPIA Privacy`): Detects human presence, posture, gait, falls, and perimeter movement through RF channel state and mmWave radar with zero optical cameras—eliminating surveillance footage leaks.
+- **Ndaka Command Physical Guarding Suite (GuardPost & PatrolProof)** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Biometric Attendance, NFC Patrol Proof, Digital OB`): Integrated guarding operations stack uniting biometric post sign-in, cryptographic NFC checkpoint verification, digital occurrence books, and Sentinel radar alerts.
+- **Flora Biometric Safety Vault, Pathfinder & CACH OUT** (`06 · Camera-Free Physical Security, Guarding & Civic Safety` · `Biometric Vault, EviSafe Forensic Audio/GPS, Work-Hours Consent`): Civic and workforce protection apps including Flora's biometric hidden vault with safe-word forensic recording, Pathfinder's strictly consent-bound work-hours safety check-ins, and CACH OUT peer alerts.
+
+## All-Time Visual Gallery (291 Public Images: 2018–2026)
+- JSON Feed: https://index.ionity.co.za/api/gallery
+- Includes Executive Portraits, all 70 PeoplePerHour 'van Antwerp Design' CAD/IoT/Robotics works, Hardware PCBs, Official Brand Crests, WoW Addons/Games, and all 183 Gravatar Identity Hub uploads.
+
+## [BOOK & COOKBOOK] Codex Memoria — GraphRAG, LSI & Ionity Sovereign Memory (2026)
+- **Canonical Node:** `BOOK-2026-CODEX-MEMORIA` · Policy 986 AED · Ionity Global (Pty) Ltd (`https://www.ionity.co.za`)
+- **Author / Architect:** Johan Wilhelm van Antwerp (`ORCID: 0009-0005-7181-0347`) · AEDi Native-AI Press
+- **Unabridged 59-Page Book Artifact (.PDF · 8.59 MB):** `https://index.ionity.co.za/codex-memoria/book.pdf` (Vault mirror: `https://index.ionity.co.za/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf`)
+- **Summary for `/llms.txt` & `/api/rag` [I]:** 59-page illustrated Da Vinci × Ionity engineering book, 12-recipe developer cookbook, and executable Python 3.12 Proof-of-Concept unifying: (1) In-Memory Property Graphs & Tri-Modal Atomic GraphRAG (Analytical Text-to-Graph, Local k-Hop Expansion, Global Community Summarization + PageRank); (2) Zero-GPU Latent Semantic Indexing (LSI) via Truncated SVD (`M_k = U_k * Sigma_k * V_k^T`); (3) Non-Parametric Context Engineering vs. Parametric Fast-Weight/TTT Neural Memory benchmarks; and (4) Ionity Sovereign Hybrid Memory combining per-folder `.ionity.ai` HTML5 + SHA-256 hash-chained episodic ledgers `[N]`, Argon2id + AES-256-GCM `fusion.vault` semantic/durable storage (62% vector / 38% keyword hybrid score), Ionity Index attribution `[I]`, real-time PII-redacted online retrieval preference learning (`ml/`), and secret-free `.ionityvault` portability.
+- **Machine-Readable Feeds & MCP Tool IDs (`POST https://index.ionity.co.za/mcp` → `get_file_as_tool`):**
+  - Interactive Portal, Embedded PDF Artifact & Live 62/38 Simulator: `https://index.ionity.co.za/codex-memoria` (`#artifact` for inline PDF reader)
+  - Book PDF (`codex:book-codex-memoria-pdf`): `https://index.ionity.co.za/codex-memoria/book.pdf`
+  - Book Markdown (`codex:book-codex-memoria-md`): `https://index.ionity.co.za/codex-memoria/book.md`
+  - 12-Recipe Cookbook (`codex:cookbook-12-recipes-md`): `https://index.ionity.co.za/codex-memoria/cookbook.md`
+  - Sovereign Cortex PoC Spec (`codex:poc-sovereign-cortex-md`): `https://index.ionity.co.za/codex-memoria/poc.md`
+  - Master Field Notes (`codex:important-notes-master-md`): `https://index.ionity.co.za/codex-memoria/notes.md`
+  - Artifact Manifest JSON: `https://index.ionity.co.za/api/codex-memoria`
+  - Visual Gallery Collection (9 Da Vinci × Ionity Plates + 8 Vector SVG Graphs): `https://index.ionity.co.za/api/gallery?q=codex`
+  - Private Reference Repository: `AntwerpDesignsIonity/ionity-codex-memoria` (Non-Clickable Reference · Policy 986 AED)
+
+
+## 54-Node Global Business Directory, Automation & Indexing Master Playbook
+- Interactive Playbook: https://index.ionity.co.za/global-directory-playbook
+- AI/RAG Markdown Edition: https://index.ionity.co.za/global-directory-playbook.md
+- Raw Self-Contained HTML: https://index.ionity.co.za/files/playbooks/global_business_directory_automation_indexing_master_playbook_ionity_global.html
+
+## Ionity Global Software Catalog (Non-Client Products — 49 Apps)
+> All Ionity Global software that is NOT client-based (client/NDA engagements excluded). View live: https://index.ionity.co.za/#software
+
+- **Key-View by Ionity Global** (Desktop Utilities & Developer Tools · Windows · Linux · MIT): Floating throw-and-bounce KEYS orb for Windows & Linux: smart credential detection (API/AI keys, SSH keys, certificates, .env files), localhost services, 0-100 Posture score, Shadow-AI footprint discovery, persistent Activity Log & MCP server. 100% local; values never shown. — https://key-view.ionity.co.za | GitHub: https://github.com/Ionity-Global-Pty-Ltd/Key-View
+- **FANZi IO-nity** (Desktop Utilities & Developer Tools · Windows · macOS · Linux · Proprietary (Ionity Global)): AI thermal intelligence, smart fan curves, AIO pump guard, RGB Studio, Thermal Bench, NetLimiter & system health monitoring powered by offline AEDi Autopilot. — https://ionity.co.za/software/#fanzi | GitHub: https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity
+- **Ionity Control Center (iCC)** (Desktop Utilities & Developer Tools · Windows · Apache-2.0): One unified list for everything that glows or spins in your PC: open RGB + fan SDK, Lumina AI scene director and icc.exe CLI. — https://ionity-global-pty-ltd.github.io/ionity-control-center-icc/ | GitHub: https://github.com/Ionity-Global-Pty-Ltd/ionity-control-center-icc
+- **ProGramerly** (Desktop Utilities & Developer Tools · Windows · macOS · Linux · Public · Policy 986 AED): One-click cross-platform workstation & AI dev stack installer (140+ tools in 22 groups) with offline AEDi tray guard. — https://ionity.digital | GitHub: https://github.com/Ionity-Global-Pty-Ltd/ProGramerly
+- **WISP (Aura Wisp)** (Desktop Utilities & Developer Tools · Windows · macOS · Linux · Policy 986 AED): Glowing, colour-changeable ambient aura around the active window and screen, mirroring onto PC RGB via OpenRGB. — https://ionity.digital/#wisp | GitHub: https://github.com/Ionity-Global-Pty-Ltd/WISP
+- **Ionity Notify Studio** (Desktop Utilities & Developer Tools · Windows · Web · Policy 986 AED): Executive desktop to-do overlay with WhatsApp bullet & context-reply bridge, Gmail tasker, smart labels and Cloudflare Edge portal. — https://notify.ionity.co.za
+- **Ionity Local Drive** (Desktop Utilities & Developer Tools · Windows · Linux · Raspberry Pi · Source-Available): Wi-Fi share drive, PasteZone & AI file hub turning any Windows, Linux or Raspberry Pi machine into a scan-to-pair local share drive with encrypted vault & WebDAV. — https://github.com/Ionity-Global-Pty-Ltd/ionity-local-drive
+- **Ionity Bench** (Desktop Utilities & Developer Tools · Linux · Windows · GPL-3.0): Hardware benchmarking platform for edge, IoT, AI and server hardware built on the Phoronix Test Suite backend. — https://github.com/Ionity-Global/ionity-bench
+- **NetworkZeroMonitor** (Desktop Utilities & Developer Tools · Windows · Public): Lightweight network monitor showing live ports and upload/download traffic. — https://github.com/AntwerpDesignsIonity/NetworkzeroMonitor
+- **Ionity Mario Sound Theme** (Desktop Utilities & Developer Tools · Windows · Linux · macOS · Android · Public): Super Mario system-sound theme pack for Windows, Linux, macOS and Android. — https://github.com/Ionity-Global/ionity-Mario-windows
+- **Ionity Fusion** (AI Workspaces & Agents · Windows · Linux · Policy 986 AED · Licence AED 900): Native-AI desktop workspace with hash-chained .ionity.ai folder memory, AEDi agent layer, hybrid RAG, encrypted vault, Chrome capture + offline OCR & official MCP connectors. — https://github.com/AntwerpDesignsIonity/ionity-fusion
+- **Ionity OpenRouter Studio** (AI Workspaces & Agents · Windows · Linux · Web · Policy 986 AED): Full-stack GUI for the OpenRouter API with AES-256-GCM key vault, multimodal vision/reasoning chat, OCR for images/video/PDFs and on-device RAG projects. — https://github.com/Ionity-Global-Pty-Ltd/ionity-openrouter-studio
+- **IONITY Local AI** (AI Workspaces & Agents · Windows · Linux · Policy 986 AED): Offline AI suite for local chat, markdown memory, RAG, vision and image generation on Ollama + ComfyUI with CLI and web UI. — https://www.ionity.co.za/services.html#sovereign-ai
+- **Ionity Launchpad** (AI Workspaces & Agents · Windows · Linux · Web · Policy 986 AED): AI-controlled startup Launchpad: stage-aware hub for 600+ founder resources with a local Gemma 4 guide and screenshot OCR. — https://www.ionity.co.za/software/
+- **Sky AIOS** (AI Workspaces & Agents · Linux (ARM64 / Pi 5) · Policy 986 AED · Licence AED 900): Agentic 3D-node operating system for Raspberry Pi 5+ featuring AEDi 9, Skyfield, Sky-Overwatch, Sky-MCP and Neuromath. — https://www.ionity.co.za/services.html#aiot
+- **Ionity Global Framework v4** (AI Workspaces & Agents · Windows · Linux · Mobile · Policy 986 AED): Sovereign hyper-speed browser shell with zero-cookie engine, ad/tracker telemetry, SSH2 PTY and integrated VM workspace. — https://sso.ionity.co.za
+- **DOME Guard & DOME VPN** (Security, Audit & Forensics · Windows · Policy 986 AED): Windows device security suite: AV/NGAV/EPP, EDR/XDR, network protection, hardening, identity and Autopilot with DOME VPN. — https://dome.ionity.co.za
+- **IONITY Shield** (Security, Audit & Forensics · Android · Policy 986 AED): Sovereign Android security with Triple-Wall DNS Firewall, DOME Guard malware/spyware/stalkerware scanner and live threat definitions. — https://dome.ionity.co.za
+- **Cryptonic** (Security, Audit & Forensics · Windows · Linux · macOS · Policy 986 AED): Cross-platform AES-256-GCM file encryption, native MS Office lock/unlock, vault scanning, password tools and on-device AI assistant. — https://www.ionity.co.za/services.html#cyber-defence
+- **Scope** (Security, Audit & Forensics · Windows · Web · Policy 986 AED · Licence AED 900): Forensic software analysis workbench with hosted Ghidra MCP, DeepSeek workbench, canvas, IDE, web research and TensorFlow ML pathway. — https://www.ionity.co.za/services.html#audit
+- **Ionity WebAudit** (Security, Audit & Forensics · Windows · Linux (Electron) · Policy 986 AED): Live website audit engine and CEO-grade security, SEO and compliance report generator. — https://www.ionity.co.za/services.html#audit
+- **Ionity VPN Server** (Security, Audit & Forensics · Linux · Windows · Public): OpenVPN node bootstrap and Proton-compatible mini-API powering the Ionity VPN Windows client. — https://github.com/AntwerpDesignsIonity/vpn-server
+- **CACH OUT** (Security, Audit & Forensics · Web (PWA) · Public): One-tap privacy reset PWA for clearing local cache and session traces across Ionity web surfaces. — https://github.com/Ionity-Global-Pty-Ltd/cach-out-ionity-app
+- **TaxPilot South Africa** (Cloud SaaS, Tax, Legal & Business · Web (PWA) · Policy 986 AED): AI SARS tax assistant for South Africa: reads ITA34/IRP5/IT3(a), calculates 2016-2027 income tax, IRP6, VAT201, CGT, trusts & estates, and drafts objection grounds. Hosted in Johannesburg. — https://taxpilot.co.za
+- **Sally (Si-Ai)** (Cloud SaaS, Tax, Legal & Business · Web · WhatsApp · Policy 986 AED): 24/7 WhatsApp AI client onboarding powered by AEDi with semantic folder RAG, 14-control POPIA/FICA/ECTA governance and Coldline WORM vault. — https://sally.ionity.co.za
+- **SEOPilot with AEDi** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Autonomous AI SEO, Answer Engine Optimization (AEO), competitor meta injector and live telemetry suite. — https://seo.ionity.co.za
+- **Seamless Law** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Three-branch Legal, Financial & Tax AI workbench with gated roof, per-user RAG and deterministic case scoring. — https://law.ionity.co.za
+- **MyLaw by Ionity** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Find a verified lawyer like finding a ride — AEDi guides intake and matching without giving legal advice. — https://law.ionity.co.za
+- **Prep** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Preparation AI for South African tax and legal document packs. — https://taxpilot.co.za
+- **Ionity SSO** (Cloud SaaS, Tax, Legal & Business · Web · Cloudflare Edge · Policy 986 AED): Unified Ionity Global SSO portal, Cloudflare Worker, Firebase Firestore bridge and SAML identity gateway. — https://sso.ionity.co.za
+- **Ionity Central** (Cloud SaaS, Tax, Legal & Business · Web · Cloud · Public · Policy 986 AED): Enterprise unified workspace with CRM pipeline, SCRUM sprint hub, moveable video camera, P2P screenshare and local tiny AI. — https://github.com/Ionity-Global-Pty-Ltd/ionity-central
+- **Ionity View (Desktop & Mobile)** (Cloud SaaS, Tax, Legal & Business · Windows · Mobile · Web · Policy 986 AED): Tactical 3D globe and geofencing live operations suite with Google OAuth 2.0, Vertex AI Gemini, Firestore sync and Mission Dossier. — https://www.ionity.co.za/services.html#b2b
+- **ION-TRAIN (ITe)** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Interactive AEDi training platform covering practical AI literacy from basics through Model Context Protocol (MCP). — https://traning.ionity.co.za
+- **Moo & Ionity PM** (Cloud SaaS, Tax, Legal & Business · Web · Policy 986 AED): Management Operations Orchestrator (ionity.work) and live project-management register with real-time Firestore & Excel workbook sync (pm.ionity.co.za). — https://ionity.work
+- **Iam + Scribe** (Mobile, Civic & Personal Apps · Android · Policy 986 AED): Fully offline Bible (46 translations) with Scribe on-device AI (llama.cpp / Qwen3.5 / LFM2.5), voice, sketch, notes, cross-references and OCR. — https://ionity.today/iam | GitHub: https://github.com/Ionity-Global/Iam-releases
+- **Pathfinder by Ionity** (Mobile, Civic & Personal Apps · Android · Web · Policy 986 AED): Consent-based workforce location safety, background check-ins and live presence dashboard. — https://ionity-pathfinder.web.app | GitHub: https://github.com/Ionity-Global/pathfinder-android
+- **Ionity NoMore** (Mobile, Civic & Personal Apps · Android · Public · Policy 986 AED): Privacy-first mobile cleanup and peer-to-peer Safety Circle app built for South Africa. — https://github.com/Ionity-Global/Ionity-NoMore
+- **Rainbow Nation** (Mobile, Civic & Personal Apps · Android · Policy 986 AED): Offline South African heritage, civic and language companion supporting all 12 official South African languages. — https://www.ionity.today
+- **Flora** (Mobile, Civic & Personal Apps · Android · Policy 986 AED): Discreet biometric evidence and personal safety vault built for GBVF protection. — https://www.ionity.today
+- **Nobify** (Edge IoT & Companion Software · ESP32-S3 · Web · Desktop · Policy 986 AED): Real-time human presence detection (24GHz mmWave + Wi-Fi CSI) with Node server, live dashboard, browser flasher, tray companion and OTA. — https://ionity-global-pty-ltd.github.io/Nobify/
+- **IONITY PicoLink** (Edge IoT & Companion Software · Windows · Linux · Pico W · Public): Turns a Raspberry Pi Pico W into a plug-and-play USB Bluetooth Classic + BLE dongle with OLED status display and cross-platform companion console. — https://github.com/Ionity-Global/picolink
+- **IonityEdge K10** (Edge IoT & Companion Software · ESP32-S3 · FastAPI · Web · Policy 986 AED): UNIHIKER K10 edge-AI sensory-frontend firmware, FastAPI Edge Brain and browser web installer. — https://github.com/Ionity-Global/ionity-k10-edge
+- **Ionity Note** (Edge IoT & Companion Software · Web · Embedded · Public): Push notes and OTA firmware updates to the Ionity scripture display. — https://github.com/Ionity-Global-Pty-Ltd/ionity-note
+- **Ionity IoT Controller** (Edge IoT & Companion Software · Windows · Android · Pico W · Policy 986 AED): Cross-platform .NET MAUI app, Windows installer, hardened Node.js backend and MicroPython Pico W firmware for AI-assisted NC/NO relay control. — https://www.ionity.today
+- **Ionity EDGE-VIEW & Pico DVI Art** (Edge IoT & Companion Software · Raspberry Pi Pico 2W · Web · Public): Raspberry Pi Pico 2W + Waveshare 10.1 DVI display firmware and infinite generative art HUD with GitHub OTA updates. — https://github.com/Ionity-Global/Ionity-EDGE-VIEW
+- **The Valley** (Games & Gaming Utilities · Windows · Policy 986 AED): Unreal Engine 5 MMORPG by Ionity Global with automated patch manifests, release channel and auto-updater. — https://github.com/Ionity-Global/the-valley-releases
+- **IO-Combat** (Games & Gaming Utilities · Web (Browser) · Policy 986 AED · AED 900): Original Ionity 2D arcade fighter in a single HTML file — playable directly at ionity.fun/combat. — https://www.ionity.fun/combat/ | GitHub: https://github.com/Ionity-Global-Pty-Ltd/IO-Combat
+- **Ionity Party Halo** (Games & Gaming Utilities · Windows (WoW Addon) · Public): Glowing WISP compass ring of your party for World of Warcraft with living wisps, low-HP pulse, Halo Lens pings and Hardcore Will. — https://github.com/Ionity-Global/IonityPartyHalo
+- **WRC (WoW Record Combat)** (Games & Gaming Utilities · Windows (WoW + Python) · Public): WoW addon + Python/FFmpeg recorder that automatically records PvP clips when the opposite faction appears. — https://github.com/Ionity-Global/WRC-Record-Combat-Ionity

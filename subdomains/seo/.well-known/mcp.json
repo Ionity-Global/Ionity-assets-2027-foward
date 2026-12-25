@@ -1,0 +1,270 @@
+{
+  "name": "SEOPilot with AEDi — MCP Server",
+  "description": "Remote Model Context Protocol (MCP) server by Ionity Global (Pty) Ltd for SEO, Answer Engine Optimization (AEO), competitor tag crawling, metadata injection and indexing (IndexNow).",
+  "version": "1.8.0",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "endpoint": "https://seo.ionity.co.za/api/mcp",
+  "alternateEndpoint": "https://seo.ionity.co.za/mcp",
+  "method": "POST (JSON-RPC 2.0); GET returns server info",
+  "authentication": "Public read tools (aeo_audit, crawl_page_tags, sitemap_urls, competitor_tags) need no key. Write/schedule tools require Authorization: Bearer spk_<keyId>_<secret>; keys are SHA-256 hashed in D1 and domain-scoped.",
+  "docs": "https://seo.ionity.co.za/mcp/",
+  "console": "https://seo.ionity.co.za/mcp/",
+  "provider": {
+    "organization": "Ionity Global (Pty) Ltd",
+    "url": "https://ionity.co.za/",
+    "email": "ai@ionity.today",
+    "telephone": "+27646999877",
+    "location": "Centurion, Gauteng, 0157, South Africa"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false
+    },
+    "prompts": {
+      "listChanged": false
+    },
+    "oauth21": true
+  },
+  "schedule": {
+    "engine": "Cloudflare Worker cron",
+    "cron": "0 * * * *",
+    "tick": "hourly",
+    "defaultIntervalHours": 4,
+    "changeableIntervalHours": [
+      1,
+      24
+    ],
+    "modes": [
+      "monitor",
+      "apply"
+    ],
+    "notify": "Optional notifyUrl webhook on schedule_watch receives a JSON POST after every run."
+  },
+  "tools": [
+    {
+      "name": "aeo_audit",
+      "description": "100-point GEO/AEO + POPIA audit: robots for AI bots, sitemap, llms.txt, llms-full.txt, agent-card, ARD, DID, security.txt, schema, headers",
+      "mode": "read"
+    },
+    {
+      "name": "crawl_page_tags",
+      "description": "Crawl up to 10 pages: title, description, H1/H2, canonical, sameAs, weaknesses",
+      "mode": "read"
+    },
+    {
+      "name": "sitemap_urls",
+      "description": "Parse robots.txt + sitemap.xml (and sitemap indexes) into a URL list",
+      "mode": "read"
+    },
+    {
+      "name": "competitor_tags",
+      "description": "Compare target + up to 5 competitor head tags; find missing keywords; Workers AI outranking metadata package",
+      "mode": "read"
+    },
+    {
+      "name": "apply_meta_tags",
+      "description": "Save title, description, keywords, OG, H1, JSON-LD to the SEOPilot edge injector for a domain/path",
+      "mode": "write"
+    },
+    {
+      "name": "get_meta_tags",
+      "description": "Read the saved edge injector payload for a domain/path",
+      "mode": "read"
+    },
+    {
+      "name": "indexnow_submit",
+      "description": "Submit up to 500 HTTPS URLs to IndexNow (Bing, ChatGPT Search, Copilot, DuckDuckGo, Yandex, Seznam, Naver)",
+      "mode": "write"
+    },
+    {
+      "name": "schedule_watch",
+      "description": "Create/update scheduled competitor-tag watch (interval 1-24h, default 4h; monitor or apply)",
+      "mode": "write"
+    },
+    {
+      "name": "list_schedules",
+      "description": "List scheduled watches",
+      "mode": "read"
+    },
+    {
+      "name": "run_schedule_now",
+      "description": "Run a scheduled watch immediately",
+      "mode": "write"
+    },
+    {
+      "name": "remove_schedule",
+      "description": "Delete a scheduled watch",
+      "mode": "write"
+    },
+    {
+      "name": "get_run_log",
+      "description": "Read recent scheduled run logs with summaries + JSON detail",
+      "mode": "read"
+    },
+    {
+      "name": "create_api_key",
+      "description": "Admin only: create a scoped API key (spk_...) for one or more domains; full key returned once, only SHA-256 hash stored",
+      "mode": "admin"
+    },
+    {
+      "name": "list_api_keys",
+      "description": "Admin only: list API key metadata (never secrets/hashes)",
+      "mode": "admin"
+    },
+    {
+      "name": "revoke_api_key",
+      "description": "Admin only: revoke a key by id immediately",
+      "mode": "admin"
+    },
+    {
+      "name": "neuro_math_prioritize",
+      "description": "AEDi Neuro-Math SEO Advisor: risk-adjusted ICE prioritisation with sensitivity, optional budget allocation and Workers AI narrative guidance (public)",
+      "mode": "read"
+    },
+    {
+      "name": "neuro_math_tradeoff",
+      "description": "AEDi Neuro-Math SEO Advisor: weighted-sum multi-criteria trade-off analysis with sensitivity and Workers AI guidance (public)",
+      "mode": "read"
+    },
+    {
+      "name": "neuro_math_autoplan",
+      "description": "AEDi Neuro-Math Autoplan: runs the live 100-point audit on a URL, derives ranked SEO/AEO actions with reasons, allocates a monthly hours budget (greedy + optimal knapsack), builds a multi-month roadmap and returns steps, sensitivity and Workers AI guidance (public)",
+      "mode": "read"
+    },
+    {
+      "name": "neuro_math_roi",
+      "description": "AEDi Neuro-Math ROI: expected monthly value vs cost, ROI %, payback days, breakeven lift %, leads to break even, ±25% sensitivity and Workers AI guidance (public)",
+      "mode": "read"
+    },
+    {
+      "name": "presence_kit",
+      "description": "AEDi Profile Kit: drafts a tagline, short bio, citation bio, directory description and long about for a business or personal brand from supplied facts (Workers AI + template fallback); supports the 44-place Profile, Directory & Social Presence Launchpad (25 business + 19 social profiles) at https://seo.ionity.co.za/presence/ (public)",
+      "mode": "read"
+    },
+    {
+      "name": "gsc_readiness",
+      "description": "Google Search Console Setup Assistant: checks public DNS for a google-site-verification TXT record, detects the DNS provider (Cloudflare etc.), checks homepage noindex/canonical/meta, robots.txt and sitemap.xml, then returns a readiness checklist and verify → submit sitemap → request indexing plan (public, no API key)",
+      "mode": "read"
+    },
+    {
+      "name": "sitemap_update",
+      "description": "Sitemap Lastmod Updater & Validator: validates a sitemap.xml (duplicates, missing/future lastmod, mixed www hosts), reads HTTP Last-Modified headers and returns an updated sitemap with accurate lastmod dates + change list (public)",
+      "mode": "read"
+    }
+  ],
+  "related": {
+    "a2a": "https://seo.ionity.co.za/api/a2a",
+    "agentCard": "https://seo.ionity.co.za/.well-known/agent-card.json",
+    "llms": "https://seo.ionity.co.za/llms.txt",
+    "sitemap": "https://seo.ionity.co.za/sitemap.xml",
+    "presence": "https://seo.ionity.co.za/presence/",
+    "presenceDirectories": "https://seo.ionity.co.za/presence/directories.json",
+    "gscAssistant": "https://seo.ionity.co.za/tools/search-console-helper/",
+    "gscCheckApi": "https://seo.ionity.co.za/api/gsc/check",
+    "sitemapUpdater": "https://seo.ionity.co.za/tools/sitemap-updater/",
+    "sitemapUpdateApi": "https://seo.ionity.co.za/api/sitemap/update"
+  },
+  "updated": "2026-12-22",
+  "auth": {
+    "modes": [
+      "oauth2.1",
+      "apiKey"
+    ],
+    "type": "oauth2.1 + apiKey",
+    "header": "Authorization: Bearer <Ionity SSO access token> or Bearer spk_<8hex>_<48hex>",
+    "oauth": {
+      "flow": "authorization_code + PKCE (S256) + refresh_token",
+      "login": "Google sign-in through Ionity SSO",
+      "authorizationServer": "https://sso.ionity.co.za",
+      "authorizationServerMetadata": "https://sso.ionity.co.za/.well-known/oauth-authorization-server",
+      "registrationEndpoint": "https://sso.ionity.co.za/oauth/register",
+      "protectedResourceMetadata": "https://seo.ionity.co.za/.well-known/oauth-protected-resource",
+      "scope": "ionity:mcp",
+      "audience": "https://seo.ionity.co.za/api/mcp",
+      "allowedEmailDomains": [
+        "ionity.co.za",
+        "ionity.digital",
+        "ionity.today"
+      ],
+      "tenantDomains": [
+        "ionity.co.za",
+        "*.ionity.co.za",
+        "ionity.digital",
+        "*.ionity.digital",
+        "ionity.today",
+        "*.ionity.today"
+      ],
+      "accessToken": {
+        "alg": "RS256",
+        "typ": "at+jwt",
+        "ttlSeconds": 3600
+      },
+      "refreshToken": {
+        "ttlDays": 30,
+        "rotation": "on every use"
+      }
+    },
+    "apiKey": {
+      "header": "Authorization: Bearer spk_<8hex>_<48hex>",
+      "note": "For headless agents and external clients; keys remain domain-scoped."
+    },
+    "publicTools": [
+      "aeo_audit",
+      "crawl_page_tags",
+      "sitemap_urls",
+      "competitor_tags",
+      "neuro_math_prioritize",
+      "neuro_math_tradeoff",
+      "neuro_math_autoplan",
+      "neuro_math_roi",
+      "presence_kit",
+      "gsc_readiness",
+      "sitemap_update"
+    ],
+    "keyedTools": [
+      "apply_meta_tags",
+      "get_meta_tags",
+      "indexnow_submit",
+      "schedule_watch",
+      "list_schedules",
+      "run_schedule_now",
+      "remove_schedule",
+      "get_run_log"
+    ],
+    "adminTools": [
+      "create_api_key",
+      "list_api_keys",
+      "revoke_api_key"
+    ],
+    "challenge": "401 + WWW-Authenticate: Bearer resource_metadata=\"https://seo.ionity.co.za/.well-known/oauth-protected-resource\", scope=\"ionity:mcp\""
+  },
+  "markdown": {
+    "agentGuide": "https://seo.ionity.co.za/agents.md",
+    "directory": "https://seo.ionity.co.za/markdown/index.md"
+  },
+  "neuroMath": {
+    "endpoint": "https://seo.ionity.co.za/api/neuro-math",
+    "console": "https://seo.ionity.co.za/neuro-math/",
+    "docs": "GET /api/neuro-math",
+    "modes": [
+      "prioritize",
+      "allocate",
+      "simulate",
+      "autoplan",
+      "tradeoff",
+      "roi"
+    ],
+    "features": [
+      "live-audit autoplan",
+      "Monte Carlo simulation (seeded)",
+      "greedy + optimal 0/1 knapsack allocation",
+      "multi-month roadmap",
+      "ROI breakeven & sensitivity",
+      "markdown report export, share links, saved scenarios"
+    ]
+  }
+}

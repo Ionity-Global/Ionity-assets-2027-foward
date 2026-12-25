@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <g fill="none" stroke-linecap="round" stroke-width="4">
+    <path d="M34 38l-4 12" stroke="#5746e3" opacity=".38"/>
+    <path d="M122 96l3 13" stroke="#00b39c" opacity=".42"/>
+    <path d="M214 44l-5 11" stroke="#00a9d4" opacity=".32"/>
+    <path d="M332 86l4 13" stroke="#5746e3" opacity=".3"/>
+    <path d="M438 34l-3 14" stroke="#00b39c" opacity=".4"/>
+    <path d="M486 132l-6 10" stroke="#00a9d4" opacity=".34"/>
+    <path d="M72 182l5 12" stroke="#5746e3" opacity=".28"/>
+    <path d="M168 236l-4 12" stroke="#00b39c" opacity=".38"/>
+    <path d="M262 172l3 13" stroke="#00a9d4" opacity=".3"/>
+    <path d="M376 210l-6 11" stroke="#5746e3" opacity=".42"/>
+    <path d="M462 262l4 12" stroke="#00b39c" opacity=".3"/>
+    <path d="M28 300l5 11" stroke="#00a9d4" opacity=".3"/>
+    <path d="M134 342l-3 13" stroke="#5746e3" opacity=".32"/>
+    <path d="M236 318l4 12" stroke="#00b39c" opacity=".36"/>
+    <path d="M314 392l-5 11" stroke="#00a9d4" opacity=".28"/>
+    <path d="M430 372l3 13" stroke="#5746e3" opacity=".36"/>
+    <path d="M496 470l-5 11" stroke="#00b39c" opacity=".34"/>
+    <path d="M58 452l4 12" stroke="#00a9d4" opacity=".3"/>
+    <path d="M162 496l-4 10" stroke="#5746e3" opacity=".3"/>
+    <path d="M292 474l5 12" stroke="#00b39c" opacity=".36"/>
+    <path d="M384 506l-3 9" stroke="#00a9d4" opacity=".3"/>
+    <path d="M8 108l3 12" stroke="#00b39c" opacity=".24"/>
+    <path d="M504 14l-4 12" stroke="#5746e3" opacity=".26"/>
+    <path d="M272 8l3 11" stroke="#00a9d4" opacity=".22"/>
+  </g>
+</svg>

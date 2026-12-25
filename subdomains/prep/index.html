@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Prep — Citation-verified legal AI for South Africa | Ionity</title>
+  <meta name="description" content="Prep is a South African legal preparation workspace: citation-verified research from verified South African legislation and judgments, an encrypted Vault, drafting studio, filing guide and Self-Help document packs for people without a lawyer.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://prep.ionity.co.za/">
+  <meta property="og:title" content="Prep — Citation-verified legal AI for South Africa">
+  <meta property="og:description" content="Legal prep, citation-verified: share your matter, get a prepared brief and answers locked to verified South African law — or follow a Self-Help path with the documents you need and a pack you can sign and download.">
+  <meta property="og:image" content="https://prep.ionity.co.za/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="confetti" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       ONBOARDING — calm gate + easy 4-step carousel
+       Welcome → Who are you? → What do you need? → Unlock & start
+       ===================================================================== -->
+  <section id="view-onboarding" class="view onboarding" aria-label="New client onboarding">
+    <canvas id="onboarding-field" class="onboarding-field" aria-hidden="true"></canvas>
+    <div class="onboarding-glow" aria-hidden="true"></div>
+
+    <header class="topbar topbar--onboarding">
+      <a class="brand" href="./" id="brand-home" aria-label="Prep home">
+        <img class="brand-mark" src="assets/img/prep-mark.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">Prep</span>
+          <span class="brand-sub">Legal prep, verified</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <button class="link-btn" id="skip-onboarding" type="button">Skip intro</button>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+          <svg class="icon icon-sun"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon"><use href="#i-moon"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="carousel" id="carousel">
+      <div class="carousel-track" id="carousel-track">
+
+        <!-- Slide 0: AI-guided welcome — the person just says what's going on -->
+        <article class="slide slide--welcome" data-slide="0" aria-label="Welcome">
+          <div class="gate-hero">
+            <img class="gate-mark" src="assets/img/prep-mark.svg" alt="" width="58" height="58">
+            <h1 class="gate-title slide-title">Legal help,<br><span class="grad-text">guided by AI</span><span class="gate-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></h1>
+            <p class="gate-tag">You don't need to know the legal words. Tell Prep what's going on in your own words — Prep works out what kind of problem it is, what the law says and exactly what to do next.</p>
+            <form id="gate-guide-form" class="gate-guide" autocomplete="off">
+              <label class="sr-only" for="gate-guide-input">Tell Prep what's going on</label>
+              <textarea id="gate-guide-input" rows="2" maxlength="2000" placeholder="e.g. My landlord won't give back my deposit…"></textarea>
+              <button type="submit" class="pill-btn pill-btn--primary pill-btn--lg" id="gate-guide-send">Ask Prep <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </form>
+            <div class="gate-examples" aria-label="Examples">
+              <button type="button" class="gate-example" data-example="I was dismissed from work and I don't know what to do.">I was dismissed from work</button>
+              <button type="button" class="gate-example" data-example="My landlord won't return my deposit.">My landlord kept my deposit</button>
+              <button type="button" class="gate-example" data-example="The other parent isn't paying maintenance for our child.">No maintenance is being paid</button>
+              <button type="button" class="gate-example" data-example="I don't know where to start — something is wrong and I need help working out what kind of help I need.">I don't know where to start</button>
+            </div>
+            <div class="gate-links">
+              <button class="link-btn" type="button" id="welcome-why">Why Prep is different</button>
+              <span class="gate-links-dot" aria-hidden="true">·</span>
+              <button class="link-btn" type="button" id="welcome-pricing">Plans &amp; pricing</button>
+              <span class="gate-links-dot" aria-hidden="true">·</span>
+              <button class="link-btn" type="button" id="gate-practice">For legal practices →</button>
+            </div>
+            <button class="link-btn gate-existing" type="button" id="welcome-open">Already onboarded? Open the workspace</button>
+            <p class="gate-trust">Free to start · We help you first — no card needed today · Not legal advice</p>
+          </div>
+        </article>
+
+        <!-- Slide 1: legal practices only -->
+        <article class="slide slide--step" data-slide="1" aria-label="Legal practice">
+          <div class="gate-step">
+            <p class="eyebrow">For legal practices · Step 1 of 2</p>
+            <h2 class="gate-h2 slide-title">Which kind of legal practice?</h2>
+            <p class="gate-sub">This shapes your workspace — you can use everything else later.</p>
+            <div class="chip-row chip-row--lead" id="practice-types" role="group" aria-label="Practice type">
+              <button class="chip-option" type="button" data-group="clientType" data-value="Sole practitioner">Sole practitioner</button>
+              <button class="chip-option" type="button" data-group="clientType" data-value="Small firm (2–9)">Small firm (2–9)</button>
+              <button class="chip-option" type="button" data-group="clientType" data-value="Advocate / chambers">Advocate / chambers</button>
+              <button class="chip-option" type="button" data-group="clientType" data-value="In-house / corporate">In-house / corporate</button>
+            </div>
+            <p class="gate-hint">Onboarding, citation-checked research, drafting, a Vault, filing guides and a brief checker for legal practices.</p>
+            <div class="gate-actions-row">
+              <button class="pill-btn" type="button" data-next-slide="0"><svg class="icon"><use href="#i-arrow-left"></use></svg> Back</button>
+              <button class="pill-btn pill-btn--primary" type="button" data-next-slide="2">Continue <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+            <div class="gate-actions-row gate-actions-row--center">
+              <button class="link-btn" type="button" id="back-to-guide">← Not a legal practice? Tell Prep what's going on</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2: first need (legal practices) -->
+        <article class="slide slide--step" data-slide="2" aria-label="What do you need?">
+          <div class="gate-step gate-step--wide">
+            <p class="eyebrow" id="slide2-eyebrow">For legal practices · Step 2 of 2</p>
+            <h2 class="gate-h2 slide-title" id="slide2-title">What do you need first?</h2>
+            <p class="gate-sub" id="slide2-lead">This sets up your first matter — you can use everything else later.</p>
+            <div class="choice-grid" id="needs-practice" role="group" aria-label="First need">
+              <button class="option-card" type="button" data-group="needs" data-value="Matter preparation + research">
+                <span class="option-icon"><svg class="icon"><use href="#i-folder"></use></svg></span>
+                <span class="option-body"><span class="option-title">Matter preparation + research</span><span class="option-desc">Structured brief and citation-checked chat answers</span></span>
+              </button>
+              <button class="option-card" type="button" data-group="needs" data-value="Brief checker">
+                <span class="option-icon"><svg class="icon"><use href="#i-search"></use></svg></span>
+                <span class="option-body"><span class="option-title">Brief checker</span><span class="option-desc">Audit a draft for fabricated or misquoted citations</span></span>
+              </button>
+              <button class="option-card" type="button" data-group="needs" data-value="Both">
+                <span class="option-icon"><svg class="icon"><use href="#i-shield"></use></svg></span>
+                <span class="option-body"><span class="option-title">Both</span><span class="option-desc">Start with a matter and use the brief checker alongside it</span></span>
+              </button>
+            </div>
+            <div class="gate-actions-row">
+              <button class="pill-btn" type="button" data-next-slide="1"><svg class="icon"><use href="#i-arrow-left"></use></svg> Back</button>
+              <button class="pill-btn pill-btn--primary" type="button" data-next-slide="3">Continue <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3: Unlock & start -->
+        <article class="slide slide--step slide--unlock" data-slide="3" aria-label="Unlock and start">
+          <div class="gate-step gate-step--unlock">
+            <p class="eyebrow" id="unlock-eyebrow">Unlock &amp; start</p>
+            <h2 class="gate-h2" id="unlock-title">Share the matter.<br><span class="grad-text">We prepare it first.</span></h2>
+            <p class="gate-sub" id="unlock-sub">New clients get a prepared workspace before any invoice. Payment comes later — no card needed today.</p>
+            <div class="gate-summary" id="unlock-summary"></div>
+
+            <div id="onboarding-authed" class="onboarding-cta" hidden>
+              <button class="pill-btn pill-btn--primary pill-btn--lg" id="start-onboarding-btn" type="button">Start onboarding <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              <button class="pill-btn" id="open-workspace-btn" type="button"><svg class="icon"><use href="#i-message"></use></svg> Open workspace</button>
+            </div>
+
+            <form id="pin-form" class="pin-form pin-form--gate" autocomplete="off" novalidate hidden>
+              <div class="pin-card">
+                <span class="pin-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-lock"></use></svg></span>
+                <label class="sr-only" for="pin-input">Access PIN</label>
+                <input id="pin-input" class="pin-input" name="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="10" placeholder="Enter access PIN" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="pin-hint pin-error">
+              </div>
+              <button type="submit" class="pill-btn pill-btn--primary pin-submit" id="pin-submit" data-pin-intent="intake"><span>Unlock &amp; start</span><svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              <p class="pin-error" id="pin-error" role="alert" hidden></p>
+              <p class="pin-hint" id="pin-hint">Invitation-only preview. Enter the access PIN to continue.</p>
+              <button type="button" class="link-btn pin-workspace-link" id="pin-workspace-btn">Already onboarded? Open the workspace instead</button>
+            </form>
+
+            <p class="gate-fineprint">By continuing you agree that extracted text and your matter index are stored securely in Firebase Firestore in Johannesburg (africa-south1). AI processing is done offshore, outside South Africa.</p>
+            <div class="gate-actions-row gate-actions-row--center">
+              <button class="link-btn" type="button" id="unlock-change">← Change my answers</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="carousel-controls" id="carousel-controls" aria-label="Carousel controls">
+        <button class="carousel-arrow" type="button" id="carousel-prev" aria-label="Previous step"><svg class="icon"><use href="#i-chevron-left"></use></svg></button>
+        <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Onboarding steps"></div>
+        <button class="carousel-arrow" type="button" id="carousel-next" aria-label="Next step"><svg class="icon"><use href="#i-chevron-right"></use></svg></button>
+      </div>
+    </main>
+
+    <footer class="onboarding-footer">
+      <span class="onboarding-footer-item">An <img class="ionity-wordmark wordmark-light" src="assets/img/ionity-wordmark-light.svg" alt="Ionity" height="14"><img class="ionity-wordmark wordmark-dark" src="assets/img/ionity-wordmark-dark.svg" alt="Ionity" height="14"> product</span>
+      <span class="onboarding-footer-dot">·</span>
+      <span>prep.ionity.co.za</span>
+    </footer>
+  </section>
+
+  <!-- =====================================================================
+       NEW-CLIENT INTAKE WIZARD
+       ===================================================================== -->
+  <section id="view-intake" class="view intake-view" hidden>
+    <header class="topbar topbar--app">
+      <a class="brand brand--compact" href="./" id="intake-home" aria-label="Prep home">
+        <img class="brand-mark" src="assets/img/prep-mark.svg" alt="" width="32" height="32">
+        <span class="brand-text"><span class="brand-name">Prep</span><span class="brand-sub">Legal prep, verified</span></span>
+      </a>
+      <div class="topbar-actions">
+        <button class="link-btn" id="intake-exit" type="button">Exit to workspace</button>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+          <svg class="icon icon-sun"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon"><use href="#i-moon"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="intake-scroll">
+      <main class="intake-main" id="main">
+        <div class="intake-head">
+          <p class="eyebrow">New client onboarding</p>
+          <h1 id="intake-heading">Client details</h1>
+          <p id="intake-sub" class="intake-sub">Tell us who we are preparing for. Fields marked * are required.</p>
+        </div>
+
+        <ol class="stepper" id="intake-stepper" aria-label="Onboarding steps">
+          <li data-step="1" class="is-active"><span>1</span><span class="stepper-text" id="stepper-label-1">Client details</span></li>
+          <li data-step="2"><span>2</span><span class="stepper-text" id="stepper-label-2">Share the matter</span></li>
+          <li data-step="3"><span>3</span><span class="stepper-text" id="stepper-label-3">Review &amp; prepare</span></li>
+        </ol>
+
+        <form id="intake-form" novalidate>
+          <!-- Step 1 -->
+          <section class="intake-step" data-step="1">
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label" id="label-client-name">Client / contact name *</span>
+                <input id="client-name" type="text" maxlength="120" autocomplete="name" placeholder="e.g. Thandi Mokoena">
+              </label>
+              <label class="field" id="field-firm">
+                <span class="field-label">Firm or organisation</span>
+                <input id="client-firm" type="text" maxlength="160" autocomplete="organization" placeholder="e.g. Mokoena Attorneys">
+              </label>
+              <label class="field" id="field-role">
+                <span class="field-label">Role</span>
+                <select id="client-role">
+                  <option value="">Select role</option>
+                  <option>Attorney / partner</option>
+                  <option>Candidate attorney</option>
+                  <option>Advocate</option>
+                  <option>In-house counsel</option>
+                  <option>Practice manager</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Email</span>
+                <input id="client-email" type="email" maxlength="160" autocomplete="email" placeholder="name@firm.co.za">
+              </label>
+              <label class="field">
+                <span class="field-label">Phone / WhatsApp</span>
+                <input id="client-phone" type="tel" maxlength="60" autocomplete="tel" placeholder="Optional">
+              </label>
+              <label class="field" id="field-practice">
+                <span class="field-label">Practice area</span>
+                <select id="client-practice">
+                  <option value="">Select practice area</option>
+                  <option>Civil litigation</option>
+                  <option>Labour &amp; employment</option>
+                  <option>General practice</option>
+                  <option>Commercial &amp; contracts</option>
+                  <option>Family law</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Preferred language</span>
+                <select id="client-language">
+                  <option value="en">English</option>
+                  <option value="af">Afrikaans</option>
+                </select>
+              </label>
+              <div class="field">
+                <span class="field-label">Selected from onboarding</span>
+                <div class="selection-tags" id="intake-selection-tags"></div>
+              </div>
+            </div>
+
+            <label class="consent-row">
+              <input type="checkbox" id="intake-consent">
+              <span id="intake-consent-text">I agree that Prep may store the extracted text of the documents I share, my client record and this matter index in Firebase Firestore in Johannesburg, South Africa, to prepare this matter. I understand AI processing is done offshore, outside South Africa, that I should redact information I am not allowed to disclose, and that Prep is not a law firm and does not give legal advice without practitioner review.</span>
+            </label>
+
+            <div class="step-actions">
+              <button class="pill-btn" type="button" id="intake-back-carousel"><svg class="icon"><use href="#i-arrow-left"></use></svg> Back</button>
+              <button class="pill-btn pill-btn--primary pill-btn--lg" type="button" id="intake-next-1">Continue to sharing <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+          </section>
+
+          <!-- Step 2 -->
+          <section class="intake-step" data-step="2" hidden>
+            <div class="form-grid">
+              <label class="field field--wide">
+                <span class="field-label">Matter title *</span>
+                <input id="matter-title" type="text" maxlength="160" placeholder="e.g. Dismissal dispute — Sipho Ndlovu">
+              </label>
+              <label class="field">
+                <span class="field-label">Matter type</span>
+                <select id="matter-type">
+                  <option>Civil litigation</option>
+                  <option>Labour &amp; CCMA</option>
+                  <option>Contract review</option>
+                  <option>Debt recovery</option>
+                  <option>Family matter</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Forum / where it is headed</span>
+                <select id="matter-forum">
+                  <option value="">Not sure yet</option>
+                  <option>High Court</option>
+                  <option>Magistrates' Court</option>
+                  <option>CCMA</option>
+                  <option>Labour Court</option>
+                  <option>Master of the High Court</option>
+                  <option>No formal forum yet</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Client's role in the matter</span>
+                <select id="matter-role">
+                  <option>Applicant / plaintiff</option>
+                  <option>Respondent / defendant</option>
+                  <option>Employee</option>
+                  <option>Employer</option>
+                  <option>Contracting party</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Matter language</span>
+                <select id="matter-language">
+                  <option value="en">English</option>
+                  <option value="af">Afrikaans</option>
+                </select>
+              </label>
+              <label class="field field--wide">
+                <span class="field-label">What happened? (client's facts — dates, parties, amounts, what the client wants)</span>
+                <textarea id="matter-facts" rows="5" maxlength="12000" placeholder="e.g. Sipho was dismissed on 2 December 2026 after a disciplinary hearing. He says he was not given the evidence bundle and the chairperson was the HR manager. He wants reinstatement or compensation."></textarea>
+              </label>
+            </div>
+
+            <div class="share-block">
+              <div class="share-head">
+                <div>
+                  <h3>Share documents</h3>
+                  <p>PDF, DOCX, TXT or MD. Files are read inside your browser; only the extracted text is saved to the matter index. Max 5 documents / 60 000 characters.</p>
+                </div>
+                <label class="pill-btn file-btn">
+                  <svg class="icon"><use href="#i-upload"></use></svg> Add files
+                  <input type="file" id="intake-files" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" multiple hidden>
+                </label>
+              </div>
+              <div class="dropzone" id="intake-drop" tabindex="0" role="button" aria-label="Drop files here or use Add files">
+                <svg class="icon"><use href="#i-upload"></use></svg>
+                <span>Drop files here, or <strong>Add files</strong> above</span>
+                <span class="dropzone-sub" id="intake-file-status">No documents added yet.</span>
+              </div>
+              <ul class="doc-list" id="intake-doc-list"></ul>
+              <div class="paste-row">
+                <label class="sr-only" for="doc-paste">Paste text to add as a document</label>
+                <textarea id="doc-paste" rows="2" maxlength="30000" placeholder="Or paste a letter, contract clause, WhatsApp export or notes here…"></textarea>
+                <button class="pill-btn pill-btn--sm" type="button" id="doc-add-paste">Add pasted text</button>
+              </div>
+            </div>
+
+            <div class="step-actions">
+              <button class="pill-btn" type="button" id="intake-back-1"><svg class="icon"><use href="#i-arrow-left"></use></svg> Back</button>
+              <button class="pill-btn pill-btn--primary pill-btn--lg" type="button" id="intake-next-2">Review &amp; prepare <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+          </section>
+
+          <!-- Step 3: review -->
+          <section class="intake-step" data-step="3" hidden>
+            <div class="review-grid" id="intake-review"></div>
+            <div class="step-actions">
+              <button class="pill-btn" type="button" id="intake-back-2"><svg class="icon"><use href="#i-arrow-left"></use></svg> Back</button>
+              <button class="pill-btn pill-btn--primary pill-btn--lg" type="button" id="intake-submit">Prepare my matter <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+          </section>
+
+          <!-- Step 4: preparing / result -->
+          <section class="intake-step" data-step="4" hidden>
+            <div class="prep-stage">
+              <div class="prep-stage-head">
+                <div class="prep-orb" id="prep-orb" aria-hidden="true"><img src="assets/img/prep-mark.svg" alt="" width="52" height="52"></div>
+                <div>
+                  <h2 id="prep-stage-title">Preparing your matter…</h2>
+                  <p id="prep-stage-sub">This usually takes 20–40 seconds. Keep this page open.</p>
+                </div>
+              </div>
+              <ol class="prep-steps" id="prep-steps">
+                <li data-stage="0"><span class="prep-step-dot"></span><span class="prep-step-text">Creating client record and indexing documents in Johannesburg</span></li>
+                <li data-stage="1"><span class="prep-step-dot"></span><span class="prep-step-text">Retrieving South African legislation and judgments (Laws.Africa)</span></li>
+                <li data-stage="2"><span class="prep-step-dot"></span><span class="prep-step-text">Drafting the matter brief — AI processing done offshore</span></li>
+                <li data-stage="3"><span class="prep-step-dot"></span><span class="prep-step-text">Running the deterministic citation audit</span></li>
+              </ol>
+              <div id="prep-result" class="prep-result" hidden></div>
+              <div id="prep-error" class="prep-error" hidden></div>
+              <div class="step-actions" id="prep-result-actions" hidden>
+                <button class="pill-btn" type="button" id="prep-view-clients">View new clients</button>
+                <button class="pill-btn pill-btn--primary" type="button" id="prep-open-chat">Open workspace &amp; chat <svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+              </div>
+            </div>
+          </section>
+        </form>
+      </main>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       WORKSPACE
+       ===================================================================== -->
+  <section id="view-app" class="view view-app" hidden>
+    <header class="topbar topbar--app">
+      <a class="brand brand--compact" href="./" id="workspace-home" aria-label="Prep home">
+        <img class="brand-mark" src="assets/img/prep-mark.svg" alt="" width="32" height="32">
+        <span class="brand-text"><span class="brand-name">Prep</span><span class="brand-sub">Legal prep, verified</span></span>
+      </a>
+      <nav class="tabs" role="tablist" aria-label="Workspace">
+        <button class="tab is-active" type="button" role="tab" id="tabbtn-chat" data-tab="chat" aria-selected="true"><svg class="icon"><use href="#i-message"></use></svg><span>Chat</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-selfhelp" data-tab="selfhelp" aria-selected="false"><svg class="icon"><use href="#i-compass"></use></svg><span>Self-Help</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-draft" data-tab="draft" aria-selected="false"><svg class="icon"><use href="#i-file-text"></use></svg><span>Draft</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-filing" data-tab="filing" aria-selected="false"><svg class="icon"><use href="#i-map"></use></svg><span>Filing</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-vault" data-tab="vault" aria-selected="false"><svg class="icon"><use href="#i-vault"></use></svg><span>Vault</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-audit" data-tab="audit" aria-selected="false"><svg class="icon"><use href="#i-search"></use></svg><span>Brief Checker</span></button>
+        <button class="tab" type="button" role="tab" id="tabbtn-clients" data-tab="clients" aria-selected="false"><svg class="icon"><use href="#i-users"></use></svg><span>Clients</span></button>
+      </nav>
+      <div class="topbar-actions">
+        <span class="usage-pill" id="usage-pill" hidden></span>
+        <button class="pill-btn pill-btn--small topbar-new" id="new-client-btn" type="button"><svg class="icon"><use href="#i-plus"></use></svg><span id="new-client-label">New matter</span></button>
+        <button class="icon-btn" id="lock-btn" type="button" aria-label="Lock Prep" title="Lock Prep"><svg class="icon"><use href="#i-lock"></use></svg></button>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+          <svg class="icon icon-sun"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon"><use href="#i-moon"></use></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace" id="main">
+      <!-- ============ CHAT ============ -->
+      <section id="tab-chat" class="tab-panel tab-panel--chat" role="tabpanel" aria-labelledby="tabbtn-chat">
+        <div class="chat-layout" id="chat-layout">
+          <div class="chat-main">
+            <div class="chat-scroll" id="chat-scroll">
+              <div id="chat-empty" class="chat-empty">
+                <div id="guide-home" class="guide-home">
+                  <img src="assets/img/prep-mark.svg" alt="" width="64" height="64">
+                  <h2>Hi, I'm Prep. What's going on?</h2>
+                  <p>You don't need to know the legal words. Tell me what happened in your own words — English or Afrikaans. I'll work out what kind of problem it is and guide you step by step.</p>
+                  <div id="guide-thread" class="guide-thread" role="log" aria-live="polite" hidden></div>
+                  <div id="guide-examples" class="guide-examples" aria-label="Examples">
+                    <button type="button" class="guide-example" data-example="I was dismissed from work and I don't know what to do.">I was dismissed from work</button>
+                    <button type="button" class="guide-example" data-example="My landlord won't return my deposit.">My landlord kept my deposit</button>
+                    <button type="button" class="guide-example" data-example="The other parent isn't paying maintenance for our child.">No maintenance is being paid</button>
+                    <button type="button" class="guide-example" data-example="I don't know where to start — something is wrong and I need help working out what kind of help I need.">I don't know where to start</button>
+                  </div>
+                  <div class="chat-empty-actions" id="guide-links">
+                    <button class="pill-btn" type="button" id="empty-view-clients"><svg class="icon"><use href="#i-users"></use></svg> Open saved matters</button>
+                    <button class="link-btn" type="button" id="guide-why-link">Why Prep is different</button>
+                    <button class="link-btn" type="button" id="guide-pricing-link">Plans &amp; pricing</button>
+                  </div>
+                  <p class="chat-empty-note">Free to start — no card needed today · Not legal advice. In a legal practice? Choose <strong>“For legal practices”</strong> on the welcome screen.</p>
+                </div>
+                <div id="practice-home" hidden>
+                  <img src="assets/img/prep-mark.svg" alt="" width="64" height="64">
+                  <h2>Hi, I'm Prep. What can we prepare for you?</h2>
+                  <p>Onboard a new client or open an existing matter. Answers are locked to verified South African law.</p>
+                  <div class="chat-empty-actions">
+                    <button class="pill-btn pill-btn--primary" type="button" id="empty-new-client"><svg class="icon"><use href="#i-plus"></use></svg> <span id="empty-new-label">New client onboarding</span></button>
+                    <button class="pill-btn" type="button" id="empty-view-clients-p"><svg class="icon"><use href="#i-users"></use></svg> View clients</button>
+                  </div>
+                  <p class="chat-empty-note">Not a legal practice? Open <strong>New matter</strong> in the top bar to ask Prep for help in your own words.</p>
+                </div>
+              </div>
+
+              <div id="chat-body" hidden>
+                <div class="matter-bar" id="matter-bar"></div>
+                <section id="brief-card" class="brief-card" hidden></section>
+                <div class="chat-starters" id="chat-starters" hidden></div>
+                <div class="messages" id="messages" role="log" aria-live="polite" aria-label="Matter conversation"></div>
+              </div>
+            </div>
+
+            <div class="chat-docs" id="chat-docs" hidden aria-label="Documents attached to this matter"></div>
+
+            <div class="composer-wrap" id="composer-wrap" hidden>
+              <form class="composer" id="composer" autocomplete="off">
+                <label class="sr-only" for="chat-input">Message Prep about this matter</label>
+                <textarea id="chat-input" rows="1" maxlength="4000" placeholder="Ask about this matter, a section, a case or next steps…" enterkeyhint="send"></textarea>
+                <button type="button" class="icon-btn attach-btn" id="attach-btn" aria-label="Attach a shared document to this matter" title="Attach a document to the matter file"><svg class="icon"><use href="#i-paperclip"></use></svg></button>
+                <input type="file" id="chat-attach" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" multiple hidden>
+                <button type="submit" class="send-btn" id="send-btn" aria-label="Send message" disabled><svg class="icon"><use href="#i-arrow-up"></use></svg></button>
+                <button type="button" class="send-btn send-btn--stop" id="stop-btn" aria-label="Stop generating" hidden><svg class="icon"><use href="#i-stop"></use></svg></button>
+              </form>
+              <p class="composer-note">Answers are locked to verified South African sources (Laws.Africa) · Not legal advice · Personal details are redacted before AI processing is done offshore. Ask Prep which documents it needs, then attach them with the paperclip.</p>
+            </div>
+          </div>
+
+          <aside class="source-pane" id="source-pane" aria-label="Authority source" hidden></aside>
+        </div>
+      </section>
+
+      <!-- ============ SELF-HELP ============ -->
+      <section id="tab-selfhelp" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-selfhelp" hidden>
+        <div class="page-wrap selfhelp-wrap">
+          <header class="page-head page-head--row">
+            <div>
+              <p class="eyebrow">Self-Help · South Africa</p>
+              <h1>What to do next, and the pack you need.</h1>
+              <p>Not sure where to start? <button class="link-btn" type="button" id="selfhelp-ask-prep">Tell Prep in Chat</button> and it will open the right path for you — or pick your situation below. Tick off what you need, fill in your pack and sign on the canvas. General information, not legal advice.</p>
+            </div>
+            <div class="vault-head-actions sh-head-actions">
+              <details class="sh-tools" id="selfhelp-tools">
+                <summary class="pill-btn" aria-haspopup="true"><svg class="icon"><use href="#i-menu"></use></svg> Tools &amp; info <svg class="icon sh-tools-caret"><use href="#i-chevron-right"></use></svg></summary>
+                <div class="sh-tools-menu" role="menu" aria-label="Self-Help tools and information">
+                  <button class="sh-tools-item" id="selfhelp-dates" type="button" role="menuitem"><svg class="icon"><use href="#i-calendar"></use></svg><span><strong>Chronology &amp; dates</strong><em>Build a timeline and check a deadline</em></span></button>
+                  <button class="sh-tools-item" id="selfhelp-shield" type="button" role="menuitem"><svg class="icon"><use href="#i-shield"></use></svg><span><strong>Contract shield</strong><em>Check a lease or contract for red flags</em></span></button>
+                  <button class="sh-tools-item" id="selfhelp-why" type="button" role="menuitem"><svg class="icon"><use href="#i-check"></use></svg><span><strong>Why Prep is different</strong><em>How answers stay locked to SA law</em></span></button>
+                  <button class="sh-tools-item" id="selfhelp-pricing" type="button" role="menuitem"><svg class="icon"><use href="#i-coins"></use></svg><span><strong>Plans &amp; pricing</strong><em>Free during the pilot</em></span></button>
+                </div>
+              </details>
+              <button class="pill-btn pill-btn--primary" id="selfhelp-find-help" type="button"><svg class="icon"><use href="#i-phone"></use></svg> Free help &amp; Legal Aid</button>
+            </div>
+          </header>
+          <div class="card sh-controls">
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Matter</span>
+                <select id="selfhelp-matter"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Town or city (for the map)</span>
+                <input id="selfhelp-city" type="text" maxlength="80" placeholder="e.g. Johannesburg, Cape Town, Durban" autocomplete="off">
+              </label>
+            </div>
+            <div class="sh-packs-head">
+              <span class="field-label">Choose your situation</span>
+              <span class="sh-save-note">Saved to your matter in Firebase (Johannesburg).</span>
+            </div>
+            <div id="selfhelp-pack-cards" class="sh-packs" role="group" aria-label="Choose your legal situation"></div>
+          </div>
+          <div id="selfhelp-empty" class="empty-state sh-empty">Choose your situation above — or tell Prep in Chat — to see the steps, the checklist and your document pack.</div>
+          <div id="selfhelp-output" class="sh-output" hidden></div>
+        </div>
+      </section>
+
+      <!-- ============ DRAFTING STUDIO ============ -->
+      <section id="tab-draft" class="tab-panel tab-panel--draft" role="tabpanel" aria-labelledby="tabbtn-draft" hidden>
+        <div class="draft-layout" id="draft-layout">
+          <div class="draft-main" id="draft-main">
+            <div class="page-wrap">
+              <header class="page-head">
+                <p class="eyebrow">Drafting studio · first drafts for practitioner review</p>
+                <h1>Draft the next document from this matter.</h1>
+                <p>Drafts come only from the shared facts and verified South African sources, with <strong>[INSERT: …]</strong> placeholders for missing facts and every authority flagged for review. <strong>Self-help matters</strong> can draft letters, notices and memoranda — court pleadings (particulars of claim, founding/answering affidavits, heads of argument) are reserved for legal practitioners, so those matters use the Attorney handover instead.</p>
+              </header>
+
+              <div class="card draft-form">
+                <div class="form-grid">
+                  <label class="field">
+                    <span class="field-label">Matter</span>
+                    <select id="draft-matter"></select>
+                  </label>
+                  <label class="field">
+                    <span class="field-label">Document type</span>
+                    <select id="draft-template"></select>
+                  </label>
+                  <label class="field field--wide">
+                    <span class="field-label">Additional instructions (optional)</span>
+                    <textarea id="draft-instructions" rows="2" maxlength="1200" placeholder="e.g. Address the letter to the landlord's attorneys and demand access within 48 hours."></textarea>
+                  </label>
+                </div>
+                <p class="hint" id="draft-template-desc"></p>
+                <div class="audit-actions">
+                  <button class="pill-btn pill-btn--primary" type="button" id="draft-generate"><svg class="icon"><use href="#i-file-text"></use></svg> Generate draft</button>
+                  <span class="audit-file-note" id="draft-note">Retrieves verified sources, drafts with AI (done offshore) and audits every citation before display.</span>
+                </div>
+              </div>
+
+              <div id="draft-empty" class="empty-state draft-empty">Choose a matter and a document type, then generate a first draft. Saved drafts for the selected matter appear below.</div>
+
+              <div id="draft-output-wrap" hidden>
+                <div class="draft-toolbar">
+                  <div>
+                    <p class="eyebrow" id="draft-output-kicker">First draft · for practitioner review</p>
+                    <h2 id="draft-output-title"></h2>
+                  </div>
+                  <div class="draft-toolbar-actions">
+                    <button class="pill-btn pill-btn--sm" type="button" id="draft-export-btn"><svg class="icon"><use href="#i-download"></use></svg> Sign off &amp; download .doc</button>
+                  </div>
+                </div>
+                <div id="draft-meta" class="draft-meta"></div>
+                <div id="draft-warning" class="brief-warn" hidden></div>
+                <article id="draft-output" class="draft-output md"></article>
+              </div>
+
+              <div id="draft-history-wrap" hidden>
+                <h3 class="draft-history-title">Saved drafts for this matter</h3>
+                <div id="draft-history" class="draft-history"></div>
+              </div>
+            </div>
+          </div>
+          <aside class="source-pane" id="draft-source-pane" aria-label="Authority source" hidden></aside>
+        </div>
+      </section>
+
+      <!-- ============ FILING GUIDE ============ -->
+      <section id="tab-filing" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-filing" hidden>
+        <div class="page-wrap filing-wrap">
+          <header class="page-head">
+            <p class="eyebrow">Filing guide · South Africa</p>
+            <h1>Where and how to file — steps, documents, what to expect and a map.</h1>
+            <p>Choose a forum and town or city for the general South African filing steps, documents usually required, what happens next, official links and an indicative map. Verify everything with the institution or an attorney before filing.</p>
+          </header>
+          <div class="card filing-controls">
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Matter</span>
+                <select id="filing-matter"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Forum / where to file</span>
+                <select id="filing-forum"></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Town or city in South Africa (for the map)</span>
+                <input id="filing-city" type="text" maxlength="80" placeholder="e.g. Johannesburg, Cape Town, Pretoria, Durban" autocomplete="off">
+              </label>
+            </div>
+            <div class="audit-actions">
+              <button class="pill-btn pill-btn--primary" type="button" id="filing-build"><svg class="icon"><use href="#i-map"></use></svg> Show filing guide &amp; map</button>
+              <span class="audit-file-note">Guides are fixed, South Africa-specific content — not AI-generated.</span>
+            </div>
+          </div>
+          <div id="filing-output" class="filing-output" hidden></div>
+        </div>
+      </section>
+
+      <!-- ============ THE VAULT ============ -->
+      <section id="tab-vault" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-vault" hidden>
+        <div class="page-wrap vault-wrap">
+          <header class="page-head page-head--row">
+            <div>
+              <p class="eyebrow">The Vault · encrypted document storage</p>
+              <h1>Every client's private, encrypted Vault.</h1>
+              <p>Documents are encrypted with AES-256-GCM using a per-client key before they are saved in Firebase Firestore (Johannesburg) and organised into folders and datasets. Chat automatically recalls relevant Vault documents for that client and links them as D-chips.</p>
+            </div>
+            <div class="vault-head-actions">
+              <button class="pill-btn pill-btn--primary" id="vault-upload-open" type="button"><svg class="icon"><use href="#i-upload"></use></svg> Upload to Vault</button>
+            </div>
+          </header>
+          <div class="card vault-controls">
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Client (person)</span>
+                <select id="vault-client"></select>
+              </label>
+              <div class="field">
+                <span class="field-label">Vault summary</span>
+                <div id="vault-stats" class="vault-stats"></div>
+              </div>
+            </div>
+            <div class="vault-toolbar">
+              <div class="vault-folders" id="vault-folders"></div>
+              <div class="vault-filters">
+                <select id="vault-dataset" aria-label="Filter by dataset"><option value="">All datasets</option></select>
+                <input id="vault-search" type="search" maxlength="80" placeholder="Search Vault documents…" autocomplete="off">
+                <button class="pill-btn pill-btn--sm" id="vault-new-folder" type="button"><svg class="icon"><use href="#i-folder"></use></svg> New folder</button>
+              </div>
+            </div>
+          </div>
+          <div id="vault-empty" class="empty-state vault-empty" hidden></div>
+          <div id="vault-files" class="vault-files"></div>
+        </div>
+        <aside class="source-pane vault-source" id="vault-source-pane" aria-label="Vault document preview" hidden></aside>
+      </section>
+
+      <!-- ============ BRIEF CHECKER ============ -->
+      <section id="tab-audit" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-audit" hidden>
+        <div class="page-wrap audit-wrap">
+          <header class="page-head">
+            <p class="eyebrow">Brief checker · citation audit</p>
+            <h1>Find fabricated or misquoted citations before the court does.</h1>
+            <p>Paste a brief, heads of argument, notice or judgment extract — or upload a PDF, DOCX or TXT file. Prep extracts every neutral citation, case name, statutory reference and quotation, then checks them against the Laws.Africa South African judgments and legislation indexes.</p>
+          </header>
+
+          <div class="audit-input card">
+            <label class="sr-only" for="audit-text">Document text to audit</label>
+            <textarea id="audit-text" rows="9" maxlength="40000" placeholder="Paste text here. Example: 'In Parker v Forsyth NNO and Others (2023) the court cited [2023] ZASCA 101 ...'"></textarea>
+            <div class="audit-actions">
+              <label class="pill-btn file-btn"><svg class="icon"><use href="#i-upload"></use></svg> Upload file<input type="file" id="audit-file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" hidden></label>
+              <button class="pill-btn pill-btn--primary" type="button" id="audit-run"><svg class="icon"><use href="#i-search"></use></svg> Audit citations</button>
+              <button class="link-btn" type="button" id="audit-clear">Clear</button>
+              <span class="audit-file-note" id="audit-file-note"></span>
+            </div>
+            <p class="hint">Your document is read in your browser. Only the extracted citations, case names, statutory references and quotations are sent to the Worker for checking — the full document is never uploaded or sent to the AI service (processing is done offshore).</p>
+          </div>
+
+          <div id="audit-status" class="audit-status" hidden></div>
+          <div id="audit-results" hidden></div>
+        </div>
+      </section>
+
+      <!-- ============ CLIENTS ============ -->
+      <section id="tab-clients" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-clients" hidden>
+        <div class="page-wrap clients-wrap">
+          <header class="page-head page-head--row">
+            <div>
+              <p class="eyebrow" id="clients-eyebrow">New clients</p>
+              <h1 id="clients-title">Clients we are helping first.</h1>
+              <p>Each onboarding creates a client record and a prepared matter indexed securely in Firebase Firestore in Johannesburg. Payment is handled later — these are your new clients to help first.</p>
+            </div>
+            <button class="pill-btn pill-btn--primary" type="button" id="clients-new-btn"><svg class="icon"><use href="#i-plus"></use></svg> New client onboarding</button>
+          </header>
+          <div id="clients-list" class="clients-list"></div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- HITL export modal -->
+  <div id="export-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="export-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Human sign-off required</p>
+          <h2 id="export-title">Sign off &amp; export the audit record</h2>
+        </div>
+        <button class="icon-btn" id="export-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">Before downloading the audit record, confirm that you have reviewed the results. This sign-off is recorded in the exported document with a timestamp and content hash.</p>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="signoff-1"><span>I have reviewed every authority marked Verified, Review, Blocked or Not checked.</span></label>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="signoff-2"><span>For every citation marked Verified, I have opened the primary source and confirmed the paragraph or provision myself.</span></label>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="signoff-3"><span>I understand this audit uses the Laws.Africa preview indexes and is not a guarantee; final professional responsibility rests with me.</span></label>
+      <div class="form-grid form-grid--modal">
+        <label class="field"><span class="field-label">Practitioner name</span><input id="signoff-name" type="text" maxlength="120" placeholder="Your full name"></label>
+        <label class="field"><span class="field-label">Matter / brief reference</span><input id="signoff-ref" type="text" maxlength="120" placeholder="e.g. Mokoena v Employer — heads of argument"></label>
+      </div>
+      <div class="modal-actions">
+        <button class="pill-btn" type="button" id="export-cancel">Cancel</button>
+        <button class="pill-btn pill-btn--primary" type="button" id="export-confirm" disabled><svg class="icon"><use href="#i-download"></use></svg> Download signed audit record</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vault upload modal -->
+  <div id="vault-upload-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="vault-upload-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">The Vault · encrypted upload</p>
+          <h2 id="vault-upload-title">Save documents in the encrypted Vault</h2>
+        </div>
+        <button class="icon-btn" id="vault-upload-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">Text is extracted in your browser, then encrypted with AES-256-GCM using this client's Vault key before it is saved in Firebase Firestore (Johannesburg). Plaintext is never stored in Firebase.</p>
+      <div class="form-grid">
+        <label class="field">
+          <span class="field-label">Client (person)</span>
+          <input id="vault-upload-client" type="text" readonly>
+        </label>
+        <label class="field">
+          <span class="field-label">Folder</span>
+          <select id="vault-upload-folder"></select>
+          <span class="field-hint">Choose “New folder…” to create one, e.g. KYC or Matters/Client name.</span>
+        </label>
+        <label class="field" id="vault-new-folder-field" hidden>
+          <span class="field-label">New folder name</span>
+          <input id="vault-new-folder-name" type="text" maxlength="80" placeholder="e.g. KYC or Matters/Acme lease" autocomplete="off">
+        </label>
+        <label class="field">
+          <span class="field-label">Dataset</span>
+          <select id="vault-upload-dataset"></select>
+        </label>
+        <label class="field" id="vault-new-dataset-field" hidden>
+          <span class="field-label">New dataset name</span>
+          <input id="vault-new-dataset-name" type="text" maxlength="60" placeholder="e.g. Lease agreements or KYC" autocomplete="off">
+        </label>
+        <label class="field">
+          <span class="field-label">Link to a matter (optional — enables automatic chat recall for that matter)</span>
+          <select id="vault-upload-matter"></select>
+        </label>
+      </div>
+      <div class="share-block vault-upload-block">
+        <div class="share-head">
+          <div>
+            <h3>Add files</h3>
+            <p>PDF, DOCX, TXT or MD — parsed in your browser. Max 6 documents per upload, 30 000 characters each.</p>
+          </div>
+          <label class="pill-btn file-btn">
+            <svg class="icon"><use href="#i-upload"></use></svg> Choose files
+            <input type="file" id="vault-upload-files" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" multiple hidden>
+          </label>
+        </div>
+        <div class="dropzone" id="vault-upload-drop" tabindex="0" role="button" aria-label="Drop files here or use Choose files">
+          <svg class="icon"><use href="#i-upload"></use></svg>
+          <span>Drop files here, or <strong>Choose files</strong> above</span>
+          <span class="dropzone-sub" id="vault-upload-status">No documents added yet.</span>
+        </div>
+        <ul class="doc-list" id="vault-upload-doc-list"></ul>
+        <div class="paste-row">
+          <label class="sr-only" for="vault-upload-paste">Paste text to save as an encrypted Vault document</label>
+          <textarea id="vault-upload-paste" rows="2" maxlength="30000" placeholder="Or paste text to save as an encrypted Vault document…"></textarea>
+          <button class="pill-btn pill-btn--sm" id="vault-upload-add-paste" type="button">Add pasted text</button>
+        </div>
+      </div>
+      <div id="vault-upload-error" class="prep-error" hidden></div>
+      <div class="modal-actions">
+        <button class="pill-btn" id="vault-upload-cancel" type="button">Cancel</button>
+        <button class="pill-btn pill-btn--primary" id="vault-upload-confirm" type="button" disabled><svg class="icon"><use href="#i-lock"></use></svg> Encrypt &amp; save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Draft sign-off modal -->
+  <div id="draft-export-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="draft-export-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Human sign-off required</p>
+          <h2 id="draft-export-title">Sign off &amp; download the draft</h2>
+        </div>
+        <button class="icon-btn" id="draft-export-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">Before downloading this draft as a Word-compatible document, confirm that you have reviewed it. The export includes a sign-off record with a timestamp and content hash.</p>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="dsign-1"><span>I have read the full draft and checked every fact, date, amount, party name and <strong>[INSERT: …]</strong> placeholder.</span></label>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="dsign-2"><span>I have verified every cited authority and legal proposition against the primary source and current legislation.</span></label>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="dsign-3"><span>I understand this is a first draft generated with AI assistance and remains my professional responsibility as the practitioner.</span></label>
+      <div class="form-grid form-grid--modal">
+        <label class="field field--wide"><span class="field-label">Practitioner name</span><input id="dsign-name" type="text" maxlength="120" placeholder="Your full name"></label>
+      </div>
+      <div class="modal-actions">
+        <button class="pill-btn" type="button" id="draft-export-cancel">Cancel</button>
+        <button class="pill-btn pill-btn--primary" type="button" id="draft-export-confirm" disabled><svg class="icon"><use href="#i-download"></use></svg> Download signed .doc</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Free help & Legal Aid modal -->
+  <div id="help-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-card help-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Free help · South Africa</p>
+          <h2 id="help-title">If you cannot afford a lawyer, start here.</h2>
+        </div>
+        <button class="icon-btn" id="help-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">In an emergency call SAPS on <strong>10111</strong> (or <strong>112</strong> from a cellphone). These services are free or low-cost — numbers, hours and offices change, so confirm on the official website before you travel.</p>
+      <div id="help-contacts" class="help-contacts"></div>
+      <div class="modal-actions">
+        <button class="pill-btn pill-btn--primary" id="help-done" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canvas signature modal -->
+  <div id="sign-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="sign-title">
+    <div class="modal-card sign-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Digital signature · drawn on canvas</p>
+          <h2 id="sign-title">Sign your document pack</h2>
+        </div>
+        <button class="icon-btn" id="sign-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">Draw your signature in the box with your mouse, finger or stylus. It is stored with this matter’s document pack and embedded in the documents you download. A drawn signature is a simple electronic signature — an affidavit must still be sworn or affirmed before a commissioner of oaths, and some documents need witnesses, a notary or an advanced electronic signature.</p>
+      <div class="sign-pad-wrap">
+        <canvas id="sign-canvas" width="640" height="220" aria-label="Signature canvas — draw your signature here"></canvas>
+        <div class="sign-pad-foot">
+          <span class="sign-hint" id="sign-hint">Sign inside the box above.</span>
+          <button class="link-btn" id="sign-clear" type="button">Clear &amp; redraw</button>
+        </div>
+      </div>
+      <label class="field">
+        <span class="field-label">Full name of signatory *</span>
+        <input id="sign-name" type="text" maxlength="120" autocomplete="name" placeholder="The name on your ID">
+      </label>
+      <label class="consent-row consent-row--sm">
+        <input type="checkbox" id="sign-consent">
+        <span>I confirm this is my signature, I am signing this document pack for myself (or as an authorised representative), and I understand it is an electronic signature that does not replace a commissioner of oaths, a witness or any other legal formality.</span>
+      </label>
+      <div id="sign-error" class="prep-error" hidden></div>
+      <div class="modal-actions">
+        <button class="pill-btn" id="sign-cancel" type="button">Cancel</button>
+        <button class="pill-btn pill-btn--primary" id="sign-apply" type="button"><svg class="icon"><use href="#i-pen"></use></svg> Apply signature</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Prep is different modal -->
+  <div id="why-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="why-title">
+    <div class="modal-card why-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">For the public · Why Prep</p>
+          <h2 id="why-title">Why Prep is different from free AI on the internet.</h2>
+        </div>
+        <button class="icon-btn" id="why-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">There is a lot of free information — and a lot of AI answers — on the internet. Here is what Prep gives you that a general chatbot does not.</p>
+      <div id="why-content" class="why-list"></div>
+      <div class="why-lawyers">
+        <strong>Need a lawyer? We work with them, not against them.</strong>
+        <p>Prep helps you do what you can yourself. When your matter needs a lawyer, download a <strong>lawyer handover summary</strong> from your Self-Help pack to give to an attorney or Legal Aid SA — and use the Free help &amp; Legal Aid directory to find one.</p>
+      </div>
+      <div class="modal-actions">
+        <button class="pill-btn" id="why-pricing" type="button">See plans &amp; pricing</button>
+        <button class="pill-btn pill-btn--primary" id="why-done" type="button">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Plans & pricing modal -->
+  <div id="pricing-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="pricing-title">
+    <div class="modal-card pricing-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Plans &amp; pricing · South Africa (ZAR)</p>
+          <h2 id="pricing-title">What you get, what it costs, and how we make money.</h2>
+        </div>
+        <button class="icon-btn" id="pricing-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead" id="pricing-note"></p>
+      <div id="pricing-content"></div>
+      <div class="modal-actions">
+        <button class="pill-btn" id="pricing-why" type="button">Why Prep is different</button>
+        <button class="pill-btn pill-btn--primary" id="pricing-done" type="button">Start free</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Attorney referral request modal -->
+  <div id="referral-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="referral-title">
+    <div class="modal-card referral-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Attorney referral · we work with lawyers</p>
+          <h2 id="referral-title">Ask an attorney to contact you.</h2>
+        </div>
+        <button class="icon-btn" id="referral-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">If you want a lawyer to help with this matter, Prep passes a short summary to a panel attorney or legal clinic. The attorney contacts you first and you decide whether to instruct them. Free during the pilot — no fee is charged today. If you cannot afford an attorney, Legal Aid SA can help free on 0800 110 110.</p>
+      <div id="referral-summary" class="referral-summary"></div>
+      <div class="form-grid">
+        <label class="field"><span class="field-label">Your name *</span><input id="referral-name" type="text" maxlength="120" autocomplete="name" placeholder="Full name"></label>
+        <label class="field"><span class="field-label">Preferred contact method</span><select id="referral-contact"><option value="email">Email</option><option value="phone">Phone call</option><option value="whatsapp">WhatsApp</option></select></label>
+        <label class="field"><span class="field-label">Email</span><input id="referral-email" type="email" maxlength="160" autocomplete="email" placeholder="name@example.co.za"></label>
+        <label class="field"><span class="field-label">Phone / WhatsApp</span><input id="referral-phone" type="tel" maxlength="60" autocomplete="tel" placeholder="e.g. 072 000 0000"></label>
+        <label class="field field--wide"><span class="field-label">Anything the attorney should know before contacting you? (optional)</span><textarea id="referral-note" rows="2" maxlength="800" placeholder="e.g. Best time to call is weekday mornings. I have the lease and receipts."></textarea></label>
+      </div>
+      <label class="consent-row consent-row--sm"><input type="checkbox" id="referral-consent"><span>I agree that Prep may share my name, contact details and this matter summary (my facts, the guided path and readiness status) with a panel attorney or legal clinic so they can contact me. I understand this is not legal advice, that no attorney-client relationship exists until I instruct an attorney, and that Prep never takes a share of legal fees.</span></label>
+      <div id="referral-error" class="prep-error" hidden></div>
+      <div id="referral-result" class="referral-result" hidden></div>
+      <div class="modal-actions">
+        <button class="pill-btn" id="referral-cancel" type="button">Cancel</button>
+        <button class="pill-btn pill-btn--primary" id="referral-send" type="button" disabled><svg class="icon"><use href="#i-scale"></use></svg> Send referral request</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chronology & deadlines modal -->
+  <div id="dates-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="dates-title">
+    <div class="modal-card dates-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Chronology &amp; deadlines · South Africa</p>
+          <h2 id="dates-title">Never miss a date — and turn your messages into a timeline.</h2>
+        </div>
+        <button class="icon-btn" id="dates-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">A deadline calculator and a chronology builder that reads a WhatsApp export, emails or notes and pulls out dated events for your matter file and attorney handover. General information — confirm every date with the CCMA, court or your lawyer.</p>
+      <section class="tool-block">
+        <h3 class="tool-title"><svg class="icon"><use href="#i-clock"></use></svg> Deadline calculator</h3>
+        <div class="form-grid">
+          <label class="field"><span class="field-label">Situation</span><select id="dl-type"></select></label>
+          <label class="field"><span class="field-label">Date of the event (dismissal, act, award, death, debt due)</span><input id="dl-date" type="date"></label>
+        </div>
+        <div class="audit-actions"><button class="pill-btn pill-btn--primary pill-btn--sm" id="dl-calc" type="button">Calculate deadline</button></div>
+        <div id="dl-result" class="tool-result" hidden></div>
+      </section>
+      <section class="tool-block">
+        <h3 class="tool-title"><svg class="icon"><use href="#i-calendar"></use></svg> Chronology builder</h3>
+        <p class="tool-hint">Paste a WhatsApp chat export (.txt), emails or your own notes. Prep finds dates like 12/11/2026, 2026-11-12, 12 November 2026 or 12 Desember 2026 and sorts them into a timeline.</p>
+        <label class="sr-only" for="chrono-input">Text to build a chronology from</label>
+        <textarea id="chrono-input" rows="5" maxlength="60000" placeholder="e.g. [12/11/2026, 08:15] Landlord: I will return the deposit by Friday.&#10;15/11/2026 I sent my bank details by WhatsApp.&#10;30/11/2026 I moved out and handed back the keys."></textarea>
+        <div class="audit-actions">
+          <label class="pill-btn file-btn pill-btn--sm"><svg class="icon"><use href="#i-upload"></use></svg> Load a .txt file<input type="file" id="chrono-file" accept=".txt,.md,text/plain,text/markdown" hidden></label>
+          <button class="pill-btn pill-btn--primary pill-btn--sm" id="chrono-build" type="button">Build chronology</button>
+          <button class="pill-btn pill-btn--sm" id="chrono-download" type="button" hidden><svg class="icon"><use href="#i-download"></use></svg> Download chronology (.doc)</button>
+          <button class="link-btn" id="chrono-clear" type="button">Clear</button>
+        </div>
+        <div id="chrono-result" class="tool-result" hidden></div>
+      </section>
+      <div class="modal-actions"><button class="pill-btn pill-btn--primary" id="dates-done" type="button">Done</button></div>
+    </div>
+  </div>
+
+  <!-- Contract & lease shield check modal -->
+  <div id="shield-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="shield-title">
+    <div class="modal-card shield-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Contract &amp; lease shield check</p>
+          <h2 id="shield-title">Check a lease or contract before you sign.</h2>
+        </div>
+        <button class="icon-btn" id="shield-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"></use></svg></button>
+      </div>
+      <p class="modal-lead">Paste a lease, employment offer, finance agreement or contract. Prep scans it for clauses people most often get caught by under South African law and explains what each one means. General information, not legal advice — read the whole agreement and get advice before signing.</p>
+      <label class="sr-only" for="shield-input">Contract text to check</label>
+      <textarea id="shield-input" rows="7" maxlength="60000" placeholder="Paste the contract text here…"></textarea>
+      <div class="audit-actions">
+        <button class="pill-btn pill-btn--primary pill-btn--sm" id="shield-run" type="button"><svg class="icon"><use href="#i-shield"></use></svg> Check clauses</button>
+        <span class="audit-file-note" id="shield-note">Scanned in your browser — nothing is sent to the AI.</span>
+      </div>
+      <div id="shield-result" class="tool-result" hidden></div>
+      <div class="modal-actions"><button class="pill-btn pill-btn--primary" id="shield-done" type="button">Done</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ Icon sprite (24px grid, 1.75 stroke) ============ -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.4-3 8.1-7.5 9.5-4.5-1.4-7.5-5.1-7.5-9.5V6L12 3z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3.5 6.5a3.5 3.5 0 0 0 7 0L5 7zM19 7l-3.5 6.5a3.5 3.5 0 0 0 7 0L19 7z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h4l2 2.5h7a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5z"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M7 3.5h7l4.5 4.5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z"/><path d="M14 3.5V8h4.5M8.5 12.5h7M8.5 16h5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 15.5H3L12 4z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5v-3.5H4.5A1.5 1.5 0 0 1 3 16V7a1.5 1.5 0 0 1 1.5-1.5z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c.5-3.2 3-5 6-5s5.5 1.8 6 5"/><path d="M16 5.6a3 3 0 0 1 0 5.8M17.5 14.8c2 .5 3.2 2.1 3.5 4.2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 16v3a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5l-8 8M9 5H6a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 6 19h11a1.5 1.5 0 0 0 1.5-1.5V15"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4M4 4v4.5h4.5M4 13a8 8 0 0 0 14.5 4M20 20v-4.5h-4.5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4.5L3.5 6.5v13L9 17.5l6 2 5.5-2v-13L15 6.5l-6-2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
+    <symbol id="i-paperclip" viewBox="0 0 24 24"><path d="M20 11.5l-8.2 8.2a4.6 4.6 0 0 1-6.5-6.5l8.5-8.5a3.1 3.1 0 0 1 4.4 4.4l-8.4 8.4a1.6 1.6 0 0 1-2.3-2.3l7.7-7.7"/></symbol>
+    <symbol id="i-vault" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M12 8.8V6.5M12 15.2v2.3M15.2 12h2.3M6.5 12h2.3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 6v1.5M3.5 12.5h17"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9 10.5h.01M15 10.5h.01M8.8 14.5a4 4 0 0 0 6.4 0M12 3.5c1.2-1 2.4-.7 2.8.3"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6.5" rx="7" ry="2.8"/><path d="M5 6.5v5c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-5M5 11.5v5c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-5"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.2-1 10-10a2.1 2.1 0 0 0-3-3l-10 10z"/><path d="M13.5 7.5l3 3M4 20h5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 4h3l1.5 4-2 1.5a12 12 0 0 0 6 6L15.5 13.5l4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 3.5 6.2 2 2 0 0 1 5.5 4z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6.5 8 6.5M6 9.8V19h12V9.8M10 19v-5h4v5"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2.5 2.5M13.5 9.5L16 12"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.2h7.8a1.5 1.5 0 0 0 1.5-1.1L20 8H6.2"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/></symbol>
+  </svg>
+
+  <script src="assets/vendor/mammoth.browser.min.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
