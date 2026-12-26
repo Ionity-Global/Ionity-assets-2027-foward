@@ -70,6 +70,11 @@
     "compress": "/assets/icons/compress.svg",
     "expand": "/assets/icons/expand.svg",
     "lock-open": "/assets/icons/lock-open.svg",
-    "library": "/assets/icons/library.svg"
+    "library": "/assets/icons/library.svg",
+    "svg": "/assets/icons/svg.svg",
+    "quote": "/assets/icons/quote.svg",
+    "eye-off": "/assets/icons/eye-off.svg",
+    "pages": "/assets/icons/pages.svg",
+    "code": "/assets/icons/code.svg"
   }
 }
